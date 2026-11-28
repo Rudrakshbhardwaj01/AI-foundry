@@ -1,10 +1,66 @@
 {
   "schemaVersion": 1,
-  "snapshotId": "snapshot_a68664eb857e93c8c806",
-  "publishedAt": "2026-11-28T13:52:09.390Z",
-  "lastSuccessfulRefreshAt": "2026-11-28T13:52:09.390Z",
+  "snapshotId": "snapshot_f898af1e1345a810c4e4",
+  "publishedAt": "2026-11-28T21:31:33.137Z",
+  "lastSuccessfulRefreshAt": "2026-11-28T21:31:33.137Z",
   "articleCount": 300,
   "articles": [
+    {
+      "id": "article_f5d055964f1646712889",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://cs.stanford.edu/~knuth/moratorium.html",
+      "publishedAt": "2026-11-28T17:53:02.000Z",
+      "category": "Tools"
+    },
+    {
+      "id": "article_7e4e2bf8c75940816fb1",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "sourceType": "Technical commentary",
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "description": "AI Studio ran Google searches to find those numbers - I've checked and they are all correct. Building them with code means that tweaking, reusing, and remixing them is a case of the model writing even more code. Update: There has been innovation here that I was unaware of when I wrote this article. Ideogram 4.0 for example claims \"bounding-box layout control\" through structured JSON prompting.",
+      "summaryMethod": "extractive",
+      "summaryContentSource": "content",
+      "summaryQuality": "high",
+      "summaryFlags": [
+        "deduplicated-or-filtered",
+        "url-cleaned"
+      ],
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+      "publishedAt": "2026-11-28T17:45:40.000Z",
+      "category": "Model Releases"
+    },
+    {
+      "id": "article_e753e8eebbd2bf427823",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://github.com/RiccardoSottini/AffrescoUI",
+      "publishedAt": "2026-11-28T14:09:39.000Z",
+      "category": "Tools"
+    },
     {
       "id": "article_3b31128a14492571a44c",
       "sourceId": "hacker-news",
@@ -5637,63 +5693,6 @@
       "url": "https://arxiv.org/abs/2605.16598",
       "publishedAt": "2026-11-26T05:00:00.000Z",
       "category": "Infrastructure"
-    },
-    {
-      "id": "article_455416efbf39215df73c",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Spectrum Adaptation of AI-Native Autoencoder Communications with Transfer Learning",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2611.34942",
-      "publishedAt": "2026-11-26T05:00:00.000Z",
-      "category": "Infrastructure"
-    },
-    {
-      "id": "article_45acc401880be25e6622",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Agentic Reinforcement Learning with Immediate and Prospective Credit Assignment for Medical Visual Reasoning",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2611.33777",
-      "publishedAt": "2026-11-26T05:00:00.000Z",
-      "category": "Infrastructure"
-    },
-    {
-      "id": "article_45d2a4498e0de6c40f90",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Cell-Type-Specific Expression Is Hard to Predict from Bulk, but It Is Still Useful",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2611.34166",
-      "publishedAt": "2026-11-26T05:00:00.000Z",
-      "category": "Model Releases"
     }
   ]
 }
