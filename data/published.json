@@ -1,10 +1,29 @@
 {
   "schemaVersion": 1,
-  "snapshotId": "snapshot_731129b5c12ff72c32c7",
-  "publishedAt": "2026-11-29T19:30:18.361Z",
-  "lastSuccessfulRefreshAt": "2026-11-29T19:30:18.361Z",
+  "snapshotId": "snapshot_7f6ab77e865482548a94",
+  "publishedAt": "2026-11-30T01:35:34.907Z",
+  "lastSuccessfulRefreshAt": "2026-11-30T01:35:34.907Z",
   "articleCount": 300,
   "articles": [
+    {
+      "id": "article_957a4d416569b46c9546",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "Eve's Revenge: What If AI Breaks RSA?",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://niyikiza.com/posts/eves-revenge",
+      "publishedAt": "2026-11-30T00:23:09.000Z",
+      "category": "Tools"
+    },
     {
       "id": "article_aa426ca56d3b6ee7743f",
       "sourceId": "hacker-news",
@@ -5672,25 +5691,6 @@
       "url": "https://arxiv.org/abs/2609.27986",
       "publishedAt": "2026-11-26T05:00:00.000Z",
       "category": "Tools"
-    },
-    {
-      "id": "article_441b40ab9f33f8cc5c37",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Model Weights, Airlocks and Sandboxes: A Call for Technical Validation of Re-identification Tests under the EDPB Anonymisation Guidelines",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2611.34859",
-      "publishedAt": "2026-11-26T05:00:00.000Z",
-      "category": "Policy"
     }
   ]
 }

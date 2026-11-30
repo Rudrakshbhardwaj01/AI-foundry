@@ -1,10 +1,27 @@
 {
   "schemaVersion": 1,
-  "snapshotId": "snapshot_f898af1e1345a810c4e4",
-  "publishedAt": "2026-11-28T21:31:33.137Z",
-  "lastSuccessfulRefreshAt": "2026-11-28T21:31:33.137Z",
+  "snapshotId": "snapshot_731129b5c12ff72c32c7",
+  "publishedAt": "2026-11-29T19:30:18.361Z",
+  "lastSuccessfulRefreshAt": "2026-11-29T19:30:18.361Z",
   "articleCount": 300,
   "articles": [
+    {
+      "id": "article_aa426ca56d3b6ee7743f",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "Show HN: Flat fee inference limited by speed, not tokens",
+      "description": "Everyone charges pay per use, while internet moved out of this. But for that to happen you can't be reselling Claude tokens as you'll just be crushed by heavy users. Thus you have to own the full-stack which in itself places some limitations. I'm still in 0 to 1 which leads to some trade-offs: 1.",
+      "summaryMethod": "extractive",
+      "summaryContentSource": "content",
+      "summaryQuality": "high",
+      "summaryFlags": [
+        "deduplicated-or-filtered"
+      ],
+      "url": "https://wideband.dev/app?promo=HACKERNEWS",
+      "publishedAt": "2026-11-29T18:35:17.000Z",
+      "category": "Infrastructure"
+    },
     {
       "id": "article_f5d055964f1646712889",
       "sourceId": "hacker-news",
@@ -5674,25 +5691,6 @@
       "url": "https://arxiv.org/abs/2611.34859",
       "publishedAt": "2026-11-26T05:00:00.000Z",
       "category": "Policy"
-    },
-    {
-      "id": "article_44bfbdc31d77f98da5b2",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "GRASP: Graph Agentic Search over Propositions for Multi-hop Question Answering",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2605.16598",
-      "publishedAt": "2026-11-26T05:00:00.000Z",
-      "category": "Infrastructure"
     }
   ]
 }
