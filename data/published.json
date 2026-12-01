@@ -1,10 +1,198 @@
 {
   "schemaVersion": 1,
-  "snapshotId": "snapshot_2d2aa8f6e743d0075f42",
-  "publishedAt": "2026-11-30T11:00:18.642Z",
-  "lastSuccessfulRefreshAt": "2026-11-30T11:00:18.642Z",
+  "snapshotId": "snapshot_8090ecc2933c5e191f49",
+  "publishedAt": "2026-12-01T00:00:07.212Z",
+  "lastSuccessfulRefreshAt": "2026-12-01T00:00:07.212Z",
   "articleCount": 300,
   "articles": [
+    {
+      "id": "article_862ab802dd16af325028",
+      "sourceId": "hugging-face",
+      "sourceName": "Hugging Face",
+      "sourceType": "Blog post",
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "deduplicated-or-filtered"
+      ],
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "publishedAt": "2026-11-30T22:15:02.000Z",
+      "category": "Open Source"
+    },
+    {
+      "id": "article_3806be6505a3021524f4",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "CrowdGPT – A Collaboratively Trained AI",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://www.crowdgpt.net/",
+      "publishedAt": "2026-11-30T19:48:01.000Z",
+      "category": "Tools"
+    },
+    {
+      "id": "article_ff10497e0f82285a351d",
+      "sourceId": "hugging-face",
+      "sourceName": "Hugging Face",
+      "sourceType": "Blog post",
+      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+      "description": "A fully open, controlled suite of five hybrid base models (275M–2.7B) with every intermediate checkpoint and full training state.",
+      "summaryMethod": "source_excerpt",
+      "summaryContentSource": "page:html:article",
+      "summaryQuality": "limited",
+      "summaryFlags": [
+        "below-target",
+        "deduplicated-or-filtered",
+        "source-excerpt"
+      ],
+      "url": "https://huggingface.co/blog/allenai/olmicro",
+      "publishedAt": "2026-11-30T16:17:39.000Z",
+      "category": "Open Source"
+    },
+    {
+      "id": "article_7aaf3b554b2dd37e8e73",
+      "sourceId": "hugging-face",
+      "sourceName": "Hugging Face",
+      "sourceType": "Blog post",
+      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "unsupported-length",
+        "fallback",
+        "deduplicated-or-filtered"
+      ],
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "publishedAt": "2026-11-30T15:10:01.000Z",
+      "category": "Open Source"
+    },
+    {
+      "id": "article_9a591b018609b958015c",
+      "sourceId": "hugging-face",
+      "sourceName": "Hugging Face",
+      "sourceType": "Blog post",
+      "title": "AutoFA: Towards Targeted AI Improvement",
+      "description": "While this tells us that the model misinterprets visual information, it reveals little about the underlying mechanisms or how to address them. Adherence: the share of flagged attempts that show the claimed behavior, checked by an LLM judge on a sample. AutoFA is designed so that each analysis builds on the last one, whoever ran it.",
+      "summaryMethod": "extractive",
+      "summaryContentSource": "page:html:main",
+      "summaryQuality": "high",
+      "summaryFlags": [
+        "deduplicated-or-filtered"
+      ],
+      "url": "https://huggingface.co/blog/nvidia/autofa",
+      "publishedAt": "2026-11-30T13:56:10.000Z",
+      "category": "Open Source"
+    },
+    {
+      "id": "article_af74b13be12c0718f3dd",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "We Must Pace the Frontier, Part 2",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "url-cleaned"
+      ],
+      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "publishedAt": "2026-11-30T13:35:52.000Z",
+      "category": "Model Releases"
+    },
+    {
+      "id": "article_e67df6138024d0484fd1",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://weights-as-code.pages.dev/",
+      "publishedAt": "2026-11-30T13:00:19.000Z",
+      "category": "Model Releases"
+    },
+    {
+      "id": "article_ef4749e926a2efd735fa",
+      "sourceId": "hugging-face",
+      "sourceName": "Hugging Face",
+      "sourceType": "Blog post",
+      "title": "Edge AI in wonderland",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "unsupported-length",
+        "fallback",
+        "deduplicated-or-filtered"
+      ],
+      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "publishedAt": "2026-11-30T11:16:32.000Z",
+      "category": "Open Source"
+    },
+    {
+      "id": "article_a9cdd10265b6a48a83ee",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "sourceType": "Official announcement",
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "description": "This work led Netomi to build its Agentic Digital Experience (ADX) Studio using OpenAI models. “Netomi’s ambition with OpenAI is to enable enterprise superintelligence, where the collective judgment of a business shapes the entire customer relationship. That evolving view allows the runtime to apply prepared reasoning and use OpenAI models for deeper reasoning. Netomi’s third breakthrough, primed reasoning, builds on that model.",
+      "summaryMethod": "extractive",
+      "summaryContentSource": "page:html:article",
+      "summaryQuality": "high",
+      "summaryFlags": [
+        "deduplicated-or-filtered"
+      ],
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "category": "Industry"
+    },
+    {
+      "id": "article_6d1166623f127323de35",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "TrenTorch: Learn machine learning by building it",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://trentorch.com/",
+      "publishedAt": "2026-11-30T05:25:11.000Z",
+      "category": "Tools"
+    },
     {
       "id": "article_001251a17ac3ee4e7a70",
       "sourceId": "arxiv",
@@ -2701,6 +2889,25 @@
       "url": "https://arxiv.org/abs/2611.34986",
       "publishedAt": "2026-11-30T05:00:00.000Z",
       "category": "Safety"
+    },
+    {
+      "id": "article_1601181bed0135e596e1",
+      "sourceId": "arxiv",
+      "sourceName": "arXiv",
+      "sourceType": "Research paper",
+      "title": "Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://arxiv.org/abs/2611.34703",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "category": "Policy"
     },
     {
       "id": "article_161062fe799b550a7ba8",
@@ -5492,215 +5699,6 @@
       "url": "https://arxiv.org/abs/2611.36333",
       "publishedAt": "2026-11-30T05:00:00.000Z",
       "category": "Model Releases"
-    },
-    {
-      "id": "article_2c7449d9c0cce23f7b2a",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "How Audio-Visual LLMs Build Their Words: Tracing Generated-Token Logits across Modalities",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2611.37569",
-      "publishedAt": "2026-11-30T05:00:00.000Z",
-      "category": "Tools"
-    },
-    {
-      "id": "article_2c8c6a6560744ca714f5",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Intrinsic Layers: Unifying Amodal Layering and Intrinsic Decomposition for Object Editing and Cross-Scene Reinsertion",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2611.37846",
-      "publishedAt": "2026-11-30T05:00:00.000Z",
-      "category": "Open Source"
-    },
-    {
-      "id": "article_2c99e863346baa4ecf1e",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "When Do Language Models Cross the Line? A Criminological Framework and Cross-Risk Evaluation of Out-of-Bounds Behavior",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2611.37288",
-      "publishedAt": "2026-11-30T05:00:00.000Z",
-      "category": "Safety"
-    },
-    {
-      "id": "article_2d0348c77af22eaf0edc",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "VetScore: Risk-Weighted Fact Verification for Veterinary Long-Form QA with Citations",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2608.03675",
-      "publishedAt": "2026-11-30T05:00:00.000Z",
-      "category": "Safety"
-    },
-    {
-      "id": "article_2d099030a1410ce37e84",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Disentangling and Mitigating Biases in LLM-as-a-Judge Evaluation of Summaries",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2611.37292",
-      "publishedAt": "2026-11-30T05:00:00.000Z",
-      "category": "Open Source"
-    },
-    {
-      "id": "article_2d1d65e2ffc35c70e086",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "XPhysICS: Cross-Physical-Domain Threat Grounding for Industrial Control Systems Security",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2609.30805",
-      "publishedAt": "2026-11-30T05:00:00.000Z",
-      "category": "Research"
-    },
-    {
-      "id": "article_2d1e964069b11cc09c5c",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Field-Time Transformers: Universal Model Architecture for Imperfect-Information Games by Structured Attention",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2611.35759",
-      "publishedAt": "2026-11-30T05:00:00.000Z",
-      "category": "Model Releases"
-    },
-    {
-      "id": "article_2d4e48d45e1527f26fa0",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "SnapMat: Native-Resolution Video Matting via Context-Guided Sparse Refinement",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2611.37667",
-      "publishedAt": "2026-11-30T05:00:00.000Z",
-      "category": "Infrastructure"
-    },
-    {
-      "id": "article_2d6b273857f716717a0d",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Learning Text Targets for Generative Multimodal Dataset Distillation",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2611.35659",
-      "publishedAt": "2026-11-30T05:00:00.000Z",
-      "category": "Open Source"
-    },
-    {
-      "id": "article_2d6ee970a774035e6211",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Learning Type-Aware Embeddings for Fashion Compatibility",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/1803.09196",
-      "publishedAt": "2026-11-30T05:00:00.000Z",
-      "category": "Open Source"
-    },
-    {
-      "id": "article_2d95580d7aa00b754340",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Flat oceans: vast convex invariance at the end of training",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2611.35280",
-      "publishedAt": "2026-11-30T05:00:00.000Z",
-      "category": "Infrastructure"
     }
   ]
 }
