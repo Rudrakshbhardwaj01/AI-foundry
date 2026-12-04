@@ -1,10 +1,124 @@
 {
   "schemaVersion": 1,
-  "snapshotId": "snapshot_6edb5c808349d88f4940",
-  "publishedAt": "2026-12-04T08:58:28.655Z",
-  "lastSuccessfulRefreshAt": "2026-12-04T08:58:28.655Z",
+  "snapshotId": "snapshot_42aa8c289d65dc5278a1",
+  "publishedAt": "2026-12-04T17:50:07.841Z",
+  "lastSuccessfulRefreshAt": "2026-12-04T17:50:07.841Z",
   "articleCount": 300,
   "articles": [
+    {
+      "id": "article_a996d597be95c10bf0ac",
+      "sourceId": "github",
+      "sourceName": "GitHub",
+      "sourceType": "Release notes",
+      "title": "llama.cpp: b12992",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "deduplicated-or-filtered",
+        "url-cleaned"
+      ],
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12992",
+      "publishedAt": "2026-12-04T16:42:50.000Z",
+      "category": "Infrastructure"
+    },
+    {
+      "id": "article_baf96ebefcbb2e757584",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "AI Victory Conditions",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://cottageindustry.ai/p/victory-conditions",
+      "publishedAt": "2026-12-04T16:42:32.000Z",
+      "category": "Tools"
+    },
+    {
+      "id": "article_bd431e4121a759319218",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://an.dywa.ng/ecc.html",
+      "publishedAt": "2026-12-04T16:00:11.000Z",
+      "category": "Tools"
+    },
+    {
+      "id": "article_b406d7d756b2d407abd4",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "sourceType": "Official announcement",
+      "title": "Expanding AI access for California’s public servants",
+      "description": "We’re proud to support the public servants who serve our neighbors in city halls, county offices, and state agencies across California. Public servants in other states are already showing what this kind of access could mean for Californians. This partnership builds on our broader efforts to expand access to AI across federal, state, local, and tribal governments through the OneGov 2.0 initiative.",
+      "summaryMethod": "extractive",
+      "summaryContentSource": "page:html:article",
+      "summaryQuality": "high",
+      "summaryFlags": [
+        "deduplicated-or-filtered"
+      ],
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "publishedAt": "2026-12-04T16:00:00.000Z",
+      "category": "Tools"
+    },
+    {
+      "id": "article_93ff14c34aa6dca97036",
+      "sourceId": "hugging-face",
+      "sourceName": "Hugging Face",
+      "sourceType": "Blog post",
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "unsupported-length",
+        "fallback",
+        "deduplicated-or-filtered"
+      ],
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "publishedAt": "2026-12-04T15:30:06.000Z",
+      "category": "Model Releases"
+    },
+    {
+      "id": "article_6c83cf5de4f826527ab4",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai",
+      "publishedAt": "2026-12-04T13:35:38.000Z",
+      "category": "Tools"
+    },
     {
       "id": "article_6a3742cd4b955b7b144a",
       "sourceId": "hacker-news",
@@ -5586,120 +5700,6 @@
       "url": "https://arxiv.org/abs/2612.04460",
       "publishedAt": "2026-12-04T05:00:00.000Z",
       "category": "Safety"
-    },
-    {
-      "id": "article_4ff685e294d63d64865b",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Scalable Bayesian Network Structure Learning Using Tsetlin Machine to Constrain the Search Space",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2511.19273",
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "category": "Research"
-    },
-    {
-      "id": "article_500065eae5a0e8cf6fdc",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "LEMMA-RCA: A Large Multi-modal Multi-domain Dataset for Root Cause Analysis",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2406.05375",
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "category": "Open Source"
-    },
-    {
-      "id": "article_505cc51493aad952501f",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Post-Hoc Uncertainty-Aware Explanations for Deployed Power Quality Disturbance Classifiers via Laplace Approximation",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2604.13658",
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "category": "Research"
-    },
-    {
-      "id": "article_50a3c705d21d719936b7",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Wasserstein random variables: Statistical analysis for optimal transport",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2605.21365",
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "category": "Tools"
-    },
-    {
-      "id": "article_512b93f9e3b1b0f025cf",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "MINDI: The Missing Instance Dimension in Visual Foundation Models",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.06304",
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "category": "Tools"
-    },
-    {
-      "id": "article_5160548aee3b96205900",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Mathematical AI-Feedback Map: Making Expert Diagnostic Reasoning Visible in Engineering Mathematics Assessment",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.05542",
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "category": "Research"
     }
   ]
 }
