@@ -1,10 +1,64 @@
 {
   "schemaVersion": 1,
-  "snapshotId": "snapshot_42aa8c289d65dc5278a1",
-  "publishedAt": "2026-12-04T17:50:07.841Z",
-  "lastSuccessfulRefreshAt": "2026-12-04T17:50:07.841Z",
+  "snapshotId": "snapshot_7d63cf0cb9ff1eff24a0",
+  "publishedAt": "2026-12-05T00:37:25.426Z",
+  "lastSuccessfulRefreshAt": "2026-12-05T00:37:25.426Z",
   "articleCount": 300,
   "articles": [
+    {
+      "id": "article_bd45a39e2c65851e3edb",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
+      "description": "There are fifty free tools for photos, video, audio and PDF. Some examples: background removal, subtitles for video, speech to text, video compression, converter. This 50 tools were created to help me with my own work and to make it faster, but in the end it became a product that can help many other people too. The code is not open souce.",
+      "summaryMethod": "extractive",
+      "summaryContentSource": "content",
+      "summaryQuality": "high",
+      "summaryFlags": [
+        "deduplicated-or-filtered"
+      ],
+      "url": "https://offlaneai.com/",
+      "publishedAt": "2026-12-04T20:58:12.000Z",
+      "category": "Infrastructure"
+    },
+    {
+      "id": "article_98125ac62cda56fcb8f5",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "C64 3D first person game written in assembly by an LLM",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://github.com/needlestack/lest-c64",
+      "publishedAt": "2026-12-04T19:33:25.000Z",
+      "category": "Tools"
+    },
+    {
+      "id": "article_d2e4f509795b1781f0a3",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "sourceType": "Technical commentary",
+      "title": "November sponsors-only newsletter",
+      "description": "I just sent the November edition of my sponsors-only monthly newsletter. If you are a sponsor (or start a sponsorship now) you can access it here. My October newsletter can now be seen here, as a preview of what you'll get. Pay $10/month to stay a month ahead of the free copy!",
+      "summaryMethod": "extractive",
+      "summaryContentSource": "content",
+      "summaryQuality": "high",
+      "summaryFlags": [
+        "deduplicated-or-filtered",
+        "url-cleaned"
+      ],
+      "url": "https://simonwillison.net/2026/Dec/4/november",
+      "publishedAt": "2026-12-04T18:48:52.000Z",
+      "category": "Model Releases"
+    },
     {
       "id": "article_a996d597be95c10bf0ac",
       "sourceId": "github",
@@ -5643,63 +5697,6 @@
       "url": "https://arxiv.org/abs/2612.05358",
       "publishedAt": "2026-12-04T05:00:00.000Z",
       "category": "Tools"
-    },
-    {
-      "id": "article_4f911469c4ebbbbdd43c",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "RAR: Rate-Adaptive Rollout for Time-Consistent Interactive World Models",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2610.16302",
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "category": "Tools"
-    },
-    {
-      "id": "article_4fd20b0e8a992f3d8ea7",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "BeliefTAP: Point Tracking under Identity Ambiguity with a Tracker-Agnostic Learnable Belief Filter",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.04592",
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "category": "Model Releases"
-    },
-    {
-      "id": "article_4fed4b1e533b997b824a",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "ConVeRT: Verifying Offline VLM Constraints for Weather-Aware Driving Policy Fine-Tuning",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.04460",
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "category": "Safety"
     }
   ]
 }
