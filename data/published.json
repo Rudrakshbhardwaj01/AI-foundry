@@ -1,10 +1,66 @@
 {
   "schemaVersion": 1,
-  "snapshotId": "snapshot_cf688f36c1847232221f",
-  "publishedAt": "2026-12-05T17:44:14.652Z",
-  "lastSuccessfulRefreshAt": "2026-12-05T17:44:14.652Z",
+  "snapshotId": "snapshot_e3ee6e776a79d2ba4d9a",
+  "publishedAt": "2026-12-05T23:48:52.006Z",
+  "lastSuccessfulRefreshAt": "2026-12-05T23:48:52.006Z",
   "articleCount": 300,
   "articles": [
+    {
+      "id": "article_63e2dba05f8487b6ea68",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors",
+      "publishedAt": "2026-12-05T21:20:56.000Z",
+      "category": "Tools"
+    },
+    {
+      "id": "article_096a85159c0b58b07a24",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "All-Attention Transformer",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://arxiv.org/abs/1907.01470",
+      "publishedAt": "2026-12-05T20:52:00.000Z",
+      "category": "Tools"
+    },
+    {
+      "id": "article_d3b3e470a0a3a226c926",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "sourceType": "Technical commentary",
+      "title": "Quoting Joint statement from OpenAI and Anthropic",
+      "description": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public. These weaknesses are also unrelated to Anthropic’s recent papers on lattice cryptography⁠.",
+      "summaryMethod": "extractive",
+      "summaryContentSource": "content",
+      "summaryQuality": "high",
+      "summaryFlags": [
+        "deduplicated-or-filtered",
+        "url-cleaned"
+      ],
+      "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic",
+      "publishedAt": "2026-12-05T18:13:53.000Z",
+      "category": "Policy"
+    },
     {
       "id": "article_e59e09847e8344e63071",
       "sourceId": "hacker-news",
@@ -80,6 +136,23 @@
       "url": "https://github.com/jiaminres/drop-the-ffn",
       "publishedAt": "2026-12-05T12:25:26.000Z",
       "category": "Tools"
+    },
+    {
+      "id": "article_c007bdbf9e35285884c8",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "sourceType": "Official announcement",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "description": "These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public. The government referred to these discoveries in its December 2 announcement⁠(opens in a new window). AI is advancing quickly, and American labs are not the only research labs. We and everyone else can address these challenges by taking the steps the NSA has laid out.",
+      "summaryMethod": "extractive",
+      "summaryContentSource": "page:html:article",
+      "summaryQuality": "high",
+      "summaryFlags": [
+        "deduplicated-or-filtered"
+      ],
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "publishedAt": "2026-12-05T09:00:00.000Z",
+      "category": "Policy"
     },
     {
       "id": "article_613e6792618d1e5b1a68",
@@ -5618,82 +5691,6 @@
         "headline-only"
       ],
       "url": "https://arxiv.org/abs/2612.05696",
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "category": "Infrastructure"
-    },
-    {
-      "id": "article_4d9140fa961027453506",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "PunctumOmni: An Evidence-Centric Audiovisual Question Answering Dataset for Temporally Grounded Omni-MLLMs",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.05855",
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "category": "Open Source"
-    },
-    {
-      "id": "article_4daab3a4282dac583237",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "TachinPose-VET: Egocentric 3D Hand Tracking with Vision, Electromagnetic, and Tactile Sensing",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.04906",
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "category": "Open Source"
-    },
-    {
-      "id": "article_4dbe78ff7a58579b1ea2",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "FlowSlide-GS: Residual-Guided Periodic Gaussian Transport for 4D CT Reconstruction",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2611.35384",
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "category": "Model Releases"
-    },
-    {
-      "id": "article_4dbf0d042a976c8378c4",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Cross-simulator transfer with foundation-model summaries: Toward robust SKA-era reionization inference",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2608.26354",
       "publishedAt": "2026-12-04T05:00:00.000Z",
       "category": "Infrastructure"
     }

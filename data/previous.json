@@ -1,10 +1,86 @@
 {
   "schemaVersion": 1,
-  "snapshotId": "snapshot_3aa3ccfb92107459b7ed",
-  "publishedAt": "2026-12-05T08:46:09.907Z",
-  "lastSuccessfulRefreshAt": "2026-12-05T08:46:09.907Z",
+  "snapshotId": "snapshot_cf688f36c1847232221f",
+  "publishedAt": "2026-12-05T17:44:14.652Z",
+  "lastSuccessfulRefreshAt": "2026-12-05T17:44:14.652Z",
   "articleCount": 300,
   "articles": [
+    {
+      "id": "article_e59e09847e8344e63071",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada",
+      "publishedAt": "2026-12-05T15:34:07.000Z",
+      "category": "Policy"
+    },
+    {
+      "id": "article_dadde264dc9b3bea4746",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+      "publishedAt": "2026-12-05T14:23:49.000Z",
+      "category": "Tools"
+    },
+    {
+      "id": "article_17d8e7dd0ca0d4bd2802",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "Just know stuff. (Or, how to achieve success in a machine learning PhD)",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://kidger.site/thoughts/just-know-stuff",
+      "publishedAt": "2026-12-05T13:36:57.000Z",
+      "category": "Tools"
+    },
+    {
+      "id": "article_404e524874bf49762bf6",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "Drop the FFN – A Column Attention Transformer for TinyStories",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://github.com/jiaminres/drop-the-ffn",
+      "publishedAt": "2026-12-05T12:25:26.000Z",
+      "category": "Tools"
+    },
     {
       "id": "article_613e6792618d1e5b1a68",
       "sourceId": "simon-willison",
@@ -5620,82 +5696,6 @@
       "url": "https://arxiv.org/abs/2608.26354",
       "publishedAt": "2026-12-04T05:00:00.000Z",
       "category": "Infrastructure"
-    },
-    {
-      "id": "article_4dfa38e6ed0a24829875",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Glance: Visualising Reddit with Topics Over Time",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.04910",
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "category": "Research"
-    },
-    {
-      "id": "article_4e88189262a6970a3472",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "MosaicAttention: Dual-Pooled Sparse Attention for Accelerating Multi-View 3D Geometry Transformers",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.05940",
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "category": "Infrastructure"
-    },
-    {
-      "id": "article_4e972627da1aa6d0400f",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "TabRSI: Recursive Self-Improvement of Tabular Language Models via Stratified Group Contrast Optimization",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2604.18966",
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "category": "Policy"
-    },
-    {
-      "id": "article_4f545be28c7428d08933",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Which State Should Prediction Read? A Mechanistic Analysis of State-Prediction Separation",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2611.36917",
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "category": "Model Releases"
     }
   ]
 }
