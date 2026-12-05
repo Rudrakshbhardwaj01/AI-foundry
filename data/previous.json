@@ -1,10 +1,28 @@
 {
   "schemaVersion": 1,
-  "snapshotId": "snapshot_7d63cf0cb9ff1eff24a0",
-  "publishedAt": "2026-12-05T00:37:25.426Z",
-  "lastSuccessfulRefreshAt": "2026-12-05T00:37:25.426Z",
+  "snapshotId": "snapshot_3aa3ccfb92107459b7ed",
+  "publishedAt": "2026-12-05T08:46:09.907Z",
+  "lastSuccessfulRefreshAt": "2026-12-05T08:46:09.907Z",
   "articleCount": 300,
   "articles": [
+    {
+      "id": "article_613e6792618d1e5b1a68",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "sourceType": "Technical commentary",
+      "title": "Quoting Lawrence Lessig",
+      "description": "All of us understand these important people have other people working for them. Or at least if we are, as a culture, going to start shaming ordinary people for using AI, then let’s at least be consistent. If the relatively powerless are going to be shamed for using AI, let’s shame the relatively powerful for using staff.",
+      "summaryMethod": "extractive",
+      "summaryContentSource": "content",
+      "summaryQuality": "high",
+      "summaryFlags": [
+        "deduplicated-or-filtered",
+        "url-cleaned"
+      ],
+      "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig",
+      "publishedAt": "2026-12-05T06:14:18.000Z",
+      "category": "Tools"
+    },
     {
       "id": "article_bd45a39e2c65851e3edb",
       "sourceId": "hacker-news",
@@ -5678,25 +5696,6 @@
       "url": "https://arxiv.org/abs/2611.36917",
       "publishedAt": "2026-12-04T05:00:00.000Z",
       "category": "Model Releases"
-    },
-    {
-      "id": "article_4f72266a438385ac06a9",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Hierarchical Text-mapped Visual Outlier Exposure for Open-Set Generative Model Attribution",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.05358",
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "category": "Tools"
     }
   ]
 }
