@@ -1,10 +1,29 @@
 {
   "schemaVersion": 1,
-  "snapshotId": "snapshot_486e9c11f388b9d3ee00",
-  "publishedAt": "2026-12-06T05:44:58.737Z",
-  "lastSuccessfulRefreshAt": "2026-12-06T05:44:58.737Z",
+  "snapshotId": "snapshot_343b48b3f545cc9fd8b7",
+  "publishedAt": "2026-12-06T15:12:59.365Z",
+  "lastSuccessfulRefreshAt": "2026-12-06T15:12:59.365Z",
   "articleCount": 300,
   "articles": [
+    {
+      "id": "article_a9967f8f68dc6ceb97d2",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "LLM UI Smells and How to Avoid Them",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "publishedAt": "2026-12-06T13:36:11.000Z",
+      "category": "Tools"
+    },
     {
       "id": "article_598b1b2c8e90d287a6a0",
       "sourceId": "hacker-news",
@@ -5672,25 +5691,6 @@
       "url": "https://arxiv.org/abs/2612.05459",
       "publishedAt": "2026-12-04T05:00:00.000Z",
       "category": "Tools"
-    },
-    {
-      "id": "article_4cb93876d6f5e8946981",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Trustworthy and Efficient Map-Free LiDAR Localization via Scan-Pose Alignment and Flow-Matching",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.05240",
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "category": "Safety"
     }
   ]
 }
