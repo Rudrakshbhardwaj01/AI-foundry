@@ -1,10 +1,65 @@
 {
   "schemaVersion": 1,
-  "snapshotId": "snapshot_e3ee6e776a79d2ba4d9a",
-  "publishedAt": "2026-12-05T23:48:52.006Z",
-  "lastSuccessfulRefreshAt": "2026-12-05T23:48:52.006Z",
+  "snapshotId": "snapshot_486e9c11f388b9d3ee00",
+  "publishedAt": "2026-12-06T05:44:58.737Z",
+  "lastSuccessfulRefreshAt": "2026-12-06T05:44:58.737Z",
   "articleCount": 300,
   "articles": [
+    {
+      "id": "article_598b1b2c8e90d287a6a0",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+      "publishedAt": "2026-12-06T02:30:00.000Z",
+      "category": "Tools"
+    },
+    {
+      "id": "article_4452e18128422ca71e5f",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "sourceType": "Technical commentary",
+      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+      "description": "A video introduction to Datasette Agent, the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. I recorded the video using the agent. I've also updated the datasette. The homepage now shows a grid of days, with 1 through 5 occupied by thumbnails of videos and the rest currently empty.",
+      "summaryMethod": "extractive",
+      "summaryContentSource": "content",
+      "summaryQuality": "high",
+      "summaryFlags": [
+        "deduplicated-or-filtered",
+        "url-cleaned"
+      ],
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent",
+      "publishedAt": "2026-12-05T23:57:34.000Z",
+      "category": "Open Source"
+    },
+    {
+      "id": "article_ca37bf2af91ea10f01d4",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "sourceType": "Technical commentary",
+      "title": "datasette-llm 0.2a0",
+      "description": "Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM. datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. Previously you needed to use LLM directly, but if you had installed Datasette using Homebrew or uv tool install datasette followed by the plugin then LLM would not be on your $PATH.",
+      "summaryMethod": "extractive",
+      "summaryContentSource": "content",
+      "summaryQuality": "high",
+      "summaryFlags": [
+        "deduplicated-or-filtered",
+        "url-cleaned"
+      ],
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-llm",
+      "publishedAt": "2026-12-05T23:12:52.000Z",
+      "category": "Policy"
+    },
     {
       "id": "article_63e2dba05f8487b6ea68",
       "sourceId": "hacker-news",
@@ -5636,63 +5691,6 @@
       "url": "https://arxiv.org/abs/2612.05240",
       "publishedAt": "2026-12-04T05:00:00.000Z",
       "category": "Safety"
-    },
-    {
-      "id": "article_4cbd86cb1b84cb5b1e3b",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "One Score, Two Speeds: Selective Generation for Clinical Order Entry",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2510.17614",
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "category": "Infrastructure"
-    },
-    {
-      "id": "article_4cfc66f2befe49acdcd5",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "TopoRefine: Geometry-Guided Topology Refinement for Native 3D Generation",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.05606",
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "category": "Tools"
-    },
-    {
-      "id": "article_4d2122edec401e303b88",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "SVIPE: Sequentially Verified Prior Elicitation for Guaranteed Knowledge-Driven Bayesian Inference",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.05696",
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "category": "Infrastructure"
     }
   ]
 }
