@@ -1,10 +1,29 @@
 {
   "schemaVersion": 1,
-  "snapshotId": "snapshot_75e3b6ccbe690e349a6c",
-  "publishedAt": "2026-12-06T22:26:31.457Z",
-  "lastSuccessfulRefreshAt": "2026-12-06T22:26:31.457Z",
+  "snapshotId": "snapshot_ce158e91b5fe7b08abf4",
+  "publishedAt": "2026-12-07T03:43:46.721Z",
+  "lastSuccessfulRefreshAt": "2026-12-07T03:43:46.721Z",
   "articleCount": 300,
   "articles": [
+    {
+      "id": "article_0e893221c0f64b3f9463",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "NSA weighing restrictions on AI-powered cryptography work",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06",
+      "publishedAt": "2026-12-06T20:29:13.000Z",
+      "category": "Tools"
+    },
     {
       "id": "article_8f6efce2a35481b6f69b",
       "sourceId": "hacker-news",
@@ -5670,25 +5689,6 @@
         "headline-only"
       ],
       "url": "https://arxiv.org/abs/2612.05468",
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "category": "Policy"
-    },
-    {
-      "id": "article_4c44f4cc5c4da2aa185d",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Wand3D: Arm-as-Wand Calibration and Canonical 3D Lifting for Camera-Transferable Robot Manipulation",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.04817",
       "publishedAt": "2026-12-04T05:00:00.000Z",
       "category": "Policy"
     }
