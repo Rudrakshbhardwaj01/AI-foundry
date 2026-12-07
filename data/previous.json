@@ -1,10 +1,29 @@
 {
   "schemaVersion": 1,
-  "snapshotId": "snapshot_343b48b3f545cc9fd8b7",
-  "publishedAt": "2026-12-06T15:12:59.365Z",
-  "lastSuccessfulRefreshAt": "2026-12-06T15:12:59.365Z",
+  "snapshotId": "snapshot_75e3b6ccbe690e349a6c",
+  "publishedAt": "2026-12-06T22:26:31.457Z",
+  "lastSuccessfulRefreshAt": "2026-12-06T22:26:31.457Z",
   "articleCount": 300,
   "articles": [
+    {
+      "id": "article_8f6efce2a35481b6f69b",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "Learnings from running an LLM honeypot network",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://vectoral.com/blog/llm-honeypot-network",
+      "publishedAt": "2026-12-06T20:02:17.000Z",
+      "category": "Tools"
+    },
     {
       "id": "article_a9967f8f68dc6ceb97d2",
       "sourceId": "hacker-news",
@@ -5672,25 +5691,6 @@
       "url": "https://arxiv.org/abs/2612.04817",
       "publishedAt": "2026-12-04T05:00:00.000Z",
       "category": "Policy"
-    },
-    {
-      "id": "article_4ca6142cab93b7c2a163",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Evaluating Enterprise Agents From the Traces They Leave",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.05459",
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "category": "Tools"
     }
   ]
 }
