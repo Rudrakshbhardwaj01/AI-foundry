@@ -1,10 +1,64 @@
 {
   "schemaVersion": 1,
-  "snapshotId": "snapshot_98b90c6b9d39bb4b3a15",
-  "publishedAt": "2026-12-08T03:58:45.130Z",
-  "lastSuccessfulRefreshAt": "2026-12-08T03:58:45.130Z",
+  "snapshotId": "snapshot_74db79b11fce88d299da",
+  "publishedAt": "2026-12-08T15:20:35.954Z",
+  "lastSuccessfulRefreshAt": "2026-12-08T15:20:35.954Z",
   "articleCount": 300,
   "articles": [
+    {
+      "id": "article_f3554c405f4cebe098ee",
+      "sourceId": "github",
+      "sourceName": "GitHub",
+      "sourceType": "Release notes",
+      "title": "vllm: v0.35.0",
+      "description": "the default CUDA build moves from CUDA 13.0 to CUDA 13.2.1 with FlashInfer 0.7.6. and ROCm release images and wheels upgrade to ROCm 10.1 with AITER v0.1.30. and LoRA support for GLM-5.3-Flash () and GTE embedding/rerankers (, ). All release Docker images (CUDA, ROCm, XPU, CPU) build with Python 3.14 by default, and ROCm rocm101 wheels are Python 3.14 only (, ).",
+      "summaryMethod": "extractive",
+      "summaryContentSource": "content",
+      "summaryQuality": "high",
+      "summaryFlags": [
+        "deduplicated-or-filtered",
+        "url-cleaned"
+      ],
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
+      "publishedAt": "2026-12-08T11:07:57.000Z",
+      "category": "Open Source"
+    },
+    {
+      "id": "article_245fc81b5e99fea4aed8",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://carol-lyh.github.io/Jeveration",
+      "publishedAt": "2026-12-08T07:54:20.000Z",
+      "category": "Model Releases"
+    },
+    {
+      "id": "article_692562237375b896f506",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "sourceType": "Official announcement",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "description": "Millennium adopted OpenAI models early, and its investment, technology and operations teams have since worked with OpenAI to apply those capabilities to research and analysis, among other complex workflows. The agreement with Millennium adds to OpenAI’s work with financial institutions including the likes of JPMorgan Chase, Synchrony Bank, Morgan Stanley, Evercore, Customers Bank, and more.",
+      "summaryMethod": "extractive",
+      "summaryContentSource": "page:html:article",
+      "summaryQuality": "high",
+      "summaryFlags": [
+        "deduplicated-or-filtered"
+      ],
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "category": "Industry"
+    },
     {
       "id": "article_b9eccb9af51da1eda63c",
       "sourceId": "hacker-news",
@@ -23,6 +77,24 @@
       "url": "https://zhoujingyu.com/nedo",
       "publishedAt": "2026-12-08T02:03:23.000Z",
       "category": "Tools"
+    },
+    {
+      "id": "article_52a73c4ef543beb49f0b",
+      "sourceId": "hugging-face",
+      "sourceName": "Hugging Face",
+      "sourceType": "Blog post",
+      "title": "Post-quantum SSH on the Hub",
+      "description": "Since December 7, 2026, you can add ssh-mldsa44-ed25519 keys in your SSH key settings. Before the rotation, add the new knownhosts lines next to the old ones. OpenSSH supports it from 10.6. Proactive security upgrades like this are essential for building a more resilient and future-ready open-source ecosystem.",
+      "summaryMethod": "extractive",
+      "summaryContentSource": "page:html:main",
+      "summaryQuality": "high",
+      "summaryFlags": [
+        "deduplicated-or-filtered",
+        "url-cleaned"
+      ],
+      "url": "https://huggingface.co/blog/ssh-post-quantum",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "category": "Open Source"
     },
     {
       "id": "article_0dedd9eda0f20a7bf779",
@@ -5617,82 +5689,6 @@
       "url": "https://arxiv.org/abs/2612.07766",
       "publishedAt": "2026-12-07T05:00:00.000Z",
       "category": "Policy"
-    },
-    {
-      "id": "article_588f38f05735ee315ab8",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Surrogate Loss Gradient Descent in Variational Inequalities with Linear Approximation",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.06909",
-      "publishedAt": "2026-12-07T05:00:00.000Z",
-      "category": "Infrastructure"
-    },
-    {
-      "id": "article_58f2f22d726bcbf27fe2",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Lethe: A Physics-Initialized State-Space Policy for Closed-Loop Propofol Anesthesia",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.07308",
-      "publishedAt": "2026-12-07T05:00:00.000Z",
-      "category": "Policy"
-    },
-    {
-      "id": "article_58fa39c1852108ad4192",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Suspicion of the user outlasts a refused jailbreak through a neural circuit in language models",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.07331",
-      "publishedAt": "2026-12-07T05:00:00.000Z",
-      "category": "Open Source"
-    },
-    {
-      "id": "article_59903887d99fcfc913e2",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Discovering 3D Symmetries via Geometric Consistency",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.06421",
-      "publishedAt": "2026-12-07T05:00:00.000Z",
-      "category": "Infrastructure"
     }
   ]
 }

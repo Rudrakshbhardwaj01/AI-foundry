@@ -1,10 +1,80 @@
 {
   "schemaVersion": 1,
-  "snapshotId": "snapshot_d0483a4beff7006b8cbe",
-  "publishedAt": "2026-12-07T14:39:48.073Z",
-  "lastSuccessfulRefreshAt": "2026-12-07T14:39:48.073Z",
+  "snapshotId": "snapshot_98b90c6b9d39bb4b3a15",
+  "publishedAt": "2026-12-08T03:58:45.130Z",
+  "lastSuccessfulRefreshAt": "2026-12-08T03:58:45.130Z",
   "articleCount": 300,
   "articles": [
+    {
+      "id": "article_b9eccb9af51da1eda63c",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://zhoujingyu.com/nedo",
+      "publishedAt": "2026-12-08T02:03:23.000Z",
+      "category": "Tools"
+    },
+    {
+      "id": "article_0dedd9eda0f20a7bf779",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "sourceType": "Technical commentary",
+      "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+      "description": "I demonstrate the two biggest features to land in LLM this year, both from LLM 0.32 in August. The second is the llm openai endpoint command, which can be. 'describe this photo' -a pelicans. The video also includes a demo of a feature I added to datasette-llm today: an interface for managing with models are available within LLM for which purposes.",
+      "summaryMethod": "extractive",
+      "summaryContentSource": "content",
+      "summaryQuality": "high",
+      "summaryFlags": [
+        "deduplicated-or-filtered",
+        "url-cleaned"
+      ],
+      "url": "https://simonwillison.net/2026/Dec/7/llm",
+      "publishedAt": "2026-12-07T23:57:32.000Z",
+      "category": "Policy"
+    },
+    {
+      "id": "article_dfd20f7e94ec620ef707",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "Beyond the Theorem Economy",
+      "description": "In this time of upheaval in mathematics (speaking as a mathematician myself) I find Bessis one of the few people who doesn’t embellish and isn’t histrionic (in either the pro- or anti-AI directions), but who actually articulates very well what many mathematicians think and value, and why, without shying away from the hard questions we face as a profession. He’s a very good writer too.",
+      "summaryMethod": "extractive",
+      "summaryContentSource": "content",
+      "summaryQuality": "high",
+      "summaryFlags": [],
+      "url": "https://davidbessis.substack.com/p/beyond-the-theorem-economy",
+      "publishedAt": "2026-12-07T23:56:19.000Z",
+      "category": "Tools"
+    },
+    {
+      "id": "article_3318c2084c2c5cd4ea1c",
+      "sourceId": "import-ai",
+      "sourceName": "Import AI",
+      "sourceType": "Newsletter",
+      "title": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
+      "description": "The top three, Higgs TTS 3.1 (7.9%), OmniVoice (9.3%) and Higgs TTS 3 (10.5%), support nearly all 110 languages. Evidence from an 8-week case study (Horizon Labs, official website). guided by these predictions, researchers tested the drugs in thyroid cancer cell lines with low or undetectable GPNMB. I work at a place that builds the most powerful AI on the planet.",
+      "summaryMethod": "extractive",
+      "summaryContentSource": "content",
+      "summaryQuality": "high",
+      "summaryFlags": [
+        "deduplicated-or-filtered",
+        "url-cleaned"
+      ],
+      "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
+      "publishedAt": "2026-12-07T14:02:45.000Z",
+      "category": "Open Source"
+    },
     {
       "id": "article_807753d3a354e20e3e45",
       "sourceId": "hacker-news",
@@ -23,6 +93,24 @@
       "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
       "publishedAt": "2026-12-07T07:08:03.000Z",
       "category": "Tools"
+    },
+    {
+      "id": "article_9cd1dbfd6b7e7d336848",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "sourceType": "Technical commentary",
+      "title": "datasette-llm 0.3a0",
+      "description": "Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm. Changes are stored in Datasette's internal database, and the page shows a history of who changed what. Screenshot of a Datasette settings page. Choose which models Datasette plugins can use.",
+      "summaryMethod": "extractive",
+      "summaryContentSource": "content",
+      "summaryQuality": "high",
+      "summaryFlags": [
+        "deduplicated-or-filtered",
+        "url-cleaned"
+      ],
+      "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2",
+      "publishedAt": "2026-12-07T07:03:41.000Z",
+      "category": "Model Releases"
     },
     {
       "id": "article_b4259525580dd43fff1d",
@@ -2171,6 +2259,25 @@
       "category": "Infrastructure"
     },
     {
+      "id": "article_22a27d17231e2b8c608f",
+      "sourceId": "arxiv",
+      "sourceName": "arXiv",
+      "sourceType": "Research paper",
+      "title": "IPE: Inverse Physics Engine for Video",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://arxiv.org/abs/2612.06280",
+      "publishedAt": "2026-12-07T05:00:00.000Z",
+      "category": "Model Releases"
+    },
+    {
       "id": "article_2390196a0120e51effd6",
       "sourceId": "arxiv",
       "sourceName": "arXiv",
@@ -2587,6 +2694,25 @@
       "url": "https://arxiv.org/abs/2608.00026",
       "publishedAt": "2026-12-07T05:00:00.000Z",
       "category": "Infrastructure"
+    },
+    {
+      "id": "article_2b56566724b7c2790ef8",
+      "sourceId": "arxiv",
+      "sourceName": "arXiv",
+      "sourceType": "Research paper",
+      "title": "HieraJEPA: Hierarchical Masked Latent Prediction for Domain-Adaptive Object Detection",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://arxiv.org/abs/2612.05262",
+      "publishedAt": "2026-12-07T05:00:00.000Z",
+      "category": "Research"
     },
     {
       "id": "article_2ba5676c395bfd6bbf60",
@@ -4070,6 +4196,25 @@
       "category": "Safety"
     },
     {
+      "id": "article_43b345bb865347a149d4",
+      "sourceId": "arxiv",
+      "sourceName": "arXiv",
+      "sourceType": "Research paper",
+      "title": "Neural Network-Based Nonparametric Functional Regression under Anchored Tensor Representation",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://arxiv.org/abs/2612.04210",
+      "publishedAt": "2026-12-07T05:00:00.000Z",
+      "category": "Safety"
+    },
+    {
       "id": "article_4432cac50752c0fa4e82",
       "sourceId": "arxiv",
       "sourceName": "arXiv",
@@ -5548,158 +5693,6 @@
       "url": "https://arxiv.org/abs/2612.06421",
       "publishedAt": "2026-12-07T05:00:00.000Z",
       "category": "Infrastructure"
-    },
-    {
-      "id": "article_5a3fcea35a00a0793d22",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "NaviDrive: Navigation Reasoning with Intent-Specific Experts for End-to-End Autonomous Driving",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.07032",
-      "publishedAt": "2026-12-07T05:00:00.000Z",
-      "category": "Safety"
-    },
-    {
-      "id": "article_5a40755265d3cfeb1c56",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Memorization Justifies Spatial Cross-Validation: A Minimax Theory of Fold Geometry Under Dependence",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.07170",
-      "publishedAt": "2026-12-07T05:00:00.000Z",
-      "category": "Safety"
-    },
-    {
-      "id": "article_5a61894720d645f10f95",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Representing Uncertainty in Stochastic Programming Using SPNs",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.07687",
-      "publishedAt": "2026-12-07T05:00:00.000Z",
-      "category": "Policy"
-    },
-    {
-      "id": "article_5aaf1e6720b6da1580b8",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "SADe: Sparse-Atom Support Decontamination for Few-Shot Segmentation with Weak Support Annotations",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2607.24706",
-      "publishedAt": "2026-12-07T05:00:00.000Z",
-      "category": "Research"
-    },
-    {
-      "id": "article_5ae465abd53aef0bd553",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "RaZeR: Pushing the Limits of NVFP4 Quantization with Redundant Zero Remapping",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2501.04052",
-      "publishedAt": "2026-12-07T05:00:00.000Z",
-      "category": "Infrastructure"
-    },
-    {
-      "id": "article_5b2cbdabd15000c3193b",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Towards Updated Standards for Dictionary Examples for English Learners: An Evaluation Framework for ChatGPT-Generated Illustrative Sentences",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.06930",
-      "publishedAt": "2026-12-07T05:00:00.000Z",
-      "category": "Policy"
-    },
-    {
-      "id": "article_5b869804c1b55362ad08",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Perspective-Aware Visual Harm Anticipation with Pain Memory for Humanoid Safety",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.06981",
-      "publishedAt": "2026-12-07T05:00:00.000Z",
-      "category": "Safety"
-    },
-    {
-      "id": "article_5bc046c4c090873dd22e",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.07926",
-      "publishedAt": "2026-12-07T05:00:00.000Z",
-      "category": "Policy"
     }
   ]
 }
