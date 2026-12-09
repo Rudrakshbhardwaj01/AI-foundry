@@ -1,10 +1,159 @@
 {
   "schemaVersion": 1,
-  "snapshotId": "snapshot_74db79b11fce88d299da",
-  "publishedAt": "2026-12-08T15:20:35.954Z",
-  "lastSuccessfulRefreshAt": "2026-12-08T15:20:35.954Z",
+  "snapshotId": "snapshot_3269cbaefbf07870970e",
+  "publishedAt": "2026-12-09T01:24:06.586Z",
+  "lastSuccessfulRefreshAt": "2026-12-09T01:24:06.586Z",
   "articleCount": 300,
   "articles": [
+    {
+      "id": "article_b488ed02620e4112ccae",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "sourceType": "Technical commentary",
+      "title": "Earshot: speech to text that stays on your device",
+      "description": "I wrote about Cohere Transcript 2 Nano yesterday, and how I was able to get it working for real time transcription on my Mac. Robert Wittams used Opus 5.5 to help port the model to ONNX and quantiz it to 4 bits, reducing it in size to 290 MB.",
+      "summaryMethod": "extractive",
+      "summaryContentSource": "content",
+      "summaryQuality": "high",
+      "summaryFlags": [
+        "deduplicated-or-filtered",
+        "url-cleaned"
+      ],
+      "url": "https://simonwillison.net/2026/Dec/8/earshot",
+      "publishedAt": "2026-12-08T22:38:00.000Z",
+      "category": "Model Releases"
+    },
+    {
+      "id": "article_9011367389f6738ff3ea",
+      "sourceId": "hugging-face",
+      "sourceName": "Hugging Face",
+      "sourceType": "Blog post",
+      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "unsupported-length",
+        "fallback",
+        "deduplicated-or-filtered"
+      ],
+      "url": "https://huggingface.co/blog/allenai/specter3",
+      "publishedAt": "2026-12-08T20:06:21.000Z",
+      "category": "Open Source"
+    },
+    {
+      "id": "article_abe376fb9768748d836d",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "publishedAt": "2026-12-08T19:57:30.000Z",
+      "category": "Research"
+    },
+    {
+      "id": "article_d263345722524fcbd376",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "sourceType": "Technical commentary",
+      "title": "Quoting Anthropic",
+      "description": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on.",
+      "summaryMethod": "official_metadata",
+      "summaryContentSource": "page:open-graph:description",
+      "summaryQuality": "limited",
+      "summaryFlags": [
+        "below-target",
+        "source-excerpt"
+      ],
+      "url": "https://simonwillison.net/2026/Dec/8/anthropic",
+      "publishedAt": "2026-12-08T19:17:25.000Z",
+      "category": "Policy"
+    },
+    {
+      "id": "article_f84d61796201df82d7d8",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "sourceType": "Official announcement",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "description": "AI is helping security researchers uncover vulnerabilities in software that has been in use for decades. Some of the most time-consuming work in cybersecurity begins when that report arrives. On the SharePoint server we tested, doing so required an account with permission to add or edit site content. We jointly reported our findings to Microsoft with Searchlight Cyber and notified the U.",
+      "summaryMethod": "extractive",
+      "summaryContentSource": "page:html:article",
+      "summaryQuality": "high",
+      "summaryFlags": [
+        "deduplicated-or-filtered"
+      ],
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "publishedAt": "2026-12-08T18:00:00.000Z",
+      "category": "Model Releases"
+    },
+    {
+      "id": "article_b1ded6fe990927c1db0e",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "State of AI, 2026",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "publishedAt": "2026-12-08T17:00:16.000Z",
+      "category": "Tools"
+    },
+    {
+      "id": "article_717875d0766a9b0268f0",
+      "sourceId": "google-deepmind",
+      "sourceName": "Google DeepMind",
+      "sourceType": "Blog post",
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images",
+      "publishedAt": "2026-12-08T14:20:38.000Z",
+      "category": "Model Releases"
+    },
+    {
+      "id": "article_1550b7c341ad8e7c9e97",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "Local LLM development is here?",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here",
+      "publishedAt": "2026-12-08T11:43:29.000Z",
+      "category": "Tools"
+    },
     {
       "id": "article_f3554c405f4cebe098ee",
       "sourceId": "github",
@@ -22,6 +171,23 @@
       "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
       "publishedAt": "2026-12-08T11:07:57.000Z",
       "category": "Open Source"
+    },
+    {
+      "id": "article_27e1c88a5c1e5ed76304",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "sourceType": "Official announcement",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "description": "Perplexity’s users get long-horizon work done with GPT‑6 Astra and GPT‑6 Sol, while its engineers build with Codex and Daybreak. To support that mission, he’s helping build Perplexity’s agentic platform for knowledge work: Computer. Perplexity’s team uses Codex and GPT‑6 models to build its software, while Daybreak helps find security issues across systems.",
+      "summaryMethod": "extractive",
+      "summaryContentSource": "page:html:article",
+      "summaryQuality": "high",
+      "summaryFlags": [
+        "deduplicated-or-filtered"
+      ],
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "publishedAt": "2026-12-08T08:00:00.000Z",
+      "category": "Model Releases"
     },
     {
       "id": "article_245fc81b5e99fea4aed8",
@@ -5516,177 +5682,6 @@
         "headline-only"
       ],
       "url": "https://arxiv.org/abs/2612.07364",
-      "publishedAt": "2026-12-07T05:00:00.000Z",
-      "category": "Policy"
-    },
-    {
-      "id": "article_56b81b1623506821bf58",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "F$^{2}$DFNet: Frequency Feature Decomposition and Fusion Network With Differential Feature Enhancement for Optical-SAR Oriented Object Detection",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.06784",
-      "publishedAt": "2026-12-07T05:00:00.000Z",
-      "category": "Research"
-    },
-    {
-      "id": "article_5713f57e8d3765304aa3",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "VLPolypSeg: Video-Level Weakly Supervised Polyp Segmentation in Colonoscopy Videos",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.07183",
-      "publishedAt": "2026-12-07T05:00:00.000Z",
-      "category": "Infrastructure"
-    },
-    {
-      "id": "article_5726543885fd6f5dde61",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "ReMind: Selective Memory Access for Streaming Video Understanding",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.07124",
-      "publishedAt": "2026-12-07T05:00:00.000Z",
-      "category": "Tools"
-    },
-    {
-      "id": "article_577c7c2c24e0ff9681c2",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Human-AI Divergence in Ego-centric Action Recognition under Spatial and Spatiotemporal Manipulations",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2603.08317",
-      "publishedAt": "2026-12-07T05:00:00.000Z",
-      "category": "Open Source"
-    },
-    {
-      "id": "article_5785bb1e59de0a0113a3",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "LLMs as Implicit Imputers: Uncertainty Should Scale with Missing Information",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2605.13188",
-      "publishedAt": "2026-12-07T05:00:00.000Z",
-      "category": "Tools"
-    },
-    {
-      "id": "article_579e9622a8972c12e493",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Learning Individualized Dose Rules from Delayed Outcomes with Auxiliary Guidance",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.07443",
-      "publishedAt": "2026-12-07T05:00:00.000Z",
-      "category": "Policy"
-    },
-    {
-      "id": "article_57cbc08284e058a53c4d",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Scale-Resolved Diagnostics Reveal the Operational Boundaries of Plant Genomic Language Models",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.07703",
-      "publishedAt": "2026-12-07T05:00:00.000Z",
-      "category": "Safety"
-    },
-    {
-      "id": "article_57ec52a72af6c5a0ebc5",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "The Information Cost of Generalization in Quantum Learning of Cyclic Thresholds",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.06689",
-      "publishedAt": "2026-12-07T05:00:00.000Z",
-      "category": "Safety"
-    },
-    {
-      "id": "article_5838232bca7a5cb367c8",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Which Facts Deserve a Second Look? Certificate-Guided Evidence Reinspection for Neuro-Symbolic LLM Reasoning",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.07766",
       "publishedAt": "2026-12-07T05:00:00.000Z",
       "category": "Policy"
     }
