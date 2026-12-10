@@ -1,10 +1,157 @@
 {
   "schemaVersion": 1,
-  "snapshotId": "snapshot_92895818e7fee4a3b27f",
-  "publishedAt": "2026-12-09T13:14:47.834Z",
-  "lastSuccessfulRefreshAt": "2026-12-09T13:14:47.834Z",
+  "snapshotId": "snapshot_d72c8300bd1b0744b47f",
+  "publishedAt": "2026-12-10T04:25:27.831Z",
+  "lastSuccessfulRefreshAt": "2026-12-10T04:25:27.831Z",
   "articleCount": 300,
   "articles": [
+    {
+      "id": "article_dcffa86f599e74e2280e",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "sourceType": "Technical commentary",
+      "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+      "description": "datasette-llama-server is a brand new plugin for Datasette that uses a llama-server subprocess (from llama. cpp ) to serve local models that can then be prompted through Datasette Agent. In this video I demonstrate the new plugin running both Qwen 3.5 4B (2.7 GB) and Qwen 4 35B-A3B (58.8 GB) to explore data in Datasette, answer questions, and even build a custom dashboard using Datasette Apps.",
+      "summaryMethod": "extractive",
+      "summaryContentSource": "content",
+      "summaryQuality": "high",
+      "summaryFlags": [
+        "deduplicated-or-filtered",
+        "url-cleaned"
+      ],
+      "url": "https://simonwillison.net/2026/Dec/9/running-local-llms",
+      "publishedAt": "2026-12-09T23:56:27.000Z",
+      "category": "Open Source"
+    },
+    {
+      "id": "article_e98b615976ce1ee95866",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "sourceType": "Technical commentary",
+      "title": "datasette-llama-server 0.1a0",
+      "description": "The server also provides HTTP API endpoints for loading new models and checking on the server status. which enabled this new Datasette plugin. A disk space bar shows 158.4 GB free of 2.0 TB. Below are two model cards, unsloth/Qwen3.5-4B-GGUF (2.7 GB) and unsloth/Qwen3.6-27B-GGUF (16.8 GB), both Q4KM, Not loaded, 262,144 context, tagged tool calling and vision.",
+      "summaryMethod": "extractive",
+      "summaryContentSource": "content",
+      "summaryQuality": "high",
+      "summaryFlags": [
+        "deduplicated-or-filtered",
+        "url-cleaned"
+      ],
+      "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server",
+      "publishedAt": "2026-12-09T22:49:53.000Z",
+      "category": "Open Source"
+    },
+    {
+      "id": "article_a551cce8e8db0318a090",
+      "sourceId": "hugging-face",
+      "sourceName": "Hugging Face",
+      "sourceType": "Blog post",
+      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "unsupported-length",
+        "fallback",
+        "deduplicated-or-filtered"
+      ],
+      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+      "publishedAt": "2026-12-09T19:14:53.000Z",
+      "category": "Open Source"
+    },
+    {
+      "id": "article_f5469e6769f356f21736",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "sourceType": "Official announcement",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "description": "We are introducing automated, in-chat warnings for situations where a person appears to be fixated on violence. On average, accounts with the protections enabled sent 43% fewer messages indicating a potential risk of harm to others. As previously shared, we plan to publish our first Community Safety Report in early 2027.",
+      "summaryMethod": "extractive",
+      "summaryContentSource": "page:html:article",
+      "summaryQuality": "high",
+      "summaryFlags": [
+        "deduplicated-or-filtered"
+      ],
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "publishedAt": "2026-12-09T18:00:00.000Z",
+      "category": "Model Releases"
+    },
+    {
+      "id": "article_d411bba5d6d8d54440c8",
+      "sourceId": "hugging-face",
+      "sourceName": "Hugging Face",
+      "sourceType": "Blog post",
+      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "unsupported-length",
+        "fallback",
+        "deduplicated-or-filtered"
+      ],
+      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "publishedAt": "2026-12-09T17:04:49.000Z",
+      "category": "Open Source"
+    },
+    {
+      "id": "article_9979ec9089c9c4b856c5",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "sourceType": "Official announcement",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "description": "’ Our designers often ask us when we find a shape that improves airflow. This led to added drag at the rear, which outweighed the gains at the front. The goal is to find a design that performs better in simulation while meeting engineering constraints. Our work with Mazda raised a broader question: Can models use simulations to improve designs across other engineering domains?",
+      "summaryMethod": "extractive",
+      "summaryContentSource": "page:html:article",
+      "summaryQuality": "high",
+      "summaryFlags": [
+        "deduplicated-or-filtered",
+        "url-cleaned"
+      ],
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "publishedAt": "2026-12-09T16:00:00.000Z",
+      "category": "Research"
+    },
+    {
+      "id": "article_b7288ee278b15bb16e5d",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "Theta – A foundation model trained on neural network weights directly",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://weightspacelabs.ai/theta",
+      "publishedAt": "2026-12-09T14:59:58.000Z",
+      "category": "Model Releases"
+    },
+    {
+      "id": "article_c2928e5bcf2420812f1a",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "sourceType": "Official announcement",
+      "title": "How much water and electricity does AI use?",
+      "description": "The short answer is that different studies measure different things. Water use varies even more, in part because the data centers in our study use different cooling systems. A hypothetical one billion queries, with the same mix as our study, would use less than 3% of the electricity that TVs in U.",
+      "summaryMethod": "extractive",
+      "summaryContentSource": "page:html:article",
+      "summaryQuality": "high",
+      "summaryFlags": [
+        "deduplicated-or-filtered"
+      ],
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "publishedAt": "2026-12-09T09:00:00.000Z",
+      "category": "Research"
+    },
     {
       "id": "article_000db4e4eebc022babfd",
       "sourceId": "arxiv",
@@ -593,6 +740,25 @@
       "url": "https://arxiv.org/abs/2608.15109",
       "publishedAt": "2026-12-09T05:00:00.000Z",
       "category": "Tools"
+    },
+    {
+      "id": "article_055021c6ef4b51f898b0",
+      "sourceId": "arxiv",
+      "sourceName": "arXiv",
+      "sourceType": "Research paper",
+      "title": "$\\mu$Class: Object-aware Classification with Vision Foundation Models in Biomedical Imaging",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://arxiv.org/abs/2603.19802",
+      "publishedAt": "2026-12-09T05:00:00.000Z",
+      "category": "Open Source"
     },
     {
       "id": "article_05bbb58e8ae50f9511a9",
@@ -5530,177 +5696,6 @@
       "url": "https://arxiv.org/abs/2612.12225",
       "publishedAt": "2026-12-09T05:00:00.000Z",
       "category": "Policy"
-    },
-    {
-      "id": "article_47ea96ca915cbc15fc7d",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "SALAD: Achieve High-Sparsity Attention via Efficient Linear Attention Tuning for Video Diffusion Transformer",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2601.16515",
-      "publishedAt": "2026-12-09T05:00:00.000Z",
-      "category": "Infrastructure"
-    },
-    {
-      "id": "article_48189865e471827fb139",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Alters: Unifying Remote Sensing Generation and Dense Prediction via Image Editing",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.12872",
-      "publishedAt": "2026-12-09T05:00:00.000Z",
-      "category": "Tools"
-    },
-    {
-      "id": "article_4860e60195f1019311f1",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Weight Space Reasoning: Reading and Writing Weights of Computer Vision Models",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.13259",
-      "publishedAt": "2026-12-09T05:00:00.000Z",
-      "category": "Open Source"
-    },
-    {
-      "id": "article_4899a25e0db08cc31199",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "A Write-Path Reconciliation Leak in Shared Agent Memory",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.12108",
-      "publishedAt": "2026-12-09T05:00:00.000Z",
-      "category": "Tools"
-    },
-    {
-      "id": "article_493e8f5c85b39caffa83",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Well-posedness of neural turbulence closures and tangent dissipation",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2609.19647",
-      "publishedAt": "2026-12-09T05:00:00.000Z",
-      "category": "Research"
-    },
-    {
-      "id": "article_49578512919138244440",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "How Pairwise Feature Geometry Drives Curvature in Hyperbolic Neural Networks",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.12062",
-      "publishedAt": "2026-12-09T05:00:00.000Z",
-      "category": "Policy"
-    },
-    {
-      "id": "article_49610e94c84098a39f03",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Classify by Position, Not by Label: Deploying an LLM Pipeline to Make US Early Learning Standards Machine-Readable",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.13280",
-      "publishedAt": "2026-12-09T05:00:00.000Z",
-      "category": "Policy"
-    },
-    {
-      "id": "article_496412de36f3d6cb887b",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Group-Invariant Statistics Determine Embedding Geometry: Harmonic Analysis of Representations from Bach to the Night Sky",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2610.00647",
-      "publishedAt": "2026-12-09T05:00:00.000Z",
-      "category": "Research"
-    },
-    {
-      "id": "article_49cb8a1af57507d225c6",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Noesis: Enterprise Knowledge Retrieval Without Confabulation -- Conversations, Cross-Domain Synthesis, and Numerical Reasoning at Any Model Scale",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.13449",
-      "publishedAt": "2026-12-09T05:00:00.000Z",
-      "category": "Infrastructure"
     }
   ]
 }
