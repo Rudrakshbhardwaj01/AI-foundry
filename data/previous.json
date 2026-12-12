@@ -1,10 +1,137 @@
 {
   "schemaVersion": 1,
-  "snapshotId": "snapshot_041590c090a9280e34f8",
-  "publishedAt": "2026-12-11T10:06:55.153Z",
-  "lastSuccessfulRefreshAt": "2026-12-11T10:06:55.153Z",
+  "snapshotId": "snapshot_4bd72268cd033bf0e73e",
+  "publishedAt": "2026-12-12T03:36:05.853Z",
+  "lastSuccessfulRefreshAt": "2026-12-12T03:36:05.853Z",
   "articleCount": 300,
   "articles": [
+    {
+      "id": "article_6ba3f253536d4fb6e50b",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://eraofai.org/",
+      "publishedAt": "2026-12-12T01:34:36.000Z",
+      "category": "Tools"
+    },
+    {
+      "id": "article_91294a95567f449ef281",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "sourceType": "Technical commentary",
+      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+      "description": "The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest release of that plugin adds support for Datasette Agent, so you can get AI assistance constructing your GraphQL queries.",
+      "summaryMethod": "extractive",
+      "summaryContentSource": "content",
+      "summaryQuality": "high",
+      "summaryFlags": [
+        "deduplicated-or-filtered",
+        "url-cleaned"
+      ],
+      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette",
+      "publishedAt": "2026-12-11T23:52:35.000Z",
+      "category": "Tools"
+    },
+    {
+      "id": "article_bd2ae13ac6d0e0969af7",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "sourceType": "Official announcement",
+      "title": "Introducing GPT‑6.3 Astra",
+      "description": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work. GPT-6.3 Astra showed improvement in information recall on longer horizon tasks. With GPT‑6.3 Astra, we’re introducing persistent mode in Codex and the Responses API. We’ve also improved GPT-6.3 Astra’s ability to distinguish between disallowed and allowed requests.",
+      "summaryMethod": "extractive",
+      "summaryContentSource": "page:html:article",
+      "summaryQuality": "high",
+      "summaryFlags": [
+        "deduplicated-or-filtered"
+      ],
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "publishedAt": "2026-12-11T19:00:00.000Z",
+      "category": "Model Releases"
+    },
+    {
+      "id": "article_98957ec4be2f4a9a7093",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://arxiv.org/abs/2509.24372",
+      "publishedAt": "2026-12-11T17:12:56.000Z",
+      "category": "Tools"
+    },
+    {
+      "id": "article_3d21b02859e7c672bb06",
+      "sourceId": "google-deepmind",
+      "sourceName": "Google DeepMind",
+      "sourceType": "Blog post",
+      "title": "Easing power grid congestion",
+      "description": "Today, we introduce two new machine learning models, CANOS-PST and CANOS-Switch, that could help grid operators relieve power congestion in a fraction of the time traditional tools take. There is still significant work to move from research to live grid operations. We look forward to collaborating with transmission system operators, energy researchers, and the wider power systems community.",
+      "summaryMethod": "extractive",
+      "summaryContentSource": "page:html:main",
+      "summaryQuality": "high",
+      "summaryFlags": [
+        "deduplicated-or-filtered"
+      ],
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
+      "publishedAt": "2026-12-11T14:59:34.000Z",
+      "category": "Model Releases"
+    },
+    {
+      "id": "article_7dee4788398692dc5cf0",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+      "description": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models?",
+      "summaryMethod": "source_excerpt",
+      "summaryContentSource": "content",
+      "summaryQuality": "limited",
+      "summaryFlags": [
+        "below-target",
+        "source-excerpt"
+      ],
+      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "publishedAt": "2026-12-11T12:28:05.000Z",
+      "category": "Policy"
+    },
+    {
+      "id": "article_0caf2b8dcf937ea2c78b",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "OpenFace – A permanent archive for open-source AI models",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://openface.co/",
+      "publishedAt": "2026-12-11T08:57:01.000Z",
+      "category": "Open Source"
+    },
     {
       "id": "article_6ca3a9d3cc9a0f68647a",
       "sourceId": "hacker-news",
@@ -362,6 +489,25 @@
         "headline-only"
       ],
       "url": "https://arxiv.org/abs/2612.16572",
+      "publishedAt": "2026-12-11T05:00:00.000Z",
+      "category": "Infrastructure"
+    },
+    {
+      "id": "article_0410d71c2810b70c9df8",
+      "sourceId": "arxiv",
+      "sourceName": "arXiv",
+      "sourceType": "Research paper",
+      "title": "DiZO: Sample-Heterogeneity-Aware Direction Reweighting for Zeroth-Order Fine-Tuning of Large Language Models",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://arxiv.org/abs/2612.15221",
       "publishedAt": "2026-12-11T05:00:00.000Z",
       "category": "Infrastructure"
     },
@@ -2644,6 +2790,25 @@
       "category": "Policy"
     },
     {
+      "id": "article_211ce7d01beca3523ed4",
+      "sourceId": "arxiv",
+      "sourceName": "arXiv",
+      "sourceType": "Research paper",
+      "title": "Schema-Mem: Structured and Evolving Memory for Long-term Conversational Knowledge",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://arxiv.org/abs/2612.03541",
+      "publishedAt": "2026-12-11T05:00:00.000Z",
+      "category": "Tools"
+    },
+    {
       "id": "article_2134d0b575b4849d36f7",
       "sourceId": "arxiv",
       "sourceName": "arXiv",
@@ -2908,6 +3073,25 @@
       "url": "https://arxiv.org/abs/2612.16386",
       "publishedAt": "2026-12-11T05:00:00.000Z",
       "category": "Tools"
+    },
+    {
+      "id": "article_262e972e78bd424a6f0b",
+      "sourceId": "arxiv",
+      "sourceName": "arXiv",
+      "sourceType": "Research paper",
+      "title": "Performance Analysis of Deep Transfer Learning Models in Brain Tumor Classification",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://arxiv.org/abs/2612.15460",
+      "publishedAt": "2026-12-11T05:00:00.000Z",
+      "category": "Open Source"
     },
     {
       "id": "article_2653b51dc9b731edc511",
@@ -3193,6 +3377,25 @@
       "url": "https://arxiv.org/abs/2612.16090",
       "publishedAt": "2026-12-11T05:00:00.000Z",
       "category": "Tools"
+    },
+    {
+      "id": "article_2dc77d1d8ad373e1c5c6",
+      "sourceId": "arxiv",
+      "sourceName": "arXiv",
+      "sourceType": "Research paper",
+      "title": "Beyond Entropy: Self-Diagnostic Multi-Role Token Optimization for Video Reasoning",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://arxiv.org/abs/2610.03400",
+      "publishedAt": "2026-12-11T05:00:00.000Z",
+      "category": "Policy"
     },
     {
       "id": "article_2de1394785a1c506d083",
@@ -3535,6 +3738,25 @@
       "url": "https://arxiv.org/abs/2611.18307",
       "publishedAt": "2026-12-11T05:00:00.000Z",
       "category": "Infrastructure"
+    },
+    {
+      "id": "article_327fd78e2a0949ae135e",
+      "sourceId": "arxiv",
+      "sourceName": "arXiv",
+      "sourceType": "Research paper",
+      "title": "RadXAI: Evidence-Grounded and Verifiable Reasoning for Medical VLMs Using Radiology Data",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://arxiv.org/abs/2612.14150",
+      "publishedAt": "2026-12-11T05:00:00.000Z",
+      "category": "Tools"
     },
     {
       "id": "article_3324458f27769529338a",
@@ -5468,233 +5690,6 @@
         "headline-only"
       ],
       "url": "https://arxiv.org/abs/2508.10120",
-      "publishedAt": "2026-12-11T05:00:00.000Z",
-      "category": "Infrastructure"
-    },
-    {
-      "id": "article_4bcc6c3bf92122d9efa8",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "The Composition Band: Where Language Models Turn Context into Abstraction",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2603.29735",
-      "publishedAt": "2026-12-11T05:00:00.000Z",
-      "category": "Model Releases"
-    },
-    {
-      "id": "article_4d33c3b910a171268333",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "TWIST: Teacher-Weighted Initial-Noise Spherical Transform for Quality-Preserving Diversity in Distilled Diffusion Models",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2611.33895",
-      "publishedAt": "2026-12-11T05:00:00.000Z",
-      "category": "Infrastructure"
-    },
-    {
-      "id": "article_4d6d7c7038e0955ee882",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification",
-      "description": "Among these models, Claude Opus 5.5 with gringo syntax achieves the strongest performance. CatalyzeX Code Finder for Papers (What is CatalyzeX? arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Have an idea for a project that will add value for arXiv's community?",
-      "summaryMethod": "extractive",
-      "summaryContentSource": "page:html:main",
-      "summaryQuality": "high",
-      "summaryFlags": [
-        "deduplicated-or-filtered",
-        "url-cleaned"
-      ],
-      "url": "https://arxiv.org/abs/2612.15625",
-      "publishedAt": "2026-12-11T05:00:00.000Z",
-      "category": "Tools"
-    },
-    {
-      "id": "article_4d6f335fcbf6c205c789",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Diverse Style Transfer for Multiple Artists",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.16342",
-      "publishedAt": "2026-12-11T05:00:00.000Z",
-      "category": "Tools"
-    },
-    {
-      "id": "article_4d91f50ab9ef2aae1c1b",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Combinatorial grammar without lexical conservation in the Voynich codex",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.17262",
-      "publishedAt": "2026-12-11T05:00:00.000Z",
-      "category": "Research"
-    },
-    {
-      "id": "article_4de4bb9b1db7460805ab",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Towards Collaborative Intelligence: A Roadmap of Multi-Agent Collaboration",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.11426",
-      "publishedAt": "2026-12-11T05:00:00.000Z",
-      "category": "Tools"
-    },
-    {
-      "id": "article_4eb54dcc7202a5027166",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "A longitudinal dataset of courses, competencies and prerequisites from Russian university work programmes",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.16839",
-      "publishedAt": "2026-12-11T05:00:00.000Z",
-      "category": "Open Source"
-    },
-    {
-      "id": "article_4eb60899107b6912c048",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "CrypticBio: A Large Multimodal Dataset for Visually Confusing Species",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2505.14707",
-      "publishedAt": "2026-12-11T05:00:00.000Z",
-      "category": "Open Source"
-    },
-    {
-      "id": "article_4eb991bf65185607657e",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "HarnessWeaver: Continual Self-Improvement through Task-Conditioned Harness Composition and Model Routing",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.16328",
-      "publishedAt": "2026-12-11T05:00:00.000Z",
-      "category": "Tools"
-    },
-    {
-      "id": "article_4f32dea5c21847e6d658",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Screenshot or Text Memory for GUI Agents? Public Benchmarks Almost Never Test When Pixels Matter",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.16433",
-      "publishedAt": "2026-12-11T05:00:00.000Z",
-      "category": "Tools"
-    },
-    {
-      "id": "article_4f46219ee56e7467f564",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.16318",
-      "publishedAt": "2026-12-11T05:00:00.000Z",
-      "category": "Safety"
-    },
-    {
-      "id": "article_4f4655c10382f332215b",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Can Coding Agents Build Search Engines?",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.16984",
       "publishedAt": "2026-12-11T05:00:00.000Z",
       "category": "Infrastructure"
     }
