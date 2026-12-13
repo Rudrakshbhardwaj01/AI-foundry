@@ -1,10 +1,29 @@
 {
   "schemaVersion": 1,
-  "snapshotId": "snapshot_4bd72268cd033bf0e73e",
-  "publishedAt": "2026-12-12T03:36:05.853Z",
-  "lastSuccessfulRefreshAt": "2026-12-12T03:36:05.853Z",
+  "snapshotId": "snapshot_3ce807d6b43a43dcf28c",
+  "publishedAt": "2026-12-12T19:16:40.177Z",
+  "lastSuccessfulRefreshAt": "2026-12-12T19:16:40.177Z",
   "articleCount": 300,
   "articles": [
+    {
+      "id": "article_4c9993d3c3c47ce29064",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling",
+      "publishedAt": "2026-12-12T06:09:21.000Z",
+      "category": "Research"
+    },
     {
       "id": "article_6ba3f253536d4fb6e50b",
       "sourceId": "hacker-news",
@@ -5671,25 +5690,6 @@
         "headline-only"
       ],
       "url": "https://arxiv.org/abs/2612.17228",
-      "publishedAt": "2026-12-11T05:00:00.000Z",
-      "category": "Infrastructure"
-    },
-    {
-      "id": "article_4bc90bb9da600ec97ece",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Machine Learning for Cloud Detection in IASI Measurements: A Data-Driven SVM Approach with Physical Constraints",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2508.10120",
       "publishedAt": "2026-12-11T05:00:00.000Z",
       "category": "Infrastructure"
     }
