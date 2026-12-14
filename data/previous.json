@@ -1,10 +1,66 @@
 {
   "schemaVersion": 1,
-  "snapshotId": "snapshot_3ce807d6b43a43dcf28c",
-  "publishedAt": "2026-12-12T19:16:40.177Z",
-  "lastSuccessfulRefreshAt": "2026-12-12T19:16:40.177Z",
+  "snapshotId": "snapshot_527b7e6d4ad880cb638f",
+  "publishedAt": "2026-12-13T23:59:48.199Z",
+  "lastSuccessfulRefreshAt": "2026-12-13T23:59:48.199Z",
   "articleCount": 300,
   "articles": [
+    {
+      "id": "article_361851f7e14feba4b3ed",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "sourceType": "Technical commentary",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "description": "Annoyingly, that tool doesn't expose the exact version of the underlying image model, but I expect it's ChatGPT Images 2.6, which was released on November 4th. A pelican pedals through water, then shows a phone to a crying kitten on a raft. I had it provide me a zip file with all of the build scripts, which I've pushed to this GitHub repository.",
+      "summaryMethod": "extractive",
+      "summaryContentSource": "content",
+      "summaryQuality": "high",
+      "summaryFlags": [
+        "deduplicated-or-filtered",
+        "url-cleaned"
+      ],
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
+      "publishedAt": "2026-12-13T22:16:51.000Z",
+      "category": "Model Releases"
+    },
+    {
+      "id": "article_11ad36c0242125e6d6ce",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "publishedAt": "2026-12-13T19:06:06.000Z",
+      "category": "Tools"
+    },
+    {
+      "id": "article_1ae7e6481bff648333a2",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models",
+      "publishedAt": "2026-12-12T21:18:38.000Z",
+      "category": "Tools"
+    },
     {
       "id": "article_4c9993d3c3c47ce29064",
       "sourceId": "hacker-news",
@@ -5635,63 +5691,6 @@
       "url": "https://arxiv.org/abs/2612.16836",
       "publishedAt": "2026-12-11T05:00:00.000Z",
       "category": "Model Releases"
-    },
-    {
-      "id": "article_4b686a46f6ab596d912e",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Uncertainty as an Underconstrained Axis in Lossy Compression",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.16217",
-      "publishedAt": "2026-12-11T05:00:00.000Z",
-      "category": "Research"
-    },
-    {
-      "id": "article_4b74a892f298a44fe982",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Cross-Lingual Parity in Candidate-Job Matching: Twin-Rank Evaluation of Multilingual Resume Retrieval",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.16923",
-      "publishedAt": "2026-12-11T05:00:00.000Z",
-      "category": "Policy"
-    },
-    {
-      "id": "article_4b8fc0ba3b5c6d9592d0",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "AgentOpt v0.2 Technical Report: Cost-Efficient Multi-Objective Client-Side Optimization for LLM Agent Systems",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.17228",
-      "publishedAt": "2026-12-11T05:00:00.000Z",
-      "category": "Infrastructure"
     }
   ]
 }
