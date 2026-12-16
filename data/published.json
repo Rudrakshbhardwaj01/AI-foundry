@@ -1,10 +1,302 @@
 {
   "schemaVersion": 1,
-  "snapshotId": "snapshot_cb00e361c0b6a8518ce0",
-  "publishedAt": "2026-12-15T11:10:14.867Z",
-  "lastSuccessfulRefreshAt": "2026-12-15T11:10:14.867Z",
+  "snapshotId": "snapshot_c9ba92e6ccd172eb0e17",
+  "publishedAt": "2026-12-16T05:09:13.391Z",
+  "lastSuccessfulRefreshAt": "2026-12-16T05:09:13.391Z",
   "articleCount": 300,
   "articles": [
+    {
+      "id": "article_74beff4715bf309add43",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "AI attack tools are making margin calls on tech debt",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt",
+      "publishedAt": "2026-12-16T03:26:39.000Z",
+      "category": "Tools"
+    },
+    {
+      "id": "article_715cee795ad988349ba9",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "We call upon Congress to protect open source and open-weight A.I.",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback"
+      ],
+      "url": "https://openintelligence.foundation/protect-open-models",
+      "publishedAt": "2026-12-16T00:36:57.000Z",
+      "category": "Open Source"
+    },
+    {
+      "id": "article_160d6b5904747b2cba93",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "Gemini Decision 2",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback"
+      ],
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2",
+      "publishedAt": "2026-12-15T22:07:20.000Z",
+      "category": "Model Releases"
+    },
+    {
+      "id": "article_9df2d07bddcaab0d690c",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "AI was cheap until we couldn't work without it",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it",
+      "publishedAt": "2026-12-15T21:57:34.000Z",
+      "category": "Tools"
+    },
+    {
+      "id": "article_5daba707da6a98588499",
+      "sourceId": "google-deepmind",
+      "sourceName": "Google DeepMind",
+      "sourceType": "Blog post",
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
+      "publishedAt": "2026-12-15T18:01:30.000Z",
+      "category": "Model Releases"
+    },
+    {
+      "id": "article_d6c51733b62d94bc51c1",
+      "sourceId": "hugging-face",
+      "sourceName": "Hugging Face",
+      "sourceType": "Blog post",
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "deduplicated-or-filtered"
+      ],
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "publishedAt": "2026-12-15T18:00:53.000Z",
+      "category": "Model Releases"
+    },
+    {
+      "id": "article_17099d1aa9782b4e9714",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "sourceType": "Official announcement",
+      "title": "The judgement bubble",
+      "description": "Simply because high-quality advice is available doesn’t mean it is worth you hearing it. The courtroom lawyer comes with briefs and research and questions prepared by others months ago. The part left unscripted can become more intellectually demanding precisely because the script has improved. We will make kids write and research and do all sorts of things AI automates for adults.",
+      "summaryMethod": "extractive",
+      "summaryContentSource": "page:html:article",
+      "summaryQuality": "high",
+      "summaryFlags": [
+        "deduplicated-or-filtered"
+      ],
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "publishedAt": "2026-12-15T18:00:00.000Z",
+      "category": "Model Releases"
+    },
+    {
+      "id": "article_5a886fdb7c4b3718592b",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "sourceType": "Official announcement",
+      "title": "Dynamic Weird Machine Programming",
+      "description": "When we started building Aardvark nearly two years ago, we learned that finding bugs was often much easier than validating them. Measuring the first term increasingly means asking a capable model to exploit the bug, with an experienced researcher guiding it. The model can determine AVX-512 support at runtime. F5 released fixes for NGINX Open Source in versions 1.31.9 and 1.30.7.",
+      "summaryMethod": "extractive",
+      "summaryContentSource": "page:html:article",
+      "summaryQuality": "high",
+      "summaryFlags": [
+        "deduplicated-or-filtered"
+      ],
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "publishedAt": "2026-12-15T18:00:00.000Z",
+      "category": "Research"
+    },
+    {
+      "id": "article_cc3f8ab7d9f42f7a575d",
+      "sourceId": "google-deepmind",
+      "sourceName": "Google DeepMind",
+      "sourceType": "Blog post",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
+      "publishedAt": "2026-12-15T17:53:30.000Z",
+      "category": "Model Releases"
+    },
+    {
+      "id": "article_37740b23b1343c9a8f83",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "sourceType": "Technical commentary",
+      "title": "Ask HN: How do I stop getting dumber",
+      "description": "My comment on Ask HN: How do I stop getting dumber — Hacker News. In an interview in the \"Coders at Work\" book he said (paraphrasing) that he kept on finding that learning new, lower layers of the stack paid off. I'm having a ton of fun getting it to build me interactive explainers for things at the moment, for example.",
+      "summaryMethod": "extractive",
+      "summaryContentSource": "content",
+      "summaryQuality": "high",
+      "summaryFlags": [
+        "deduplicated-or-filtered",
+        "url-cleaned"
+      ],
+      "url": "https://simonwillison.net/2026/Dec/15/hn-50906511",
+      "publishedAt": "2026-12-15T15:58:40.000Z",
+      "category": "Policy"
+    },
+    {
+      "id": "article_c3dc3cb15728f9437320",
+      "sourceId": "hugging-face",
+      "sourceName": "Hugging Face",
+      "sourceType": "Blog post",
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "unsupported-length",
+        "fallback",
+        "deduplicated-or-filtered"
+      ],
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "publishedAt": "2026-12-15T15:47:52.000Z",
+      "category": "Open Source"
+    },
+    {
+      "id": "article_db2d58422e9ec03fbdd5",
+      "sourceId": "hugging-face",
+      "sourceName": "Hugging Face",
+      "sourceType": "Blog post",
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "description": "If another model can make substantially better predictions, we have identified a demonstrable opportunity for improvement. The empirical optimality gap distinguishes hard tasks from opportunities for improvement. Applying the same pipeline to TabICL V2 improves mean normalized AUC from 0.837 to 0.868 across 177 datasets, compared with 0.850 for compute-matched conventional fine-tuning. Adaptation improves AUC by 1.7 percentage points.",
+      "summaryMethod": "extractive",
+      "summaryContentSource": "page:html:main",
+      "summaryQuality": "high",
+      "summaryFlags": [
+        "deduplicated-or-filtered"
+      ],
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "publishedAt": "2026-12-15T15:13:08.000Z",
+      "category": "Open Source"
+    },
+    {
+      "id": "article_a0d3410dd15e578fe173",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "Go Contributions in the LLM Era",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://go.dev/blog/llm-era",
+      "publishedAt": "2026-12-15T14:53:47.000Z",
+      "category": "Tools"
+    },
+    {
+      "id": "article_952434c87fa2b18143bf",
+      "sourceId": "google-deepmind",
+      "sourceName": "Google DeepMind",
+      "sourceType": "Blog post",
+      "title": "Gemini Decision 2: A frontier decision model",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model",
+      "publishedAt": "2026-12-15T09:55:26.000Z",
+      "category": "Model Releases"
+    },
+    {
+      "id": "article_8e3f3aa25d66bbca36e6",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "sourceType": "Official announcement",
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "description": "For Vibin, that second measure is the clearest sign of whether engineers trust mReview. Then, a separate agent checks each finding. If it can’t point to code that supports the finding, mReview leaves it out of the comments on the pull request. More than 1 million businesses around the world are achieving meaningful results with OpenAI.",
+      "summaryMethod": "extractive",
+      "summaryContentSource": "page:html:article",
+      "summaryQuality": "high",
+      "summaryFlags": [
+        "deduplicated-or-filtered"
+      ],
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "publishedAt": "2026-12-15T08:00:00.000Z",
+      "category": "Safety"
+    },
+    {
+      "id": "article_a8b9b17a3ba47fe6ba5a",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "sourceType": "Official announcement",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "description": "We exclude other products, which accounted for 3.5% of measured output tokens in November 2026. When ChatGPT launched in 2022 it kicked off the era of AI chatbots. In 2024, OpenAI introduced reasoning models capable of solving complex problems. Its AI agent continuously analyzes how customers use its products, identifies opportunities for improvement and proposes solutions.",
+      "summaryMethod": "extractive",
+      "summaryContentSource": "page:html:article",
+      "summaryQuality": "high",
+      "summaryFlags": [
+        "deduplicated-or-filtered"
+      ],
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "publishedAt": "2026-12-15T06:00:00.000Z",
+      "category": "Industry"
+    },
     {
       "id": "article_0012aeeadd72b31e3fb7",
       "sourceId": "arxiv",
@@ -5398,310 +5690,6 @@
       "url": "https://arxiv.org/abs/2612.20557",
       "publishedAt": "2026-12-15T05:00:00.000Z",
       "category": "Policy"
-    },
-    {
-      "id": "article_23592e85c12ac8ece74a",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Fish Audio Realtime1-Mini Technical Report",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.21664",
-      "publishedAt": "2026-12-15T05:00:00.000Z",
-      "category": "Tools"
-    },
-    {
-      "id": "article_23854252fe2dd3350b64",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Uproot: Black-Box Discovery of Re-Derivation Routes for Fact Forgetting in LLM Agent Memory",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.21492",
-      "publishedAt": "2026-12-15T05:00:00.000Z",
-      "category": "Policy"
-    },
-    {
-      "id": "article_2388feae6eb204c183f3",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Deep Transfer Learning: Model Framework and Error Analysis",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2410.09383",
-      "publishedAt": "2026-12-15T05:00:00.000Z",
-      "category": "Safety"
-    },
-    {
-      "id": "article_23aefefc02f68c4be7e3",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "P$^3$GPT: A Dynamic Penetration Path Planning Framework for Cybersecurity Assessment Driven by LLMs",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.20711",
-      "publishedAt": "2026-12-15T05:00:00.000Z",
-      "category": "Safety"
-    },
-    {
-      "id": "article_23e5f389fdd1f0feb947",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "LLM-SoccerArena: Benchmarking LLMs on Real-World Predictions in Sports",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2607.24573",
-      "publishedAt": "2026-12-15T05:00:00.000Z",
-      "category": "Open Source"
-    },
-    {
-      "id": "article_23eba7dc95321719fa06",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "OrganLens: Organ-Specific Representation Learning for CT Foundation Models",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2607.25164",
-      "publishedAt": "2026-12-15T05:00:00.000Z",
-      "category": "Infrastructure"
-    },
-    {
-      "id": "article_24214602cc26c7e0a3af",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Distilling Small Query Planners for Catalog Search: What Should the Training Data Contain?",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.21192",
-      "publishedAt": "2026-12-15T05:00:00.000Z",
-      "category": "Infrastructure"
-    },
-    {
-      "id": "article_2440722993e2678e64d6",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Lease: Certified Reuse of Sparse Attention Routes for Long-Context Decoding",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.21489",
-      "publishedAt": "2026-12-15T05:00:00.000Z",
-      "category": "Open Source"
-    },
-    {
-      "id": "article_244286f7d67c6b60d311",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "The Nature of Optimization in Deep Learning",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.12284",
-      "publishedAt": "2026-12-15T05:00:00.000Z",
-      "category": "Research"
-    },
-    {
-      "id": "article_244acf159554c97fade5",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Adaptive Supervision of Coding Agents for Test Generation",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2607.08983",
-      "publishedAt": "2026-12-15T05:00:00.000Z",
-      "category": "Tools"
-    },
-    {
-      "id": "article_2480ca005c3325016b77",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Rescuing Zero-Gradient Groups in Agent Reinforcement Learning through Execution-Certified Hindsight Relabeling",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.22000",
-      "publishedAt": "2026-12-15T05:00:00.000Z",
-      "category": "Policy"
-    },
-    {
-      "id": "article_249bcdb607ba7bc5235c",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Randomized Kriging Believer for Parallel Bayesian Optimization with Regret Bounds",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2603.01470",
-      "publishedAt": "2026-12-15T05:00:00.000Z",
-      "category": "Research"
-    },
-    {
-      "id": "article_24d33e772bd12325c8e9",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "A Bayesian-Neural Small Area Estimation Framework for Food Crisis Forecasting with High-Frequency Household Surveys",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.21233",
-      "publishedAt": "2026-12-15T05:00:00.000Z",
-      "category": "Tools"
-    },
-    {
-      "id": "article_24d7b5660de93f2295f1",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Factor Rank: A Canonical Algebraic Generalization of Tree Decision Diagrams",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2611.10842",
-      "publishedAt": "2026-12-15T05:00:00.000Z",
-      "category": "Research"
-    },
-    {
-      "id": "article_251eb6cc53056604fc06",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "TKG-DM: Training-free Chroma Key Content Generation Diffusion Model",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2411.15580",
-      "publishedAt": "2026-12-15T05:00:00.000Z",
-      "category": "Model Releases"
-    },
-    {
-      "id": "article_2553bb25a3f418f3147c",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "PaperArena: An Evaluation Benchmark for Tool-Augmented Agentic Reasoning on Scientific Literature",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2510.10909",
-      "publishedAt": "2026-12-15T05:00:00.000Z",
-      "category": "Tools"
     }
   ]
 }
