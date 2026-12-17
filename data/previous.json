@@ -1,10 +1,85 @@
 {
   "schemaVersion": 1,
-  "snapshotId": "snapshot_b6f9766ded75766d7090",
-  "publishedAt": "2026-12-16T16:13:42.402Z",
-  "lastSuccessfulRefreshAt": "2026-12-16T16:13:42.402Z",
+  "snapshotId": "snapshot_1bf9a764c92e8eb958ad",
+  "publishedAt": "2026-12-16T23:10:14.348Z",
+  "lastSuccessfulRefreshAt": "2026-12-16T23:10:14.348Z",
   "articleCount": 300,
   "articles": [
+    {
+      "id": "article_2f9607544276d9798c27",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "sourceType": "Technical commentary",
+      "title": "xkcd 3338: Internet Friends",
+      "description": "Today's xkcd is beautiful, and worth spending some time with (it's a long one).",
+      "summaryMethod": "official_metadata",
+      "summaryContentSource": "page:open-graph:description",
+      "summaryQuality": "limited",
+      "summaryFlags": [
+        "below-target",
+        "source-excerpt"
+      ],
+      "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends",
+      "publishedAt": "2026-12-16T22:17:40.000Z",
+      "category": "Tools"
+    },
+    {
+      "id": "article_32138b60234b539511fb",
+      "sourceId": "google-deepmind",
+      "sourceName": "Google DeepMind",
+      "sourceType": "Blog post",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+      "publishedAt": "2026-12-16T20:03:38.000Z",
+      "category": "Model Releases"
+    },
+    {
+      "id": "article_49b13f2a258d87002d3a",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "AI undermines decades of research on effective problem solving",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding",
+      "publishedAt": "2026-12-16T16:23:17.000Z",
+      "category": "Research"
+    },
+    {
+      "id": "article_083576a461f4ba090c91",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "Allstate has been attacked almost continuously by AI tools",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://www.allstate.com/serviceupdate",
+      "publishedAt": "2026-12-16T16:22:03.000Z",
+      "category": "Tools"
+    },
     {
       "id": "article_8fd1acf28955f525f1e1",
       "sourceId": "google-deepmind",
@@ -1469,6 +1544,25 @@
       "category": "Policy"
     },
     {
+      "id": "article_0fe8edcb577236a3269a",
+      "sourceId": "arxiv",
+      "sourceName": "arXiv",
+      "sourceType": "Research paper",
+      "title": "360{\\deg}-JEPA: Latent Prediction Is All You Need",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://arxiv.org/abs/2612.22573",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "category": "Infrastructure"
+    },
+    {
       "id": "article_104b9d22317f438b0386",
       "sourceId": "arxiv",
       "sourceName": "arXiv",
@@ -1789,6 +1883,25 @@
       "url": "https://arxiv.org/abs/2612.23806",
       "publishedAt": "2026-12-16T05:00:00.000Z",
       "category": "Infrastructure"
+    },
+    {
+      "id": "article_13c6195aeecb36aada4f",
+      "sourceId": "arxiv",
+      "sourceName": "arXiv",
+      "sourceType": "Research paper",
+      "title": "Sim2Signal: Sim-to-Real Benchmarks for Traffic Signal Control",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://arxiv.org/abs/2609.01676",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "category": "Policy"
     },
     {
       "id": "article_13f514f79e7ca181c94c",
@@ -5458,6 +5571,25 @@
       "category": "Safety"
     },
     {
+      "id": "article_43742c2436d83de44b42",
+      "sourceId": "arxiv",
+      "sourceName": "arXiv",
+      "sourceType": "Research paper",
+      "title": "SMetric: Rethink LLM Scheduling for Serving Agents with Balanced Session-centric Scheduling",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://arxiv.org/abs/2607.08565",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "category": "Infrastructure"
+    },
+    {
       "id": "article_43afc93d3a2175d630e0",
       "sourceId": "arxiv",
       "sourceName": "arXiv",
@@ -5568,139 +5700,6 @@
         "headline-only"
       ],
       "url": "https://arxiv.org/abs/2612.23970",
-      "publishedAt": "2026-12-16T05:00:00.000Z",
-      "category": "Safety"
-    },
-    {
-      "id": "article_46035f2edc05cc77e556",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Samanvaya: A Common Grammatical Tagset for Indian Languages",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.24850",
-      "publishedAt": "2026-12-16T05:00:00.000Z",
-      "category": "Research"
-    },
-    {
-      "id": "article_4647f96ce8148c443521",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "SphereShift-JEPA: Difficulty-Guided Spherical Mask Shifting for Panoramic Representation Learning",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.24306",
-      "publishedAt": "2026-12-16T05:00:00.000Z",
-      "category": "Tools"
-    },
-    {
-      "id": "article_464a13f8726b0f6c0479",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Generative Aircraft Trajectory Prediction with Flow Matching Conditioned on Air Traffic Control Transcription",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.19422",
-      "publishedAt": "2026-12-16T05:00:00.000Z",
-      "category": "Tools"
-    },
-    {
-      "id": "article_464c6bab3a4ee62eb3af",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Online Automatic Preconditioning for Physics-Informed Training of Neural Operators",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.23320",
-      "publishedAt": "2026-12-16T05:00:00.000Z",
-      "category": "Research"
-    },
-    {
-      "id": "article_46e07f40b75e5385c092",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "The Deepfake Hydra: An empirical audit of open-weights deepfake models post-takedown",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.23104",
-      "publishedAt": "2026-12-16T05:00:00.000Z",
-      "category": "Tools"
-    },
-    {
-      "id": "article_46e45d2c03f07a5bc870",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "MoMA: Query-Anchored Moment Merging for Reusable Video KV Caches",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.24377",
-      "publishedAt": "2026-12-16T05:00:00.000Z",
-      "category": "Model Releases"
-    },
-    {
-      "id": "article_46e7583163dabdde68d1",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Guarding Agentic Conversations: Safety based Guard Models and Multi-Label Benchmark for Realtime Agent-to-Agent Traffic",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.23324",
       "publishedAt": "2026-12-16T05:00:00.000Z",
       "category": "Safety"
     }
