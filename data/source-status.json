@@ -6,8 +6,8 @@
     "accessMethod": "rss",
     "itemCount": 1473,
     "attempts": 13,
-    "lastAttemptAt": "2026-12-17T10:17:31.357Z",
-    "lastSuccessfulFetchAt": "2026-12-17T10:17:31.357Z",
+    "lastAttemptAt": "2026-12-17T16:47:17.537Z",
+    "lastSuccessfulFetchAt": "2026-12-17T16:47:17.537Z",
     "error": null
   },
   "google-deepmind": {
@@ -17,8 +17,8 @@
     "accessMethod": "rss",
     "itemCount": 100,
     "attempts": 13,
-    "lastAttemptAt": "2026-12-17T10:17:33.128Z",
-    "lastSuccessfulFetchAt": "2026-12-17T10:17:33.128Z",
+    "lastAttemptAt": "2026-12-17T16:47:20.048Z",
+    "lastSuccessfulFetchAt": "2026-12-17T16:47:20.048Z",
     "error": null
   },
   "anthropic": {
@@ -44,8 +44,8 @@
     "accessMethod": "rss",
     "itemCount": 1287,
     "attempts": 17,
-    "lastAttemptAt": "2026-12-17T10:17:37.369Z",
-    "lastSuccessfulFetchAt": "2026-12-17T10:17:37.369Z",
+    "lastAttemptAt": "2026-12-17T16:47:22.264Z",
+    "lastSuccessfulFetchAt": "2026-12-17T16:47:22.264Z",
     "error": null
   },
   "hugging-face": {
@@ -53,10 +53,10 @@
     "name": "Hugging Face",
     "status": "success",
     "accessMethod": "rss",
-    "itemCount": 941,
+    "itemCount": 943,
     "attempts": 13,
-    "lastAttemptAt": "2026-12-17T10:17:38.081Z",
-    "lastSuccessfulFetchAt": "2026-12-17T10:17:38.081Z",
+    "lastAttemptAt": "2026-12-17T16:47:22.967Z",
+    "lastSuccessfulFetchAt": "2026-12-17T16:47:22.967Z",
     "error": null
   },
   "mit-technology-review": {
@@ -74,8 +74,8 @@
     "accessMethod": "atom",
     "itemCount": 8,
     "attempts": 5,
-    "lastAttemptAt": "2026-12-17T10:17:40.156Z",
-    "lastSuccessfulFetchAt": "2026-12-17T10:17:40.156Z",
+    "lastAttemptAt": "2026-12-17T16:47:24.053Z",
+    "lastSuccessfulFetchAt": "2026-12-17T16:47:24.053Z",
     "error": null
   },
   "import-ai": {
@@ -85,7 +85,7 @@
     "accessMethod": "rss",
     "itemCount": 0,
     "attempts": 3,
-    "lastAttemptAt": "2026-12-17T10:17:40.390Z",
+    "lastAttemptAt": "2026-12-17T16:47:24.533Z",
     "lastSuccessfulFetchAt": "2026-12-14T13:49:30.347Z",
     "error": "Feed request failed after 3 attempts: HTTP 403"
   },
@@ -110,10 +110,10 @@
     "name": "Hacker News",
     "status": "success",
     "accessMethod": "hacker-news-api",
-    "itemCount": 3,
+    "itemCount": 2,
     "attempts": 31,
-    "lastAttemptAt": "2026-12-17T10:17:40.782Z",
-    "lastSuccessfulFetchAt": "2026-12-17T10:17:40.782Z",
+    "lastAttemptAt": "2026-12-17T16:47:24.943Z",
+    "lastSuccessfulFetchAt": "2026-12-17T16:47:24.943Z",
     "error": null
   },
   "the-batch": {
@@ -155,8 +155,8 @@
     "accessMethod": "github-releases",
     "itemCount": 3,
     "attempts": 2,
-    "lastAttemptAt": "2026-12-17T10:17:42.551Z",
-    "lastSuccessfulFetchAt": "2026-12-17T10:17:42.551Z",
+    "lastAttemptAt": "2026-12-17T16:47:26.761Z",
+    "lastSuccessfulFetchAt": "2026-12-17T16:47:26.761Z",
     "error": null
   },
   "semianalysis": {
