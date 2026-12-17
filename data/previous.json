@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "snapshotId": "snapshot_a31c2ac172de330ae39b",
-  "publishedAt": "2026-12-17T10:17:43.193Z",
-  "lastSuccessfulRefreshAt": "2026-12-17T10:17:43.193Z",
+  "snapshotId": "snapshot_39aa8d2ff92d5446cda1",
+  "publishedAt": "2026-12-17T16:47:27.459Z",
+  "lastSuccessfulRefreshAt": "2026-12-17T16:47:27.459Z",
   "articleCount": 300,
   "articles": [
     {
@@ -1561,6 +1561,25 @@
       "url": "https://arxiv.org/abs/2612.25570",
       "publishedAt": "2026-12-17T05:00:00.000Z",
       "category": "Safety"
+    },
+    {
+      "id": "article_1ab5e6de7ba381a0b088",
+      "sourceId": "arxiv",
+      "sourceName": "arXiv",
+      "sourceType": "Research paper",
+      "title": "B-PAC: Training Ten Million Logic Gates Without Real Numbers",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://arxiv.org/abs/2612.23184",
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "category": "Infrastructure"
     },
     {
       "id": "article_1ac5931a0406d0bfcf87",
@@ -4373,6 +4392,25 @@
       "category": "Safety"
     },
     {
+      "id": "article_47b9588abd6b262cc762",
+      "sourceId": "arxiv",
+      "sourceName": "arXiv",
+      "sourceType": "Research paper",
+      "title": "WaMod: Visually Conditioned Weight-Aware Modulation for Vision-Language Models",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://arxiv.org/abs/2612.23630",
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "category": "Tools"
+    },
+    {
       "id": "article_47fc4a90cd2f77d569ce",
       "sourceId": "arxiv",
       "sourceName": "arXiv",
@@ -4466,6 +4504,25 @@
       "url": "https://arxiv.org/abs/2605.27075",
       "publishedAt": "2026-12-17T05:00:00.000Z",
       "category": "Safety"
+    },
+    {
+      "id": "article_497e933677dfe066fc36",
+      "sourceId": "arxiv",
+      "sourceName": "arXiv",
+      "sourceType": "Research paper",
+      "title": "FlexAvatar++: Reconstructing Animatable Gaussian Head Avatars from a Single Image",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://arxiv.org/abs/2612.23969",
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "category": "Tools"
     },
     {
       "id": "article_49af263ac8c8713b10cd",
@@ -5644,63 +5701,6 @@
       "url": "https://arxiv.org/abs/2612.26906",
       "publishedAt": "2026-12-17T05:00:00.000Z",
       "category": "Research"
-    },
-    {
-      "id": "article_5b38525ec925f732e7c0",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Mean-Variance Team Stochastic Games: Policy Optimization and Multi-Agent Reinforcement Learning",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2503.22779",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "category": "Policy"
-    },
-    {
-      "id": "article_5b45fb543ec3a6926d0a",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Federated Learning Beyond Training: From Keeping Data Local to Keeping Decisions Private",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.26614",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "category": "Infrastructure"
-    },
-    {
-      "id": "article_5b489f0affdb04b41675",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "LLMs Silently Correct African American English: Auditing and Mitigating Dialect Bias via Activation Steering",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2607.06845",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "category": "Policy"
     }
   ]
 }
