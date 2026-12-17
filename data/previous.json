@@ -1,10 +1,27 @@
 {
   "schemaVersion": 1,
-  "snapshotId": "snapshot_1bf9a764c92e8eb958ad",
-  "publishedAt": "2026-12-16T23:10:14.348Z",
-  "lastSuccessfulRefreshAt": "2026-12-16T23:10:14.348Z",
+  "snapshotId": "snapshot_cee6e40bd8f0d9470a29",
+  "publishedAt": "2026-12-17T03:24:27.304Z",
+  "lastSuccessfulRefreshAt": "2026-12-17T03:24:27.304Z",
   "articleCount": 300,
   "articles": [
+    {
+      "id": "article_9fb71c7688f8019fe02b",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "description": "Over a long life I've been a tailor, co-founded The Farm community in Tennessee and The Book Publishing Company, and spent six decades practicing Zen in Suzuki Roshi's lineage. They're not quotes, and the site says so. I cover the AI costs as a gift. The few people I've shown it to have found it fun, and sometimes moving.",
+      "summaryMethod": "extractive",
+      "summaryContentSource": "content",
+      "summaryQuality": "high",
+      "summaryFlags": [
+        "deduplicated-or-filtered"
+      ],
+      "url": "https://wisdomtable.ai/",
+      "publishedAt": "2026-12-16T23:02:25.000Z",
+      "category": "Open Source"
+    },
     {
       "id": "article_2f9607544276d9798c27",
       "sourceId": "simon-willison",
@@ -5683,25 +5700,6 @@
       "url": "https://arxiv.org/abs/2612.24774",
       "publishedAt": "2026-12-16T05:00:00.000Z",
       "category": "Tools"
-    },
-    {
-      "id": "article_45ac69e1f58716c96ce0",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Enhancing Trust in Automated Banking: An Explainable Deep Learning Approach to Forged Cheque Signature Verification",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.23970",
-      "publishedAt": "2026-12-16T05:00:00.000Z",
-      "category": "Safety"
     }
   ]
 }
