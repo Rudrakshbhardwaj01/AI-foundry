@@ -1,10 +1,48 @@
 {
   "schemaVersion": 1,
-  "snapshotId": "snapshot_85eed18afa36357c48b0",
-  "publishedAt": "2026-12-17T20:56:07.822Z",
-  "lastSuccessfulRefreshAt": "2026-12-17T20:56:07.822Z",
+  "snapshotId": "snapshot_1f4064d15f343ad1f9bc",
+  "publishedAt": "2026-12-18T00:13:47.242Z",
+  "lastSuccessfulRefreshAt": "2026-12-18T00:13:47.242Z",
   "articleCount": 300,
   "articles": [
+    {
+      "id": "article_49a0c0eca5439f68e6bf",
+      "sourceId": "hugging-face",
+      "sourceName": "Hugging Face",
+      "sourceType": "Blog post",
+      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "unsupported-length",
+        "fallback",
+        "deduplicated-or-filtered"
+      ],
+      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "publishedAt": "2026-12-17T22:51:03.000Z",
+      "category": "Model Releases"
+    },
+    {
+      "id": "article_6273eb54e97a3e2c483e",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "sourceType": "Technical commentary",
+      "title": "UK mountains in the Grand Canyon",
+      "description": "When I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the Brecon Beacons in Wales - the largest mountain range near where I grew up in Gloucestershire - would fit into the hole. Thanks to GPT-6.3 Astra and a whole lot of prompting I now have an answer!",
+      "summaryMethod": "extractive",
+      "summaryContentSource": "content",
+      "summaryQuality": "high",
+      "summaryFlags": [
+        "deduplicated-or-filtered",
+        "url-cleaned"
+      ],
+      "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon",
+      "publishedAt": "2026-12-17T22:32:19.000Z",
+      "category": "Model Releases"
+    },
     {
       "id": "article_c6eed13c4b9bc1e4e848",
       "sourceId": "hugging-face",
@@ -5660,44 +5698,6 @@
       "url": "https://arxiv.org/abs/2410.10309",
       "publishedAt": "2026-12-17T05:00:00.000Z",
       "category": "Research"
-    },
-    {
-      "id": "article_5a315ff10d3f3805beac",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Noise Warm-up and Confidence Calibration in Residual Networks",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.25978",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "category": "Research"
-    },
-    {
-      "id": "article_5a4f197521f85d30dba8",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Looking One Row Ahead: Posterior Uncertainty within Tabular Foundation Models",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.26375",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "category": "Infrastructure"
     }
   ]
 }

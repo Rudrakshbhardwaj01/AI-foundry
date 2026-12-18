@@ -1,10 +1,102 @@
 {
   "schemaVersion": 1,
-  "snapshotId": "snapshot_39aa8d2ff92d5446cda1",
-  "publishedAt": "2026-12-17T16:47:27.459Z",
-  "lastSuccessfulRefreshAt": "2026-12-17T16:47:27.459Z",
+  "snapshotId": "snapshot_85eed18afa36357c48b0",
+  "publishedAt": "2026-12-17T20:56:07.822Z",
+  "lastSuccessfulRefreshAt": "2026-12-17T20:56:07.822Z",
   "articleCount": 300,
   "articles": [
+    {
+      "id": "article_c6eed13c4b9bc1e4e848",
+      "sourceId": "hugging-face",
+      "sourceName": "Hugging Face",
+      "sourceType": "Blog post",
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "unsupported-length",
+        "fallback",
+        "deduplicated-or-filtered"
+      ],
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "publishedAt": "2026-12-17T19:24:18.000Z",
+      "category": "Open Source"
+    },
+    {
+      "id": "article_510aa290fbe46be618e8",
+      "sourceId": "github",
+      "sourceName": "GitHub",
+      "sourceType": "Release notes",
+      "title": "llama.cpp: b13432",
+      "description": "In shared Windows builds GGMLAPI expands to declspec(dllimport). Drop them and update the template-instances generator accordingly. GGMLNORETURN for those builds only. The sizet loop counters added for -Wsign-compare made the induction variables 64-bit inside the unrolled mulmatf and mulmatfids loops, and the loop body truncates them back to int, so every iteration carries 64-bit temporaries.",
+      "summaryMethod": "extractive",
+      "summaryContentSource": "content",
+      "summaryQuality": "high",
+      "summaryFlags": [
+        "deduplicated-or-filtered",
+        "url-cleaned"
+      ],
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13432",
+      "publishedAt": "2026-12-17T18:27:43.000Z",
+      "category": "Infrastructure"
+    },
+    {
+      "id": "article_87247561a33d0ac4fee1",
+      "sourceId": "hugging-face",
+      "sourceName": "Hugging Face",
+      "sourceType": "Blog post",
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "unsupported-length",
+        "fallback",
+        "deduplicated-or-filtered"
+      ],
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "publishedAt": "2026-12-17T17:52:43.000Z",
+      "category": "Open Source"
+    },
+    {
+      "id": "article_b02b6d917537ee59d0c2",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "sourceType": "Official announcement",
+      "title": "Global post-election report",
+      "description": "We look forward to ongoing work to secure elections and support participation in 2027 and beyond. “Our partnership with OpenAI during the 2026 midterms demonstrated what’s possible when trusted, nonpartisan election information is available through the technology people use every day. OpenAI has worked to develop and adopt provenance standards since 2024, when we added C2PA metadata and cryptographic signatures that travel with media.",
+      "summaryMethod": "extractive",
+      "summaryContentSource": "page:html:article",
+      "summaryQuality": "high",
+      "summaryFlags": [
+        "deduplicated-or-filtered"
+      ],
+      "url": "https://openai.com/index/global-post-election-report",
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "category": "Model Releases"
+    },
+    {
+      "id": "article_c5904f64b3ad4dd3cfd4",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench",
+      "description": "We tested it on MLE-bench, a benchmark by OpenAI with 75 different ML tasks. On Lite we medaled on 19 of 22 (86.4%), vs 80.3%. In our case, the model improvements didn't improve our medal rate. Disclaimer 3: Even though we topped MLE-bench High, which is mostly deep learning, our product doesn't support it yet.",
+      "summaryMethod": "extractive",
+      "summaryContentSource": "content",
+      "summaryQuality": "high",
+      "summaryFlags": [
+        "deduplicated-or-filtered"
+      ],
+      "url": "https://www.impulselabs.ai/",
+      "publishedAt": "2026-12-17T15:08:05.000Z",
+      "category": "Open Source"
+    },
     {
       "id": "article_003359afb67b12cf2948",
       "sourceId": "arxiv",
@@ -5606,101 +5698,6 @@
       "url": "https://arxiv.org/abs/2612.26375",
       "publishedAt": "2026-12-17T05:00:00.000Z",
       "category": "Infrastructure"
-    },
-    {
-      "id": "article_5a6eb822cab70a937a9f",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Neural Posterior Inference by Bayesian-Informed Losses",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.25367",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "category": "Infrastructure"
-    },
-    {
-      "id": "article_5aba3d0e79c0f21c9c7d",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.26190",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "category": "Research"
-    },
-    {
-      "id": "article_5ae504908a911ead51a7",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Time Is a Rotation: JEPA with Unitary Spectral Dynamics for Multivariate Time Series",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.26644",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "category": "Policy"
-    },
-    {
-      "id": "article_5b0dfa72011e533ed995",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Modality-Depth Routing for Visual Reasoning in VLM Post-Training",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.26203",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "category": "Safety"
-    },
-    {
-      "id": "article_5b1dc96cebecb3cdc0a4",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Density Gradient-Guided Clustering (DGGC): Learning Reusable Neural Potentials for Mode Seeking in High Dimensions",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.26906",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "category": "Research"
     }
   ]
 }
