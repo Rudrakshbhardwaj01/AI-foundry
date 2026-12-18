@@ -1,10 +1,30 @@
 {
   "schemaVersion": 1,
-  "snapshotId": "snapshot_e2785132c0607e2e3def",
-  "publishedAt": "2026-12-18T11:57:45.543Z",
-  "lastSuccessfulRefreshAt": "2026-12-18T11:57:45.543Z",
+  "snapshotId": "snapshot_3ebb6f9be1261c6c0fad",
+  "publishedAt": "2026-12-18T17:30:57.680Z",
+  "lastSuccessfulRefreshAt": "2026-12-18T17:30:57.680Z",
   "articleCount": 300,
   "articles": [
+    {
+      "id": "article_6bdca8408de48e835c3a",
+      "sourceId": "github",
+      "sourceName": "GitHub",
+      "sourceType": "Release notes",
+      "title": "llama.cpp: b13465",
+      "description": "hipfatbin, which lld places between. so started failing with \"relocation out of range\" errors. plenty of headroom for the PC32 reach. already compresses its device code by default (GGMLCUDACOMPRESSIONMODE).",
+      "summaryMethod": "source_excerpt",
+      "summaryContentSource": "content",
+      "summaryQuality": "limited",
+      "summaryFlags": [
+        "below-target",
+        "deduplicated-or-filtered",
+        "url-cleaned",
+        "source-excerpt"
+      ],
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13465",
+      "publishedAt": "2026-12-18T16:37:13.000Z",
+      "category": "Infrastructure"
+    },
     {
       "id": "article_51ad97cbe8ee67526d15",
       "sourceId": "hacker-news",
@@ -40,6 +60,40 @@
       ],
       "url": "https://simonwillison.net/2026/Dec/18/hang-xu",
       "publishedAt": "2026-12-18T08:03:51.000Z",
+      "category": "Tools"
+    },
+    {
+      "id": "article_80b7c86a46827946a727",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "sourceType": "Official announcement",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "description": "Our new response system equips ChatGPT with richer visual communication formats to build the right interface for each answer. Get approval from Design and Support before launch. Get approval from Design before launch. Investing in designing, building, and testing a card for each new user request didn’t make sense.",
+      "summaryMethod": "extractive",
+      "summaryContentSource": "page:html:article",
+      "summaryQuality": "high",
+      "summaryFlags": [
+        "deduplicated-or-filtered"
+      ],
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "category": "Tools"
+    },
+    {
+      "id": "article_9445d0928f63cd32540b",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "sourceType": "Official announcement",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "description": "We’re introducing GPT‑Live‑1.2, our smartest and most natural-sounding voice model yet, with native support for full-duplex video. GPT‑Live‑1 introduced a full-duplex audio architecture, allowing the model to listen and speak at the same time. Developers can build with GPT‑Live‑1.2 in the OpenAI API. Gemini 4 Live reports results only on the WEB+EGO subset of ProactiveVideoQA.",
+      "summaryMethod": "extractive",
+      "summaryContentSource": "page:html:article",
+      "summaryQuality": "high",
+      "summaryFlags": [
+        "deduplicated-or-filtered"
+      ],
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "publishedAt": "2026-12-18T08:00:00.000Z",
       "category": "Tools"
     },
     {
@@ -1335,6 +1389,25 @@
       "url": "https://arxiv.org/abs/2612.02052",
       "publishedAt": "2026-12-18T05:00:00.000Z",
       "category": "Safety"
+    },
+    {
+      "id": "article_102c700efe17611373b2",
+      "sourceId": "arxiv",
+      "sourceName": "arXiv",
+      "sourceType": "Research paper",
+      "title": "SinkLoop: Aligned Shallow-Prefill KV Reuse for Long-Context Recurrent-Depth Language Models",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://arxiv.org/abs/2612.26528",
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "category": "Infrastructure"
     },
     {
       "id": "article_10557661a38d2f682cf8",
@@ -3768,6 +3841,25 @@
       "category": "Infrastructure"
     },
     {
+      "id": "article_306d0c89e99f1b8ed65c",
+      "sourceId": "arxiv",
+      "sourceName": "arXiv",
+      "sourceType": "Research paper",
+      "title": "Hallucination-aware Faithful Reasoning in Remote Sensing",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://arxiv.org/abs/2610.18369",
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "category": "Safety"
+    },
+    {
       "id": "article_308134d4fe99641620cd",
       "sourceId": "arxiv",
       "sourceName": "arXiv",
@@ -5606,101 +5698,6 @@
       "url": "https://arxiv.org/abs/2612.28044",
       "publishedAt": "2026-12-18T05:00:00.000Z",
       "category": "Tools"
-    },
-    {
-      "id": "article_484aa308adb4d615a4d3",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "DIC: Decoupling GPU-Initiated Communication from RNIC Control Interfaces",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.28874",
-      "publishedAt": "2026-12-18T05:00:00.000Z",
-      "category": "Infrastructure"
-    },
-    {
-      "id": "article_48ed252b255d186a59b0",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "AnchorNav: Long-Horizon 3D Game Navigation with Persistent Memory and Waypoint-Conditioned Control",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.27251",
-      "publishedAt": "2026-12-18T05:00:00.000Z",
-      "category": "Open Source"
-    },
-    {
-      "id": "article_4912f0a4c298fda6ae73",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Keep or Fold? Routed Memory in a Small Speech Encoder, and Two Pitfalls of Small Architecture Comparisons",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.27501",
-      "publishedAt": "2026-12-18T05:00:00.000Z",
-      "category": "Infrastructure"
-    },
-    {
-      "id": "article_491982c8dec9cdd3b394",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Scale-Invariant Training for Time Series Foundation Models",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2610.07324",
-      "publishedAt": "2026-12-18T05:00:00.000Z",
-      "category": "Policy"
-    },
-    {
-      "id": "article_495781ee56fedce825fc",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Noise Robustness of Deep-Learning-Based Stress Concentration Factor Estimation from Weld Bead Point Clouds",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.28650",
-      "publishedAt": "2026-12-18T05:00:00.000Z",
-      "category": "Policy"
     }
   ]
 }

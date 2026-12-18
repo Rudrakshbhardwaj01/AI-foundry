@@ -1,10 +1,29 @@
 {
   "schemaVersion": 1,
-  "snapshotId": "snapshot_3ebb6f9be1261c6c0fad",
-  "publishedAt": "2026-12-18T17:30:57.680Z",
-  "lastSuccessfulRefreshAt": "2026-12-18T17:30:57.680Z",
+  "snapshotId": "snapshot_9f3ee9fe3a4acf59ac56",
+  "publishedAt": "2026-12-18T21:34:36.494Z",
+  "lastSuccessfulRefreshAt": "2026-12-18T21:34:36.494Z",
   "articleCount": 300,
   "articles": [
+    {
+      "id": "article_b50573df0c5823eafd5b",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+      "publishedAt": "2026-12-18T18:16:57.000Z",
+      "category": "Tools"
+    },
     {
       "id": "article_6bdca8408de48e835c3a",
       "sourceId": "github",
@@ -24,6 +43,23 @@
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13465",
       "publishedAt": "2026-12-18T16:37:13.000Z",
       "category": "Infrastructure"
+    },
+    {
+      "id": "article_2b929c70af5e9616ddae",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "sourceType": "Official announcement",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "description": "Yet their accuracy did not meaningfully improve, with 51 percent of attempted questions answered correctly. Researchers may have struggled because Codex only disclosed 60 percent of these decisions. Among questions researchers chose to attempt, accuracy increased monotonically with tenure, from 46.7 percent to 66.8 percent. We excluded automated workflows in which accounts had 40+ concurrent sessions to target how researchers use Codex interactively.",
+      "summaryMethod": "extractive",
+      "summaryContentSource": "page:html:article",
+      "summaryQuality": "high",
+      "summaryFlags": [
+        "deduplicated-or-filtered"
+      ],
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "publishedAt": "2026-12-18T11:30:00.000Z",
+      "category": "Research"
     },
     {
       "id": "article_51ad97cbe8ee67526d15",
@@ -5660,44 +5696,6 @@
       "url": "https://arxiv.org/abs/2612.03769",
       "publishedAt": "2026-12-18T05:00:00.000Z",
       "category": "Model Releases"
-    },
-    {
-      "id": "article_47cb04bc3279c4ac63ba",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Penro Loop: The Endless Ascent Inside a Finite Context Window",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.27532",
-      "publishedAt": "2026-12-18T05:00:00.000Z",
-      "category": "Policy"
-    },
-    {
-      "id": "article_4800dd1f0030c51fb2ff",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Ageval: Composable and Durable Framework for Evaluating Long-Running Agents",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.28044",
-      "publishedAt": "2026-12-18T05:00:00.000Z",
-      "category": "Tools"
     }
   ]
 }
