@@ -1,10 +1,48 @@
 {
   "schemaVersion": 1,
-  "snapshotId": "snapshot_1f4064d15f343ad1f9bc",
-  "publishedAt": "2026-12-18T00:13:47.242Z",
-  "lastSuccessfulRefreshAt": "2026-12-18T00:13:47.242Z",
+  "snapshotId": "snapshot_bd021a028ec4bf8d0fc3",
+  "publishedAt": "2026-12-18T05:44:33.581Z",
+  "lastSuccessfulRefreshAt": "2026-12-18T05:44:33.581Z",
   "articleCount": 300,
   "articles": [
+    {
+      "id": "article_41c79450052c9380769e",
+      "sourceId": "hugging-face",
+      "sourceName": "Hugging Face",
+      "sourceType": "Blog post",
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "unsupported-length",
+        "fallback",
+        "deduplicated-or-filtered"
+      ],
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "publishedAt": "2026-12-18T05:00:13.000Z",
+      "category": "Open Source"
+    },
+    {
+      "id": "article_c78b666f95bd42d052c8",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "sourceType": "Technical commentary",
+      "title": "Quoting Gilad Edelman",
+      "description": "The victims, too, are readers, who trust the gatekeepers at journals and publishing houses to exhibit genuine literary taste. And, of course, the victims include the literary establishment itself, which may discover that readers’ trust, once undermined, will not be so easily regained.",
+      "summaryMethod": "extractive",
+      "summaryContentSource": "content",
+      "summaryQuality": "high",
+      "summaryFlags": [
+        "deduplicated-or-filtered",
+        "url-cleaned"
+      ],
+      "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman",
+      "publishedAt": "2026-12-18T00:27:27.000Z",
+      "category": "Tools"
+    },
     {
       "id": "article_49a0c0eca5439f68e6bf",
       "sourceId": "hugging-face",
@@ -42,6 +80,24 @@
       "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon",
       "publishedAt": "2026-12-17T22:32:19.000Z",
       "category": "Model Releases"
+    },
+    {
+      "id": "article_d5da0009a3405ebdb0c5",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
+      "description": "There are a few rules that govern this process: 1. Here are some examples: 1. You can sign in to Whiteboard with Github and it supports all of the usual flows you're used to (commenting, approving, etc. It supports auth via Github app or via individual token, so you can still use Whiteboard even if your team doesn't yet.",
+      "summaryMethod": "extractive",
+      "summaryContentSource": "content",
+      "summaryQuality": "high",
+      "summaryFlags": [
+        "deduplicated-or-filtered",
+        "url-cleaned"
+      ],
+      "url": "https://whiteboard.build/",
+      "publishedAt": "2026-12-17T19:35:30.000Z",
+      "category": "Infrastructure"
     },
     {
       "id": "article_c6eed13c4b9bc1e4e848",
@@ -5641,63 +5697,6 @@
       "url": "https://arxiv.org/abs/2612.25711",
       "publishedAt": "2026-12-17T05:00:00.000Z",
       "category": "Tools"
-    },
-    {
-      "id": "article_5945d204e59db3c50344",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "A Controlled Dialect-Aware Benchmark for Sri Lankan Tamil Low-Resource ASR",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.26525",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "category": "Research"
-    },
-    {
-      "id": "article_594b2c1a9f9dd65859fb",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "PinPatch: Self-Evolving Agent Procedures that Learn from Failure without Self-Diagnosis",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.25716",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "category": "Policy"
-    },
-    {
-      "id": "article_59f5af1570e537cfaef2",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Optimal and computationally tractable lower bounds for logistic log-likelihoods",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2410.10309",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "category": "Research"
     }
   ]
 }
