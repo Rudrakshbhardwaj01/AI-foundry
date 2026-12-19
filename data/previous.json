@@ -1,10 +1,29 @@
 {
   "schemaVersion": 1,
-  "snapshotId": "snapshot_9f3ee9fe3a4acf59ac56",
-  "publishedAt": "2026-12-18T21:34:36.494Z",
-  "lastSuccessfulRefreshAt": "2026-12-18T21:34:36.494Z",
+  "snapshotId": "snapshot_79575d58262f8d2d9320",
+  "publishedAt": "2026-12-19T06:03:43.269Z",
+  "lastSuccessfulRefreshAt": "2026-12-19T06:03:43.269Z",
   "articleCount": 300,
   "articles": [
+    {
+      "id": "article_583ca862fcb32e90ef70",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "Expanding our safeguards on AI research",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "publishedAt": "2026-12-19T01:45:19.000Z",
+      "category": "Research"
+    },
     {
       "id": "article_b50573df0c5823eafd5b",
       "sourceId": "hacker-news",
@@ -5677,25 +5696,6 @@
       "url": "https://arxiv.org/abs/2609.33356",
       "publishedAt": "2026-12-18T05:00:00.000Z",
       "category": "Infrastructure"
-    },
-    {
-      "id": "article_47b85d1166f6f022cabf",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Keeping More Answers Can Lower Single-Draw Accuracy in Hierarchical Top-p Sampling",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.03769",
-      "publishedAt": "2026-12-18T05:00:00.000Z",
-      "category": "Model Releases"
     }
   ]
 }

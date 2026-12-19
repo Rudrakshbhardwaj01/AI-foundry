@@ -1,10 +1,27 @@
 {
   "schemaVersion": 1,
-  "snapshotId": "snapshot_79575d58262f8d2d9320",
-  "publishedAt": "2026-12-19T06:03:43.269Z",
-  "lastSuccessfulRefreshAt": "2026-12-19T06:03:43.269Z",
+  "snapshotId": "snapshot_bf70e78d4341e8425b6e",
+  "publishedAt": "2026-12-19T12:38:29.772Z",
+  "lastSuccessfulRefreshAt": "2026-12-19T12:38:29.772Z",
   "articleCount": 300,
   "articles": [
+    {
+      "id": "article_56be90ab8f3a1a65b443",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "Show HN: ML News – Hacker News for machine learning related content",
+      "description": "ML News is for ML. Every day it finds interesting ML papers, opinion articles, educational articles + YT videos and podcasts. It also has: A dashboard (also updated daily) which shows the latest rankings on evals, their history and examples to show you what they actually evaluate - e.",
+      "summaryMethod": "extractive",
+      "summaryContentSource": "content",
+      "summaryQuality": "high",
+      "summaryFlags": [
+        "deduplicated-or-filtered"
+      ],
+      "url": "https://mlnews.fyi/",
+      "publishedAt": "2026-12-19T07:25:36.000Z",
+      "category": "Research"
+    },
     {
       "id": "article_583ca862fcb32e90ef70",
       "sourceId": "hacker-news",
@@ -5677,25 +5694,6 @@
       "url": "https://arxiv.org/abs/2612.27575",
       "publishedAt": "2026-12-18T05:00:00.000Z",
       "category": "Research"
-    },
-    {
-      "id": "article_479cfd0de9c1e15a7d4d",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Long-Horizon Analog Design Bench: Benchmarking Agents on Hours-Long Analog and Mixed-Signal Circuit Design Tasks",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2609.33356",
-      "publishedAt": "2026-12-18T05:00:00.000Z",
-      "category": "Infrastructure"
     }
   ]
 }
