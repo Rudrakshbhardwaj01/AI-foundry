@@ -1,27 +1,26 @@
 {
   "schemaVersion": 1,
-  "runId": "run_1aaa92b2f99da5ab",
-  "startedAt": "2026-12-18T21:34:24.461Z",
-  "finishedAt": "2026-12-18T21:34:36.494Z",
+  "runId": "run_67b11556ebdbf7d6",
+  "startedAt": "2026-12-19T06:03:35.832Z",
+  "finishedAt": "2026-12-19T06:03:43.269Z",
   "status": "success",
   "attemptedSources": 8,
-  "successfulSources": 7,
-  "failedSources": 1,
-  "fetchedArticles": 3238,
-  "acceptedArticles": 3212,
-  "duplicatesSkipped": 418,
+  "successfulSources": 6,
+  "failedSources": 2,
+  "fetchedArticles": 1724,
+  "acceptedArticles": 1696,
+  "duplicatesSkipped": 2,
   "published": true,
   "summaryMethods": {
-    "extractive": 38,
-    "fallback": 3171,
-    "official_metadata": 2,
-    "source_excerpt": 1
+    "extractive": 25,
+    "fallback": 1669,
+    "official_metadata": 2
   },
   "summaryQuality": {
-    "high": 38,
-    "insufficient": 3171,
-    "limited": 3
+    "high": 25,
+    "insufficient": 1669,
+    "limited": 2
   },
-  "fallbackArticles": 3171,
+  "fallbackArticles": 1669,
   "reprocessedExisting": 0
 }
