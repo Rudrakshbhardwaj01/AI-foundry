@@ -1,10 +1,29 @@
 {
   "schemaVersion": 1,
-  "snapshotId": "snapshot_070976fae249ea0c7ec6",
-  "publishedAt": "2026-12-20T15:01:47.111Z",
-  "lastSuccessfulRefreshAt": "2026-12-20T15:01:47.111Z",
+  "snapshotId": "snapshot_8dbc9c19b46a7942293b",
+  "publishedAt": "2026-12-20T22:40:33.290Z",
+  "lastSuccessfulRefreshAt": "2026-12-20T22:40:33.290Z",
   "articleCount": 300,
   "articles": [
+    {
+      "id": "article_7d1c22b7be0a24345df1",
+      "sourceId": "github",
+      "sourceName": "GitHub",
+      "sourceType": "Release notes",
+      "title": "llama.cpp: b13559",
+      "description": "and 4 global GQA layers. the values of layer 0. use YaRN, stored as ropefreqs by the converter. full KV for the global layers) and reuses the LFM2 short conv. converter: raise if tiewordembeddings is false, lmhead.",
+      "summaryMethod": "source_excerpt",
+      "summaryContentSource": "content",
+      "summaryQuality": "high",
+      "summaryFlags": [
+        "deduplicated-or-filtered",
+        "url-cleaned",
+        "source-excerpt"
+      ],
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13559",
+      "publishedAt": "2026-12-20T22:18:50.000Z",
+      "category": "Safety"
+    },
     {
       "id": "article_81ef392b26ceaafb83bb",
       "sourceId": "hacker-news",
@@ -5675,25 +5694,6 @@
       "url": "https://arxiv.org/abs/2602.05725",
       "publishedAt": "2026-12-18T05:00:00.000Z",
       "category": "Safety"
-    },
-    {
-      "id": "article_457b2b523962961eeaaa",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "MoWorld-1.5: A Reconstruction-Native World Model for Navigable 3D Worlds",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.27264",
-      "publishedAt": "2026-12-18T05:00:00.000Z",
-      "category": "Infrastructure"
     }
   ]
 }
