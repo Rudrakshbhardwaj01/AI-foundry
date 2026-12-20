@@ -1,10 +1,29 @@
 {
   "schemaVersion": 1,
-  "snapshotId": "snapshot_fe6894e4e0ced618f1b3",
-  "publishedAt": "2026-12-19T23:16:52.664Z",
-  "lastSuccessfulRefreshAt": "2026-12-19T23:16:52.664Z",
+  "snapshotId": "snapshot_070976fae249ea0c7ec6",
+  "publishedAt": "2026-12-20T15:01:47.111Z",
+  "lastSuccessfulRefreshAt": "2026-12-20T15:01:47.111Z",
   "articleCount": 300,
   "articles": [
+    {
+      "id": "article_81ef392b26ceaafb83bb",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "Can Archives Remain Open in the Age of AI?",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai",
+      "publishedAt": "2026-12-20T07:51:46.000Z",
+      "category": "Tools"
+    },
     {
       "id": "article_9030d3c23d3ffd825c35",
       "sourceId": "simon-willison",
@@ -5675,25 +5694,6 @@
       "url": "https://arxiv.org/abs/2612.27264",
       "publishedAt": "2026-12-18T05:00:00.000Z",
       "category": "Infrastructure"
-    },
-    {
-      "id": "article_467865a6fc534a227412",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "DyNeCo: Dynamics-Guided Predictive Compression of Neural Population Activity",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.28624",
-      "publishedAt": "2026-12-18T05:00:00.000Z",
-      "category": "Tools"
     }
   ]
 }

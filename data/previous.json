@@ -1,10 +1,28 @@
 {
   "schemaVersion": 1,
-  "snapshotId": "snapshot_c33d0a907aa16fa32b1a",
-  "publishedAt": "2026-12-19T20:26:06.770Z",
-  "lastSuccessfulRefreshAt": "2026-12-19T20:26:06.770Z",
+  "snapshotId": "snapshot_fe6894e4e0ced618f1b3",
+  "publishedAt": "2026-12-19T23:16:52.664Z",
+  "lastSuccessfulRefreshAt": "2026-12-19T23:16:52.664Z",
   "articleCount": 300,
   "articles": [
+    {
+      "id": "article_9030d3c23d3ffd825c35",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "sourceType": "Technical commentary",
+      "title": "Quoting Maciej Cegłowski",
+      "description": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. It was hard to argue across this code/text divide without sounding condescending or like a cult member.",
+      "summaryMethod": "extractive",
+      "summaryContentSource": "content",
+      "summaryQuality": "high",
+      "summaryFlags": [
+        "deduplicated-or-filtered",
+        "url-cleaned"
+      ],
+      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski",
+      "publishedAt": "2026-12-19T21:53:24.000Z",
+      "category": "Tools"
+    },
     {
       "id": "article_889ed14f3fe4e66704b8",
       "sourceId": "hacker-news",
@@ -5676,25 +5694,6 @@
       "url": "https://arxiv.org/abs/2612.28624",
       "publishedAt": "2026-12-18T05:00:00.000Z",
       "category": "Tools"
-    },
-    {
-      "id": "article_4719391cc442175d1c18",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "CloudWeaver: Generative 3D Cloud Reconstruction from a Single Satellite Image",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.29328",
-      "publishedAt": "2026-12-18T05:00:00.000Z",
-      "category": "Infrastructure"
     }
   ]
 }
