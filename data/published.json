@@ -1,10 +1,48 @@
 {
   "schemaVersion": 1,
-  "snapshotId": "snapshot_8dbc9c19b46a7942293b",
-  "publishedAt": "2026-12-20T22:40:33.290Z",
-  "lastSuccessfulRefreshAt": "2026-12-20T22:40:33.290Z",
+  "snapshotId": "snapshot_dfab076507f8b8a500a0",
+  "publishedAt": "2026-12-21T01:48:19.758Z",
+  "lastSuccessfulRefreshAt": "2026-12-21T01:48:19.758Z",
   "articleCount": 300,
   "articles": [
+    {
+      "id": "article_5dd95b9169d9e417f839",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "publishedAt": "2026-12-21T01:30:52.000Z",
+      "category": "Model Releases"
+    },
+    {
+      "id": "article_9d087a2cfe5b582c8f0b",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "Mixture-of-Loops Transformer",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://arxiv.org/abs/2611.34923",
+      "publishedAt": "2026-12-20T22:37:03.000Z",
+      "category": "Tools"
+    },
     {
       "id": "article_7d1c22b7be0a24345df1",
       "sourceId": "github",
@@ -5656,44 +5694,6 @@
       "url": "https://arxiv.org/abs/2608.04887",
       "publishedAt": "2026-12-18T05:00:00.000Z",
       "category": "Policy"
-    },
-    {
-      "id": "article_44d5c41270ddc4b35198",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Weights Aren not Enough: Weight-Space LoRA Backdoor Detection Measures Training Distribution, Not Backdoors",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.28778",
-      "publishedAt": "2026-12-18T05:00:00.000Z",
-      "category": "Model Releases"
-    },
-    {
-      "id": "article_45480c4b4d169fbe4479",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Muon in Associative Memory Learning: Training Dynamics and Scaling Laws",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2602.05725",
-      "publishedAt": "2026-12-18T05:00:00.000Z",
-      "category": "Safety"
     }
   ]
 }
