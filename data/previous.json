@@ -1,10 +1,124 @@
 {
   "schemaVersion": 1,
-  "snapshotId": "snapshot_c0982f7abb8e2a5f58fb",
-  "publishedAt": "2026-12-21T18:05:09.547Z",
-  "lastSuccessfulRefreshAt": "2026-12-21T18:05:09.547Z",
+  "snapshotId": "snapshot_c4abe6e576f3aca063c7",
+  "publishedAt": "2026-12-22T00:56:11.387Z",
+  "lastSuccessfulRefreshAt": "2026-12-22T00:56:11.387Z",
   "articleCount": 300,
   "articles": [
+    {
+      "id": "article_6dbde1f4b90b80f71a43",
+      "sourceId": "github",
+      "sourceName": "GitHub",
+      "sourceType": "Release notes",
+      "title": "llama.cpp: b13586",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "deduplicated-or-filtered",
+        "url-cleaned"
+      ],
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13586",
+      "publishedAt": "2026-12-22T00:05:45.000Z",
+      "category": "Infrastructure"
+    },
+    {
+      "id": "article_04e22adeee5ff4a29203",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "sourceType": "Technical commentary",
+      "title": "Quoting Artificial Analysis",
+      "description": "Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10 points from Opus 5.5. It is strong at every effort level: Opus 5.6 (low) scores higher than Opus 5.5 (max) (59 vs.",
+      "summaryMethod": "extractive",
+      "summaryContentSource": "content",
+      "summaryQuality": "high",
+      "summaryFlags": [
+        "deduplicated-or-filtered",
+        "url-cleaned"
+      ],
+      "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis",
+      "publishedAt": "2026-12-21T23:59:32.000Z",
+      "category": "Model Releases"
+    },
+    {
+      "id": "article_c52e4176a3b10f571fe5",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "sourceType": "Technical commentary",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "description": "Anthropic released two new models today, presumably their last releases before Christmas. Starting with our next Opus model, we’ll block research on LLM pretraining. I don’t want Claude to help build dangerous models without safeguards that others could use to build bioweapons or launch cyberattacks. I believe that means that Sonnet 5.6 now represents the frontier in terms of freely available models.",
+      "summaryMethod": "extractive",
+      "summaryContentSource": "content",
+      "summaryQuality": "high",
+      "summaryFlags": [
+        "deduplicated-or-filtered",
+        "url-cleaned"
+      ],
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6",
+      "publishedAt": "2026-12-21T23:47:39.000Z",
+      "category": "Infrastructure"
+    },
+    {
+      "id": "article_5a49a6555616be4090a7",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://iacr.org/policy/ai_statement.html",
+      "publishedAt": "2026-12-21T22:56:11.000Z",
+      "category": "Research"
+    },
+    {
+      "id": "article_6db10fbeb6911bf6cc56",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://commontraces.org/",
+      "publishedAt": "2026-12-21T19:52:37.000Z",
+      "category": "Open Source"
+    },
+    {
+      "id": "article_95d29ee8a8ffee225055",
+      "sourceId": "hugging-face",
+      "sourceName": "Hugging Face",
+      "sourceType": "Blog post",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "unsupported-length",
+        "fallback",
+        "deduplicated-or-filtered"
+      ],
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "publishedAt": "2026-12-21T18:12:39.000Z",
+      "category": "Open Source"
+    },
     {
       "id": "article_64b3a78f207c4f1efb15",
       "sourceId": "github",
@@ -5579,120 +5693,6 @@
       "url": "https://arxiv.org/abs/2612.29982",
       "publishedAt": "2026-12-21T05:00:00.000Z",
       "category": "Open Source"
-    },
-    {
-      "id": "article_4e9de231ab96926197dd",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Auditing VLM-Written Novelty Labels Behind an Agent's Tool-Reuse Measurement",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.29692",
-      "publishedAt": "2026-12-21T05:00:00.000Z",
-      "category": "Tools"
-    },
-    {
-      "id": "article_4e9e7f74a792a48c9f58",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "QuotaAccept: Exact and Optimal Sequential Verification for Multi-Candidate Speculative Decoding",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.31275",
-      "publishedAt": "2026-12-21T05:00:00.000Z",
-      "category": "Infrastructure"
-    },
-    {
-      "id": "article_4ed94833cae6d3c98026",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Is It the Brain or the Scanner? Virtual Rescanning Audits AI-Based Autism Diagnosis Across Hospitals",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.29984",
-      "publishedAt": "2026-12-21T05:00:00.000Z",
-      "category": "Model Releases"
-    },
-    {
-      "id": "article_4ef37d92aca6f84b8ffe",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Tessera: Unlocking Heterogeneous GPUs through Kernel-Granularity Disaggregation",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2604.10180",
-      "publishedAt": "2026-12-21T05:00:00.000Z",
-      "category": "Infrastructure"
-    },
-    {
-      "id": "article_4fbbb1db8e29b9c5aea0",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "IterUI: Learning DOM-Grounded Local Visual Code Editing for UI-to-Code",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.30813",
-      "publishedAt": "2026-12-21T05:00:00.000Z",
-      "category": "Tools"
-    },
-    {
-      "id": "article_4fc8f1fd76363e01392d",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "PSWS: Learning Predictive Semantic World State for Multimodal Understanding",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.30646",
-      "publishedAt": "2026-12-21T05:00:00.000Z",
-      "category": "Infrastructure"
     }
   ]
 }
