@@ -1,10 +1,136 @@
 {
   "schemaVersion": 1,
-  "snapshotId": "snapshot_b24c55d9853fae402c19",
-  "publishedAt": "2026-12-21T08:22:34.202Z",
-  "lastSuccessfulRefreshAt": "2026-12-21T08:22:34.202Z",
+  "snapshotId": "snapshot_c0982f7abb8e2a5f58fb",
+  "publishedAt": "2026-12-21T18:05:09.547Z",
+  "lastSuccessfulRefreshAt": "2026-12-21T18:05:09.547Z",
   "articleCount": 300,
   "articles": [
+    {
+      "id": "article_64b3a78f207c4f1efb15",
+      "sourceId": "github",
+      "sourceName": "GitHub",
+      "sourceType": "Release notes",
+      "title": "llama.cpp: b13579",
+      "description": "Restrict fused MoE chains to F32 intermediates and output. Brace the matmul push-constant union initializers for Clang. Use the vector width of each operand when selecting aligned subgroup and coopmat1 shaders. This also covers F32 and E4M3 inputs and the BF16 fallback on coopmat2 devices.",
+      "summaryMethod": "extractive",
+      "summaryContentSource": "content",
+      "summaryQuality": "high",
+      "summaryFlags": [
+        "deduplicated-or-filtered",
+        "url-cleaned"
+      ],
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13579",
+      "publishedAt": "2026-12-21T17:09:49.000Z",
+      "category": "Safety"
+    },
+    {
+      "id": "article_eb45d40220426d5b34c8",
+      "sourceId": "hugging-face",
+      "sourceName": "Hugging Face",
+      "sourceType": "Blog post",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "unsupported-length",
+        "fallback",
+        "deduplicated-or-filtered"
+      ],
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "publishedAt": "2026-12-21T17:08:49.000Z",
+      "category": "Open Source"
+    },
+    {
+      "id": "article_3b075d04794d32c1d621",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "Japan favoured by AI models when tested on open-ended cultural questions",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
+      "publishedAt": "2026-12-21T16:49:21.000Z",
+      "category": "Tools"
+    },
+    {
+      "id": "article_9d2e76f645dd741312a8",
+      "sourceId": "github",
+      "sourceName": "GitHub",
+      "sourceType": "Release notes",
+      "title": "llama.cpp: b13578",
+      "description": "Replace temporary contiguous copies with strided tensor views in DFlash2 convolution. Use GGML broadcasting for selector operations instead of explicitly repeating tensors, reducing temporary allocations, memory traffic, and GPU kernel launches. Correctness and performance validation pending.",
+      "summaryMethod": "extractive",
+      "summaryContentSource": "content",
+      "summaryQuality": "high",
+      "summaryFlags": [
+        "deduplicated-or-filtered",
+        "url-cleaned"
+      ],
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13578",
+      "publishedAt": "2026-12-21T16:12:26.000Z",
+      "category": "Infrastructure"
+    },
+    {
+      "id": "article_5e3a889d903c6a2a033c",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "sourceType": "Official announcement",
+      "title": "Introducing OpenAI Voyager",
+      "description": "We’re introducing OpenAI Voyager, a new program that brings companies and research organizations closer to the AI frontier. Each dot tracks one of 99,162 tests during the build. Like GPT-6.3 Astra, GPT-Ada meets the Critical threshold for cybersecurity and the High thresholds for biological and chemical capabilities and AI self-improvement under our Preparedness Framework⁠.",
+      "summaryMethod": "extractive",
+      "summaryContentSource": "page:html:article",
+      "summaryQuality": "high",
+      "summaryFlags": [
+        "deduplicated-or-filtered"
+      ],
+      "url": "https://openai.com/index/voyager",
+      "publishedAt": "2026-12-21T14:00:00.000Z",
+      "category": "Model Releases"
+    },
+    {
+      "id": "article_0603eb58b1f11cf5345f",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "sourceType": "Official announcement",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "description": "In 1998, astronomers studying distant exploding stars⁠(opens in a new window) discovered that the expansion of our universe is speeding up. The surface shows how potential energy varies with two of the many variables in our cosmological model. The simplest rules for putting a left-handed particle on a grid also introduce an unwanted right-handed partner.",
+      "summaryMethod": "extractive",
+      "summaryContentSource": "page:html:article",
+      "summaryQuality": "high",
+      "summaryFlags": [
+        "deduplicated-or-filtered"
+      ],
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "publishedAt": "2026-12-21T06:00:00.000Z",
+      "category": "Policy"
+    },
+    {
+      "id": "article_2c3a3c5d2acf9a77fc7e",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "sourceType": "Official announcement",
+      "title": "The next generation of game development",
+      "description": "Here’s what we learned while building two games in two weeks. For our second project, we wanted to see how far GPT‑Ada could take a small team building a game from scratch in Unreal Engine 5.9, real-time 3D software built by Epic Games. GPT‑Ada allows us to horizontally scale our game development efforts in ways that simply weren’t practical before.",
+      "summaryMethod": "extractive",
+      "summaryContentSource": "page:html:article",
+      "summaryQuality": "high",
+      "summaryFlags": [
+        "deduplicated-or-filtered"
+      ],
+      "url": "https://openai.com/index/next-generation-game-development",
+      "publishedAt": "2026-12-21T05:44:00.000Z",
+      "category": "Model Releases"
+    },
     {
       "id": "article_00725c09c3930b03ff2d",
       "sourceId": "arxiv",
@@ -650,6 +776,25 @@
       "url": "https://arxiv.org/abs/2612.30223",
       "publishedAt": "2026-12-21T05:00:00.000Z",
       "category": "Model Releases"
+    },
+    {
+      "id": "article_0b8609340d224fff1deb",
+      "sourceId": "arxiv",
+      "sourceName": "arXiv",
+      "sourceType": "Research paper",
+      "title": "Reusing Learned Degradation Models via Counter-Degradation Guidance for Diffusion Dehazing",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://arxiv.org/abs/2612.28660",
+      "publishedAt": "2026-12-21T05:00:00.000Z",
+      "category": "Infrastructure"
     },
     {
       "id": "article_0c2042d498eca6db32e3",
@@ -5548,158 +5693,6 @@
       "url": "https://arxiv.org/abs/2612.30646",
       "publishedAt": "2026-12-21T05:00:00.000Z",
       "category": "Infrastructure"
-    },
-    {
-      "id": "article_50351f87cc99e5bdde72",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Uni-GraphLLM: Unified Graph Large Language Model for Multi-Domain Multi-Task Graph Alignment Instruction Tuning",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2605.12197",
-      "publishedAt": "2026-12-21T05:00:00.000Z",
-      "category": "Safety"
-    },
-    {
-      "id": "article_50b2d9881ce1b036ea1d",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "ParticleSplat: Self-supervised Object-centric Latent Particle Splatting",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2609.19463",
-      "publishedAt": "2026-12-21T05:00:00.000Z",
-      "category": "Tools"
-    },
-    {
-      "id": "article_50cab161c20b333169a2",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Measuring the Model, Not the Drive: How Well Do Open-Loop Metrics Predict Closed-Loop Driving Robustness under Visual Degradations?",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.29585",
-      "publishedAt": "2026-12-21T05:00:00.000Z",
-      "category": "Policy"
-    },
-    {
-      "id": "article_50d58cb15401c11df07b",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "DeepQuest: From Knowledge Gaps to Scientific Discovery in Alzheimer's Disease",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2611.26343",
-      "publishedAt": "2026-12-21T05:00:00.000Z",
-      "category": "Tools"
-    },
-    {
-      "id": "article_50dac568eefaac09e11d",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "GO-KGC: A Family of Compact Open LLMs for Knowledge Graph Extraction from Text",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.31092",
-      "publishedAt": "2026-12-21T05:00:00.000Z",
-      "category": "Open Source"
-    },
-    {
-      "id": "article_5101abead0ce48f8e8ed",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Exploring Geometric Pretraining for X-ray Prohibited Item Detection",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.28437",
-      "publishedAt": "2026-12-21T05:00:00.000Z",
-      "category": "Open Source"
-    },
-    {
-      "id": "article_5159beeae87ef86d5c8e",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Learning from Last-Mile Failures in Fine-Grained Robotic Manipulation",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.30370",
-      "publishedAt": "2026-12-21T05:00:00.000Z",
-      "category": "Policy"
-    },
-    {
-      "id": "article_51aae5329d5ba9440e1d",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "FockQKAN: Quantum Photonic Kolmogorov-Arnold Networks",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.30188",
-      "publishedAt": "2026-12-21T05:00:00.000Z",
-      "category": "Research"
     }
   ]
 }
