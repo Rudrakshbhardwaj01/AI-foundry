@@ -1,10 +1,47 @@
 {
   "schemaVersion": 1,
-  "snapshotId": "snapshot_c4abe6e576f3aca063c7",
-  "publishedAt": "2026-12-22T00:56:11.387Z",
-  "lastSuccessfulRefreshAt": "2026-12-22T00:56:11.387Z",
+  "snapshotId": "snapshot_f849276c1a2a7f15af1e",
+  "publishedAt": "2026-12-22T15:12:55.271Z",
+  "lastSuccessfulRefreshAt": "2026-12-22T15:12:55.271Z",
   "articleCount": 300,
   "articles": [
+    {
+      "id": "article_40fca115439be5d1a6a3",
+      "sourceId": "google-deepmind",
+      "sourceName": "Google DeepMind",
+      "sourceType": "Blog post",
+      "title": "Bringing real-time security oversight to AI agents",
+      "description": "Google DeepMind shares an early assessment of its built-in security oversight agent—combining AI reasoning, code-based rules, and Google security tools.",
+      "summaryMethod": "official_metadata",
+      "summaryContentSource": "page:meta:description",
+      "summaryQuality": "limited",
+      "summaryFlags": [
+        "below-target",
+        "source-excerpt"
+      ],
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+      "publishedAt": "2026-12-22T14:02:46.000Z",
+      "category": "Tools"
+    },
+    {
+      "id": "article_38668e8a84b65c9e6326",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "A Language Model Built by Hand",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://www.vals.ai/research/hand-built-language-model",
+      "publishedAt": "2026-12-22T11:50:33.000Z",
+      "category": "Model Releases"
+    },
     {
       "id": "article_6dbde1f4b90b80f71a43",
       "sourceId": "github",
@@ -24,6 +61,23 @@
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13586",
       "publishedAt": "2026-12-22T00:05:45.000Z",
       "category": "Infrastructure"
+    },
+    {
+      "id": "article_cb2026ed1d077d51aadc",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "sourceType": "Official announcement",
+      "title": "Opening an OpenAI Office in Canada",
+      "description": "We’re excited to announce a new office in Toronto, deepening our commitment to Canada and its economy. Toronto’s exceptional talent and vibrant technology community make it a natural place for OpenAI to grow. We’re excited to grow our team in Toronto substantially, create new jobs, and open up many more opportunities for Canadians to build their careers in AI at home.",
+      "summaryMethod": "extractive",
+      "summaryContentSource": "page:html:article",
+      "summaryQuality": "high",
+      "summaryFlags": [
+        "deduplicated-or-filtered"
+      ],
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "category": "Model Releases"
     },
     {
       "id": "article_04e22adeee5ff4a29203",
@@ -5636,63 +5690,6 @@
       "url": "https://arxiv.org/abs/2609.34292",
       "publishedAt": "2026-12-21T05:00:00.000Z",
       "category": "Policy"
-    },
-    {
-      "id": "article_4d791066748587274319",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "NL2Repo-Pro: Benchmarking Multilingual Production-Scale Library Development Feature by Feature",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2611.38050",
-      "publishedAt": "2026-12-21T05:00:00.000Z",
-      "category": "Open Source"
-    },
-    {
-      "id": "article_4da32f018a1e23c2d5b0",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "The Responsible XAI Framework: Operationalizing Justice Assumptions in the Technical Design and Evaluation of Explainable AI (XAI)",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.30772",
-      "publishedAt": "2026-12-21T05:00:00.000Z",
-      "category": "Tools"
-    },
-    {
-      "id": "article_4e1ef953cb0216704dc6",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Evaluating Situated Affordances in Egocentric Video",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.29982",
-      "publishedAt": "2026-12-21T05:00:00.000Z",
-      "category": "Open Source"
     }
   ]
 }

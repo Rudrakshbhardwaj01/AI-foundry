@@ -1,10 +1,46 @@
 {
   "schemaVersion": 1,
-  "snapshotId": "snapshot_f849276c1a2a7f15af1e",
-  "publishedAt": "2026-12-22T15:12:55.271Z",
-  "lastSuccessfulRefreshAt": "2026-12-22T15:12:55.271Z",
+  "snapshotId": "snapshot_0a869c87f8a5bd58cde8",
+  "publishedAt": "2026-12-22T20:57:51.143Z",
+  "lastSuccessfulRefreshAt": "2026-12-22T20:57:51.143Z",
   "articleCount": 300,
   "articles": [
+    {
+      "id": "article_8246d7050b2c638f9660",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "sourceType": "Official announcement",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "description": "Earlier this month, we released GPT‑6.3 Astra⁠, which brings significant improvements in financial reasoning and judgment. Today, we’re building on those advances with an update to ChatGPT for Financial Services. For example, a company’s annual report might show $800 million in debt coming due the following year. Finding that disclosure gives the analyst a more accurate picture of the company’s near-term refinancing needs.",
+      "summaryMethod": "extractive",
+      "summaryContentSource": "page:html:article",
+      "summaryQuality": "high",
+      "summaryFlags": [
+        "deduplicated-or-filtered"
+      ],
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "publishedAt": "2026-12-22T19:00:00.000Z",
+      "category": "Model Releases"
+    },
+    {
+      "id": "article_f621ea01b19b3410e815",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://mistral.ai/news/mistral-discovery",
+      "publishedAt": "2026-12-22T15:58:09.000Z",
+      "category": "Model Releases"
+    },
     {
       "id": "article_40fca115439be5d1a6a3",
       "sourceId": "google-deepmind",
@@ -22,6 +58,23 @@
       "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
       "publishedAt": "2026-12-22T14:02:46.000Z",
       "category": "Tools"
+    },
+    {
+      "id": "article_68bf949291b712d716fa",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "sourceType": "Official announcement",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "description": "Since the Hugging Face incident, we have started requiring safety cases for novel research workloads. For example, our internal deployment review for GPT‑6.2 Astra took several weeks and led the team to develop additional safeguards. When we announced our Navier–Stokes result on September 8, we were still rolling out safety cases.",
+      "summaryMethod": "extractive",
+      "summaryContentSource": "page:html:article",
+      "summaryQuality": "high",
+      "summaryFlags": [
+        "deduplicated-or-filtered"
+      ],
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "publishedAt": "2026-12-22T12:00:00.000Z",
+      "category": "Safety"
     },
     {
       "id": "article_38668e8a84b65c9e6326",
@@ -5633,63 +5686,6 @@
       "url": "https://arxiv.org/abs/2606.19939",
       "publishedAt": "2026-12-21T05:00:00.000Z",
       "category": "Tools"
-    },
-    {
-      "id": "article_4c1f9dc6911b38443e92",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Auditing Rank-Based Evaluation with Finite Reference Banks",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.21959",
-      "publishedAt": "2026-12-21T05:00:00.000Z",
-      "category": "Policy"
-    },
-    {
-      "id": "article_4c734db5d2f5c033e4b1",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "ALP-FINEv1.0: Investigating kilometre-scale super-resolution for bias-corrected climate projections over Switzerland",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.31163",
-      "publishedAt": "2026-12-21T05:00:00.000Z",
-      "category": "Tools"
-    },
-    {
-      "id": "article_4ce2760b74e561a5d6e6",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Pre-registered tests of solid-state-physics-inspired LLM compression: a cluster-level negative result at small-language-model scale",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2609.34292",
-      "publishedAt": "2026-12-21T05:00:00.000Z",
-      "category": "Policy"
     }
   ]
 }
