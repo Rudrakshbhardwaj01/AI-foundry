@@ -1,10 +1,67 @@
 {
   "schemaVersion": 1,
-  "snapshotId": "snapshot_0a869c87f8a5bd58cde8",
-  "publishedAt": "2026-12-22T20:57:51.143Z",
-  "lastSuccessfulRefreshAt": "2026-12-22T20:57:51.143Z",
+  "snapshotId": "snapshot_9ae5be3e323e456457f9",
+  "publishedAt": "2026-12-23T01:07:56.583Z",
+  "lastSuccessfulRefreshAt": "2026-12-23T01:07:56.583Z",
   "articleCount": 300,
   "articles": [
+    {
+      "id": "article_055e67a785cbe7b3947f",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "sourceType": "Technical commentary",
+      "title": "llm-anthropic 0.32",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "deduplicated-or-filtered"
+      ],
+      "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic",
+      "publishedAt": "2026-12-22T23:53:09.000Z",
+      "category": "Model Releases"
+    },
+    {
+      "id": "article_b19f6f18826cbe0f2438",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "Making AI represent knowledge more accurately using less space",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://arxiv.org/abs/2612.32595",
+      "publishedAt": "2026-12-22T21:20:14.000Z",
+      "category": "Tools"
+    },
+    {
+      "id": "article_5eca250b51111e03c9de",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "I do not consent to be governed by AI corporations",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations",
+      "publishedAt": "2026-12-22T19:28:08.000Z",
+      "category": "Tools"
+    },
     {
       "id": "article_8246d7050b2c638f9660",
       "sourceId": "openai-news",
@@ -5629,63 +5686,6 @@
       "url": "https://arxiv.org/abs/2609.22850",
       "publishedAt": "2026-12-21T05:00:00.000Z",
       "category": "Policy"
-    },
-    {
-      "id": "article_4a541dba2db41b27f95c",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "What a recurrent neural population must preserve to remember",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.10343",
-      "publishedAt": "2026-12-21T05:00:00.000Z",
-      "category": "Research"
-    },
-    {
-      "id": "article_4ac23e0c675ebc1a0553",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.31262",
-      "publishedAt": "2026-12-21T05:00:00.000Z",
-      "category": "Infrastructure"
-    },
-    {
-      "id": "article_4b9363ed86d76d993602",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "DiffMath: Symbol- and Graph-Aware Latent Diffusion Transformer for Handwritten Mathematical Expression Generation",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2606.19939",
-      "publishedAt": "2026-12-21T05:00:00.000Z",
-      "category": "Tools"
     }
   ]
 }
