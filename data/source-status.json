@@ -6,8 +6,8 @@
     "accessMethod": "rss",
     "itemCount": 1492,
     "attempts": 12,
-    "lastAttemptAt": "2026-12-24T07:41:20.919Z",
-    "lastSuccessfulFetchAt": "2026-12-24T07:41:20.919Z",
+    "lastAttemptAt": "2026-12-24T15:24:47.617Z",
+    "lastSuccessfulFetchAt": "2026-12-24T15:24:47.617Z",
     "error": null
   },
   "google-deepmind": {
@@ -17,8 +17,8 @@
     "accessMethod": "rss",
     "itemCount": 100,
     "attempts": 13,
-    "lastAttemptAt": "2026-12-24T07:41:23.399Z",
-    "lastSuccessfulFetchAt": "2026-12-24T07:41:23.399Z",
+    "lastAttemptAt": "2026-12-24T15:24:50.139Z",
+    "lastSuccessfulFetchAt": "2026-12-24T15:24:50.139Z",
     "error": null
   },
   "anthropic": {
@@ -44,8 +44,8 @@
     "accessMethod": "rss",
     "itemCount": 1452,
     "attempts": 17,
-    "lastAttemptAt": "2026-12-24T07:41:27.242Z",
-    "lastSuccessfulFetchAt": "2026-12-24T07:41:27.242Z",
+    "lastAttemptAt": "2026-12-24T15:24:52.392Z",
+    "lastSuccessfulFetchAt": "2026-12-24T15:24:52.392Z",
     "error": null
   },
   "hugging-face": {
@@ -55,8 +55,8 @@
     "accessMethod": "rss",
     "itemCount": 100,
     "attempts": 13,
-    "lastAttemptAt": "2026-12-24T07:41:27.865Z",
-    "lastSuccessfulFetchAt": "2026-12-24T07:41:27.865Z",
+    "lastAttemptAt": "2026-12-24T15:24:52.886Z",
+    "lastSuccessfulFetchAt": "2026-12-24T15:24:52.886Z",
     "error": null
   },
   "mit-technology-review": {
@@ -74,20 +74,20 @@
     "accessMethod": "atom",
     "itemCount": 11,
     "attempts": 9,
-    "lastAttemptAt": "2026-12-24T07:41:29.633Z",
-    "lastSuccessfulFetchAt": "2026-12-24T07:41:29.633Z",
+    "lastAttemptAt": "2026-12-24T15:24:53.785Z",
+    "lastSuccessfulFetchAt": "2026-12-24T15:24:53.785Z",
     "error": null
   },
   "import-ai": {
     "sourceId": "import-ai",
     "name": "Import AI",
-    "status": "failed",
+    "status": "success",
     "accessMethod": "rss",
-    "itemCount": 0,
-    "attempts": 3,
-    "lastAttemptAt": "2026-12-24T07:41:29.997Z",
-    "lastSuccessfulFetchAt": "2026-12-22T20:57:48.721Z",
-    "error": "Feed request failed after 3 attempts: HTTP 403"
+    "itemCount": 20,
+    "attempts": 1,
+    "lastAttemptAt": "2026-12-24T15:24:54.097Z",
+    "lastSuccessfulFetchAt": "2026-12-24T15:24:54.097Z",
+    "error": null
   },
   "artificial-analysis": {
     "sourceId": "artificial-analysis",
@@ -112,8 +112,8 @@
     "accessMethod": "hacker-news-api",
     "itemCount": 3,
     "attempts": 31,
-    "lastAttemptAt": "2026-12-24T07:41:30.358Z",
-    "lastSuccessfulFetchAt": "2026-12-24T07:41:30.358Z",
+    "lastAttemptAt": "2026-12-24T15:24:54.390Z",
+    "lastSuccessfulFetchAt": "2026-12-24T15:24:54.390Z",
     "error": null
   },
   "the-batch": {
@@ -151,13 +151,13 @@
   "github": {
     "sourceId": "github",
     "name": "GitHub",
-    "status": "success",
+    "status": "failed",
     "accessMethod": "github-releases",
-    "itemCount": 3,
-    "attempts": 2,
-    "lastAttemptAt": "2026-12-24T07:41:32.346Z",
+    "itemCount": 0,
+    "attempts": 3,
+    "lastAttemptAt": "2026-12-24T15:24:55.379Z",
     "lastSuccessfulFetchAt": "2026-12-24T07:41:32.346Z",
-    "error": null
+    "error": "Feed request failed after 3 attempts: HTTP 403"
   },
   "semianalysis": {
     "sourceId": "semianalysis",

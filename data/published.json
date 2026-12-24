@@ -1,10 +1,29 @@
 {
   "schemaVersion": 1,
-  "snapshotId": "snapshot_17a7d38f94935db267db",
-  "publishedAt": "2026-12-24T07:41:32.997Z",
-  "lastSuccessfulRefreshAt": "2026-12-24T07:41:32.997Z",
+  "snapshotId": "snapshot_adbf52f872c0c4f5fa10",
+  "publishedAt": "2026-12-24T15:24:55.701Z",
+  "lastSuccessfulRefreshAt": "2026-12-24T15:24:55.701Z",
   "articleCount": 300,
   "articles": [
+    {
+      "id": "article_99fa5cdc5a2677a0e805",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "publishedAt": "2026-12-24T11:33:09.000Z",
+      "category": "Model Releases"
+    },
     {
       "id": "article_0051425d43b3f4cff6f4",
       "sourceId": "arxiv",
@@ -2665,6 +2684,25 @@
       "category": "Infrastructure"
     },
     {
+      "id": "article_1fdb32264537ee2f2e9f",
+      "sourceId": "arxiv",
+      "sourceName": "arXiv",
+      "sourceType": "Research paper",
+      "title": "RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://arxiv.org/abs/2612.37516",
+      "publishedAt": "2026-12-24T05:00:00.000Z",
+      "category": "Model Releases"
+    },
+    {
       "id": "article_2042bca8c49009f642ca",
       "sourceId": "arxiv",
       "sourceName": "arXiv",
@@ -2701,6 +2739,25 @@
       "url": "https://arxiv.org/abs/2612.39052",
       "publishedAt": "2026-12-24T05:00:00.000Z",
       "category": "Open Source"
+    },
+    {
+      "id": "article_213c505b39da3ced563a",
+      "sourceId": "arxiv",
+      "sourceName": "arXiv",
+      "sourceType": "Research paper",
+      "title": "KV Revisit --- Write Less, Reuse More on Multi-User Ascend Appliances",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://arxiv.org/abs/2612.36911",
+      "publishedAt": "2026-12-24T05:00:00.000Z",
+      "category": "Policy"
     },
     {
       "id": "article_214885e42aa135c72b34",
@@ -2796,6 +2853,25 @@
       "url": "https://arxiv.org/abs/2612.30417",
       "publishedAt": "2026-12-24T05:00:00.000Z",
       "category": "Infrastructure"
+    },
+    {
+      "id": "article_23050c66b04a31b9fcb3",
+      "sourceId": "arxiv",
+      "sourceName": "arXiv",
+      "sourceType": "Research paper",
+      "title": "Matched, but Where? Query-Conditioned Point Prediction for 3DGS-based Visual Localization",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://arxiv.org/abs/2612.37525",
+      "publishedAt": "2026-12-24T05:00:00.000Z",
+      "category": "Tools"
     },
     {
       "id": "article_2334a2c95a57085cfcfd",
@@ -5626,82 +5702,6 @@
       "url": "https://arxiv.org/abs/2612.37990",
       "publishedAt": "2026-12-24T05:00:00.000Z",
       "category": "Tools"
-    },
-    {
-      "id": "article_468a31e88a72da3b2414",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "OcMAE: Ocean Masked Autoencoders for Biogeochemistry Prediction",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.39547",
-      "publishedAt": "2026-12-24T05:00:00.000Z",
-      "category": "Tools"
-    },
-    {
-      "id": "article_472c1563b8746d9d4efc",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Dynamic Skill Lifecycle Management for Agentic Reinforcement Learning",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2605.10923",
-      "publishedAt": "2026-12-24T05:00:00.000Z",
-      "category": "Policy"
-    },
-    {
-      "id": "article_477ea2424d8003e65c55",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Tensor Geometry of Shared Representations: Information, Realizability, and Learning",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.37997",
-      "publishedAt": "2026-12-24T05:00:00.000Z",
-      "category": "Policy"
-    },
-    {
-      "id": "article_47862b442a9bd8f3af7d",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Affine Concept Fields: A Unified Framework for Activation Steering",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.33654",
-      "publishedAt": "2026-12-24T05:00:00.000Z",
-      "category": "Infrastructure"
     }
   ]
 }
