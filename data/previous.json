@@ -1,10 +1,87 @@
 {
   "schemaVersion": 1,
-  "snapshotId": "snapshot_e545ee07af1b128fdc0d",
-  "publishedAt": "2026-12-23T15:29:22.265Z",
-  "lastSuccessfulRefreshAt": "2026-12-23T15:29:22.265Z",
+  "snapshotId": "snapshot_b31274bbc44a70efca9e",
+  "publishedAt": "2026-12-23T20:51:54.645Z",
+  "lastSuccessfulRefreshAt": "2026-12-23T20:51:54.645Z",
   "articleCount": 300,
   "articles": [
+    {
+      "id": "article_a6c568432a47b84b467b",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "publishedAt": "2026-12-23T19:56:25.000Z",
+      "category": "Tools"
+    },
+    {
+      "id": "article_3d57d611a724422f3252",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment",
+      "publishedAt": "2026-12-23T17:46:50.000Z",
+      "category": "Tools"
+    },
+    {
+      "id": "article_1631adc939da1c582be5",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "Inference engineering for decision models",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models",
+      "publishedAt": "2026-12-23T17:15:15.000Z",
+      "category": "Infrastructure"
+    },
+    {
+      "id": "article_a7f941f17db81719a223",
+      "sourceId": "github",
+      "sourceName": "GitHub",
+      "sourceType": "Release notes",
+      "title": "llama.cpp: b13664",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "deduplicated-or-filtered",
+        "url-cleaned"
+      ],
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13664",
+      "publishedAt": "2026-12-23T15:53:43.000Z",
+      "category": "Safety"
+    },
     {
       "id": "article_7af3cf2efb0f1868b927",
       "sourceId": "hacker-news",
@@ -5627,82 +5704,6 @@
       "url": "https://arxiv.org/abs/2612.35623",
       "publishedAt": "2026-12-23T05:00:00.000Z",
       "category": "Research"
-    },
-    {
-      "id": "article_4096370f98032468ba20",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Zero2Repo: A Benchmark for Real-World Vibe Coding",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2609.38269",
-      "publishedAt": "2026-12-23T05:00:00.000Z",
-      "category": "Open Source"
-    },
-    {
-      "id": "article_40d62c891105c8f20076",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Training Language Models as Radar World Models with Loop-JEPA",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2611.32113",
-      "publishedAt": "2026-12-23T05:00:00.000Z",
-      "category": "Safety"
-    },
-    {
-      "id": "article_4107d7616935279b4a06",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "RT-Glance: Context-Aware Adaptive Reasoning for Driving VLAs",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.35707",
-      "publishedAt": "2026-12-23T05:00:00.000Z",
-      "category": "Infrastructure"
-    },
-    {
-      "id": "article_416a63063d04d0446da9",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "SLoHa: A 4D Human Locomotion Dataset of Scene-constrained Large-object Handling via a Democratic Data Acquisition Solution",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.36192",
-      "publishedAt": "2026-12-23T05:00:00.000Z",
-      "category": "Safety"
     }
   ]
 }
