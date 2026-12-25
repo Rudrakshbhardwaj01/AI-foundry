@@ -1,10 +1,43 @@
 {
   "schemaVersion": 1,
-  "snapshotId": "snapshot_268b41ebc8e66b34002d",
-  "publishedAt": "2026-12-25T07:54:26.276Z",
-  "lastSuccessfulRefreshAt": "2026-12-25T07:54:26.276Z",
+  "snapshotId": "snapshot_14897deff1f7febf2a95",
+  "publishedAt": "2026-12-25T15:28:05.184Z",
+  "lastSuccessfulRefreshAt": "2026-12-25T15:28:05.184Z",
   "articleCount": 300,
   "articles": [
+    {
+      "id": "article_f92347a4963ac78a690b",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
+      "description": "Small PoC of SwiftUI-like framework running on iOS and Android using Fabric, React Native's renderer, with Hot reload. Inspired from Blood Native, built by Claude Code. Not sure if it is worth it to push further in the current AI agent age. Probably a long way from SwiftUI feature parity.",
+      "summaryMethod": "extractive",
+      "summaryContentSource": "content",
+      "summaryQuality": "high",
+      "summaryFlags": [],
+      "url": "https://github.com/cl3m/swift-native",
+      "publishedAt": "2026-12-25T14:02:29.000Z",
+      "category": "Tools"
+    },
+    {
+      "id": "article_9e6115344f359a5198f0",
+      "sourceId": "github",
+      "sourceName": "GitHub",
+      "sourceType": "Release notes",
+      "title": "vllm: v0.36.0",
+      "description": "This release features 1,055 commits from 427 contributors (107 new)! and --release-weight-page-cache to drop OS page cache after weight load (). nixl-cu12 is dropped from CUDA 13 release images (). Intel XPU wheels now live in a unified index ( and no longer require --find-links for vllm-xpu-kernels (, ).",
+      "summaryMethod": "extractive",
+      "summaryContentSource": "content",
+      "summaryQuality": "high",
+      "summaryFlags": [
+        "deduplicated-or-filtered",
+        "url-cleaned"
+      ],
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+      "publishedAt": "2026-12-25T10:21:27.000Z",
+      "category": "Open Source"
+    },
     {
       "id": "article_0010d154412ea68976fa",
       "sourceId": "arxiv",
@@ -1677,6 +1710,25 @@
       "category": "Open Source"
     },
     {
+      "id": "article_179a281d7f59246d470a",
+      "sourceId": "arxiv",
+      "sourceName": "arXiv",
+      "sourceType": "Research paper",
+      "title": "Exploiting Long-Horizon Temporal Redundancy in Video Streams to Build Compact Visual Memory for Intelligent Assistants",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://arxiv.org/abs/2612.38416",
+      "publishedAt": "2026-12-25T05:00:00.000Z",
+      "category": "Tools"
+    },
+    {
       "id": "article_17c2ec513a8ffcb19a1d",
       "sourceId": "arxiv",
       "sourceName": "arXiv",
@@ -3020,6 +3072,25 @@
         "headline-only"
       ],
       "url": "https://arxiv.org/abs/2609.36598",
+      "publishedAt": "2026-12-25T05:00:00.000Z",
+      "category": "Open Source"
+    },
+    {
+      "id": "article_2ee1cdbceb5b7f928340",
+      "sourceId": "arxiv",
+      "sourceName": "arXiv",
+      "sourceType": "Research paper",
+      "title": "ShiKuang: Autoregressive in Time, Parallel in Polyphony",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://arxiv.org/abs/2612.39052",
       "publishedAt": "2026-12-25T05:00:00.000Z",
       "category": "Open Source"
     },
@@ -4372,6 +4443,25 @@
       "category": "Open Source"
     },
     {
+      "id": "article_40d6536520362e404deb",
+      "sourceId": "arxiv",
+      "sourceName": "arXiv",
+      "sourceType": "Research paper",
+      "title": "DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://arxiv.org/abs/2612.39173",
+      "publishedAt": "2026-12-25T05:00:00.000Z",
+      "category": "Policy"
+    },
+    {
       "id": "article_4125d84d7719e7d35f5b",
       "sourceId": "arxiv",
       "sourceName": "arXiv",
@@ -4996,6 +5086,25 @@
       "category": "Tools"
     },
     {
+      "id": "article_4a25512cf8f321929ce7",
+      "sourceId": "arxiv",
+      "sourceName": "arXiv",
+      "sourceType": "Research paper",
+      "title": "HumanoidVLN: A Physics-Grounded Simulator and Benchmark for Vision-Language Navigation Across Diverse Humanoid Embodiments",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://arxiv.org/abs/2608.12860",
+      "publishedAt": "2026-12-25T05:00:00.000Z",
+      "category": "Policy"
+    },
+    {
       "id": "article_4a4abc572d82037f6f41",
       "sourceId": "arxiv",
       "sourceName": "arXiv",
@@ -5583,120 +5692,6 @@
       "url": "https://arxiv.org/abs/2612.41259",
       "publishedAt": "2026-12-25T05:00:00.000Z",
       "category": "Infrastructure"
-    },
-    {
-      "id": "article_524415919357e56bb2c1",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Turning Sampling Uncertainty into Risk Guarantees for MLLM-Based Video Temporal Grounding",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.41065",
-      "publishedAt": "2026-12-25T05:00:00.000Z",
-      "category": "Safety"
-    },
-    {
-      "id": "article_52720595e1d05918d821",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "A Unified Scaling Law for Time Series Foundation Models",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2610.05269",
-      "publishedAt": "2026-12-25T05:00:00.000Z",
-      "category": "Policy"
-    },
-    {
-      "id": "article_529788d7461f9863c160",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Model-agnostic calibration of deep reconstruction models for valid event-related potential inference from corrupted EEG",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.25230",
-      "publishedAt": "2026-12-25T05:00:00.000Z",
-      "category": "Infrastructure"
-    },
-    {
-      "id": "article_52b26963e6bfc2f5ff77",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Same Person, Different Advice: A Test-Retest Benchmark for LLM Financial Advisers",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2610.23060",
-      "publishedAt": "2026-12-25T05:00:00.000Z",
-      "category": "Safety"
-    },
-    {
-      "id": "article_52b5c6551818879c9049",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Fetch, Frame, and Focus: Retrieval-Augmented Panoramic-Spotlight Memory for Scalable Vector Graphics Generation",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.40242",
-      "publishedAt": "2026-12-25T05:00:00.000Z",
-      "category": "Tools"
-    },
-    {
-      "id": "article_533b3c00396d40c0a58a",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Equilibrium Adaptation of Foundation Models for MRI Reconstruction",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.39993",
-      "publishedAt": "2026-12-25T05:00:00.000Z",
-      "category": "Tools"
     }
   ]
 }
