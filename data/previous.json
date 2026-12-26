@@ -1,10 +1,48 @@
 {
   "schemaVersion": 1,
-  "snapshotId": "snapshot_14897deff1f7febf2a95",
-  "publishedAt": "2026-12-25T15:28:05.184Z",
-  "lastSuccessfulRefreshAt": "2026-12-25T15:28:05.184Z",
+  "snapshotId": "snapshot_75ccffbf0e39e8a97163",
+  "publishedAt": "2026-12-25T20:46:39.045Z",
+  "lastSuccessfulRefreshAt": "2026-12-25T20:46:39.045Z",
   "articleCount": 300,
   "articles": [
+    {
+      "id": "article_f09838f47f8be4c08355",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp",
+      "publishedAt": "2026-12-25T17:35:19.000Z",
+      "category": "Infrastructure"
+    },
+    {
+      "id": "article_16d006a501c5fe38683f",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "Inference Cooperative",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://docs.inference.coop/",
+      "publishedAt": "2026-12-25T15:49:54.000Z",
+      "category": "Infrastructure"
+    },
     {
       "id": "article_f92347a4963ac78a690b",
       "sourceId": "hacker-news",
@@ -5654,44 +5692,6 @@
       "url": "https://arxiv.org/abs/2612.37383",
       "publishedAt": "2026-12-25T05:00:00.000Z",
       "category": "Research"
-    },
-    {
-      "id": "article_51df021603e4e299cc87",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Intent-Triggered Anchoring for Multi-Token Format Units in Parallel Decoding of Diffusion Language Models",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2610.16516",
-      "publishedAt": "2026-12-25T05:00:00.000Z",
-      "category": "Infrastructure"
-    },
-    {
-      "id": "article_5229df664dd2a81bfe64",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "SocietyFold: Adaptive Multi-Scale Simulation with a Social World Model",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.41259",
-      "publishedAt": "2026-12-25T05:00:00.000Z",
-      "category": "Infrastructure"
     }
   ]
 }
