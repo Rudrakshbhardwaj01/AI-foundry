@@ -1,10 +1,48 @@
 {
   "schemaVersion": 1,
-  "snapshotId": "snapshot_5849ab9c9dd4e655978b",
-  "publishedAt": "2026-12-26T14:00:45.830Z",
-  "lastSuccessfulRefreshAt": "2026-12-26T14:00:45.830Z",
+  "snapshotId": "snapshot_3e4884dbe51fe377032f",
+  "publishedAt": "2026-12-26T18:59:54.694Z",
+  "lastSuccessfulRefreshAt": "2026-12-26T18:59:54.694Z",
   "articleCount": 300,
   "articles": [
+    {
+      "id": "article_11f47b24503b199fc34d",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "publishedAt": "2026-12-26T16:19:19.000Z",
+      "category": "Tools"
+    },
+    {
+      "id": "article_49e423130a5f031de089",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://github.com/CyberTofue/Superintelligence-1",
+      "publishedAt": "2026-12-26T15:29:30.000Z",
+      "category": "Model Releases"
+    },
     {
       "id": "article_b20886055497bac24bec",
       "sourceId": "hacker-news",
@@ -41,6 +79,25 @@
       "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas",
       "publishedAt": "2026-12-26T05:10:47.000Z",
       "category": "Model Releases"
+    },
+    {
+      "id": "article_d2360ddbd542ea587217",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "Building a Private AI Homelab",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://www.warman.life/blog/2026-12-25-private-ai-homelab",
+      "publishedAt": "2026-12-25T19:46:29.000Z",
+      "category": "Tools"
     },
     {
       "id": "article_f09838f47f8be4c08355",
@@ -5634,63 +5691,6 @@
       "url": "https://arxiv.org/abs/2612.39911",
       "publishedAt": "2026-12-25T05:00:00.000Z",
       "category": "Infrastructure"
-    },
-    {
-      "id": "article_509f4c06bc8df743679a",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "AMUSE: Anytime Muon with Stable Gradient Evaluation",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2605.22432",
-      "publishedAt": "2026-12-25T05:00:00.000Z",
-      "category": "Research"
-    },
-    {
-      "id": "article_50b0c8bf4892b02575c6",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Inferring counterfactual traffic worlds under heterogeneous driving styles: A diverse interactive world model",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.40652",
-      "publishedAt": "2026-12-25T05:00:00.000Z",
-      "category": "Safety"
-    },
-    {
-      "id": "article_50f032ac1f2eb78b432b",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "STEPS: Selective On-Policy Self-Distillation for Reasoning",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2605.10194",
-      "publishedAt": "2026-12-25T05:00:00.000Z",
-      "category": "Policy"
     }
   ]
 }
