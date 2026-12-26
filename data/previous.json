@@ -1,10 +1,28 @@
 {
   "schemaVersion": 1,
-  "snapshotId": "snapshot_75ccffbf0e39e8a97163",
-  "publishedAt": "2026-12-25T20:46:39.045Z",
-  "lastSuccessfulRefreshAt": "2026-12-25T20:46:39.045Z",
+  "snapshotId": "snapshot_9edfc5e3f4f3f75e2a32",
+  "publishedAt": "2026-12-26T06:58:09.090Z",
+  "lastSuccessfulRefreshAt": "2026-12-26T06:58:09.090Z",
   "articleCount": 300,
   "articles": [
+    {
+      "id": "article_0633215fdaa110489074",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "sourceType": "Technical commentary",
+      "title": "Quoting Sholto Douglas, Anthropic",
+      "description": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the issue yet.",
+      "summaryMethod": "extractive",
+      "summaryContentSource": "content",
+      "summaryQuality": "high",
+      "summaryFlags": [
+        "deduplicated-or-filtered",
+        "url-cleaned"
+      ],
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas",
+      "publishedAt": "2026-12-26T05:10:47.000Z",
+      "category": "Model Releases"
+    },
     {
       "id": "article_f09838f47f8be4c08355",
       "sourceId": "hacker-news",
@@ -5673,25 +5691,6 @@
       "url": "https://arxiv.org/abs/2612.40712",
       "publishedAt": "2026-12-25T05:00:00.000Z",
       "category": "Model Releases"
-    },
-    {
-      "id": "article_5189060599a084eff202",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Self-Authenticating Diffusion Watermarking for Provenance Verification and Tamper Localization",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.37383",
-      "publishedAt": "2026-12-25T05:00:00.000Z",
-      "category": "Research"
     }
   ]
 }

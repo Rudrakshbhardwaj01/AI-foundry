@@ -1,10 +1,29 @@
 {
   "schemaVersion": 1,
-  "snapshotId": "snapshot_9edfc5e3f4f3f75e2a32",
-  "publishedAt": "2026-12-26T06:58:09.090Z",
-  "lastSuccessfulRefreshAt": "2026-12-26T06:58:09.090Z",
+  "snapshotId": "snapshot_5849ab9c9dd4e655978b",
+  "publishedAt": "2026-12-26T14:00:45.830Z",
+  "lastSuccessfulRefreshAt": "2026-12-26T14:00:45.830Z",
   "articleCount": 300,
   "articles": [
+    {
+      "id": "article_b20886055497bac24bec",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "German voice actors who fear being dubbed out of existence by AI",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://www.bbc.com/news/articles/c3rrr5gdreveo",
+      "publishedAt": "2026-12-26T13:48:56.000Z",
+      "category": "Tools"
+    },
     {
       "id": "article_0633215fdaa110489074",
       "sourceId": "simon-willison",
@@ -5672,25 +5691,6 @@
       "url": "https://arxiv.org/abs/2605.10194",
       "publishedAt": "2026-12-25T05:00:00.000Z",
       "category": "Policy"
-    },
-    {
-      "id": "article_513182d2561bd68bc2ab",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Beyond Ranking: How Score Spacing Shapes Visual Token Pruning",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.40712",
-      "publishedAt": "2026-12-25T05:00:00.000Z",
-      "category": "Model Releases"
     }
   ]
 }
