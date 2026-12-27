@@ -1,10 +1,29 @@
 {
   "schemaVersion": 1,
-  "snapshotId": "snapshot_3e4884dbe51fe377032f",
-  "publishedAt": "2026-12-26T18:59:54.694Z",
-  "lastSuccessfulRefreshAt": "2026-12-26T18:59:54.694Z",
+  "snapshotId": "snapshot_f5c70e89a480345d3965",
+  "publishedAt": "2026-12-27T02:14:18.136Z",
+  "lastSuccessfulRefreshAt": "2026-12-27T02:14:18.136Z",
   "articleCount": 300,
   "articles": [
+    {
+      "id": "article_395dcdf83cdd3a2d4323",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "US bill would require identity checks to download certain AI models",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+      "publishedAt": "2026-12-26T23:38:35.000Z",
+      "category": "Tools"
+    },
     {
       "id": "article_11f47b24503b199fc34d",
       "sourceId": "hacker-news",
@@ -5672,25 +5691,6 @@
       "url": "https://arxiv.org/abs/2612.41394",
       "publishedAt": "2026-12-25T05:00:00.000Z",
       "category": "Model Releases"
-    },
-    {
-      "id": "article_5087fe8cecaac2d0b9ea",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Scalable Decentralized Training on Heterogeneous GPU Clusters",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.39911",
-      "publishedAt": "2026-12-25T05:00:00.000Z",
-      "category": "Infrastructure"
     }
   ]
 }
