@@ -1,10 +1,29 @@
 {
   "schemaVersion": 1,
-  "snapshotId": "snapshot_f5c70e89a480345d3965",
-  "publishedAt": "2026-12-27T02:14:18.136Z",
-  "lastSuccessfulRefreshAt": "2026-12-27T02:14:18.136Z",
+  "snapshotId": "snapshot_0bee5457e03a74f4ba6a",
+  "publishedAt": "2026-12-27T09:11:37.182Z",
+  "lastSuccessfulRefreshAt": "2026-12-27T09:11:37.182Z",
   "articleCount": 300,
   "articles": [
+    {
+      "id": "article_188a98e00587855a3b0c",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "publishedAt": "2026-12-27T04:46:00.000Z",
+      "category": "Infrastructure"
+    },
     {
       "id": "article_395dcdf83cdd3a2d4323",
       "sourceId": "hacker-news",
@@ -5672,25 +5691,6 @@
       "url": "https://arxiv.org/abs/2601.00051",
       "publishedAt": "2026-12-25T05:00:00.000Z",
       "category": "Tools"
-    },
-    {
-      "id": "article_502806ac4b72e1423b51",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Every Sign Counts: Human-in-the-Loop Mining for Sign Spotting in News Videos",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.41394",
-      "publishedAt": "2026-12-25T05:00:00.000Z",
-      "category": "Model Releases"
     }
   ]
 }
