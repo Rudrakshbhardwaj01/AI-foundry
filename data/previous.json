@@ -1,10 +1,84 @@
 {
   "schemaVersion": 1,
-  "snapshotId": "snapshot_0bee5457e03a74f4ba6a",
-  "publishedAt": "2026-12-27T09:11:37.182Z",
-  "lastSuccessfulRefreshAt": "2026-12-27T09:11:37.182Z",
+  "snapshotId": "snapshot_c6cc3956b42e34178077",
+  "publishedAt": "2026-12-27T16:28:13.901Z",
+  "lastSuccessfulRefreshAt": "2026-12-27T16:28:13.901Z",
   "articleCount": 300,
   "articles": [
+    {
+      "id": "article_1d15ae5ab156562f4636",
+      "sourceId": "google-deepmind",
+      "sourceName": "Google DeepMind",
+      "sourceType": "Blog post",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "description": "We joined seven other AI labs and internet companies in pledging our efforts to support this critical transition. After extensive discussions with defenders and engagement with the U. We know how important it is for developers and researchers to have uninterrupted access to Gemini. When it comes to academic research, Gemini continues to support educational and textbook study of cryptography and cryptanalysis algorithms.",
+      "summaryMethod": "extractive",
+      "summaryContentSource": "page:html:main",
+      "summaryQuality": "high",
+      "summaryFlags": [
+        "deduplicated-or-filtered"
+      ],
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+      "publishedAt": "2026-12-27T14:50:31.000Z",
+      "category": "Model Releases"
+    },
+    {
+      "id": "article_70cfd3bf22dcd4e94cd9",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "Rust's LLM policy doesn't work",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work",
+      "publishedAt": "2026-12-27T14:29:52.000Z",
+      "category": "Policy"
+    },
+    {
+      "id": "article_0b0ec175e6eb4f62ec31",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "publishedAt": "2026-12-27T13:29:24.000Z",
+      "category": "Tools"
+    },
+    {
+      "id": "article_364f23c685f046d319c4",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://www.nippon.com/en/articles/-/58275",
+      "publishedAt": "2026-12-27T09:16:39.000Z",
+      "category": "Tools"
+    },
     {
       "id": "article_188a98e00587855a3b0c",
       "sourceId": "hacker-news",
@@ -41,6 +115,25 @@
       ],
       "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
       "publishedAt": "2026-12-26T23:38:35.000Z",
+      "category": "Tools"
+    },
+    {
+      "id": "article_325e8a7fce527da39291",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "Neural nets, fluids and splats on a 1988 console [video]",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://twitter.com/gandamu_ml/status/2136341459129565560",
+      "publishedAt": "2026-12-26T16:54:35.000Z",
       "category": "Tools"
     },
     {
@@ -5594,101 +5687,6 @@
         "headline-only"
       ],
       "url": "https://arxiv.org/abs/2609.35806",
-      "publishedAt": "2026-12-25T05:00:00.000Z",
-      "category": "Tools"
-    },
-    {
-      "id": "article_4e7948659084b1afdfb8",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Can Video Models Retake Dynamic Scenes from Extreme Viewpoints?",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.41441",
-      "publishedAt": "2026-12-25T05:00:00.000Z",
-      "category": "Research"
-    },
-    {
-      "id": "article_4e89081a7975865a23c0",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.41432",
-      "publishedAt": "2026-12-25T05:00:00.000Z",
-      "category": "Safety"
-    },
-    {
-      "id": "article_4f664ff5bce166ac5b0b",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Distributed Range-Based Passive Target Localization with Sensor Position Estimation",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2509.18213",
-      "publishedAt": "2026-12-25T05:00:00.000Z",
-      "category": "Research"
-    },
-    {
-      "id": "article_4fa86053ef10954cda4c",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Sci-MMR: Benchmarking Multi-Step Evidence-Grounded Scientific Reasoning in Multimodal Agents",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2609.11243",
-      "publishedAt": "2026-12-25T05:00:00.000Z",
-      "category": "Research"
-    },
-    {
-      "id": "article_4fb9f790d991504189cc",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "TeleWorld: Towards Dynamic Multimodal Synthesis with a 4D World Model",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2601.00051",
       "publishedAt": "2026-12-25T05:00:00.000Z",
       "category": "Tools"
     }
