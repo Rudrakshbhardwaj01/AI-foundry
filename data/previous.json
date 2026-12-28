@@ -1,10 +1,63 @@
 {
   "schemaVersion": 1,
-  "snapshotId": "snapshot_6c5903e05b477b3b9f64",
-  "publishedAt": "2026-12-28T00:33:52.885Z",
-  "lastSuccessfulRefreshAt": "2026-12-28T00:33:52.885Z",
+  "snapshotId": "snapshot_ca30ec212a366c242c57",
+  "publishedAt": "2026-12-28T07:42:50.254Z",
+  "lastSuccessfulRefreshAt": "2026-12-28T07:42:50.254Z",
   "articleCount": 300,
   "articles": [
+    {
+      "id": "article_ee12b7cdac05d67100ef",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "Show HN: Multiplayer ADE for Teams Alignment",
+      "description": "I recently built Chord [ ], its a multiplayer ADE for teams to get first aligned before agent builds. I am done with the MVP which I think I can start piloting to customers. Or I also don't mind a co-founder but I wasn't able to find a suitable match in my circle.",
+      "summaryMethod": "extractive",
+      "summaryContentSource": "content",
+      "summaryQuality": "high",
+      "summaryFlags": [],
+      "url": "https://chord.xerus.ai/",
+      "publishedAt": "2026-12-28T03:23:34.000Z",
+      "category": "Safety"
+    },
+    {
+      "id": "article_66a117fc4e6c364e2ee9",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://echo.ls/smb1-ace",
+      "publishedAt": "2026-12-28T00:21:13.000Z",
+      "category": "Tools"
+    },
+    {
+      "id": "article_946dba76c56efa7c050a",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "AI in 2050: Three obsessions and a utopia",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia",
+      "publishedAt": "2026-12-28T00:19:36.000Z",
+      "category": "Tools"
+    },
     {
       "id": "article_5658788f9479386d43ac",
       "sourceId": "hacker-news",
@@ -5632,63 +5685,6 @@
       "url": "https://arxiv.org/abs/2607.28220",
       "publishedAt": "2026-12-25T05:00:00.000Z",
       "category": "Research"
-    },
-    {
-      "id": "article_4c207b022c78631d742c",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "RL4BEM: a Reinforcement Learning Framework for Building Energy Management",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.41278",
-      "publishedAt": "2026-12-25T05:00:00.000Z",
-      "category": "Policy"
-    },
-    {
-      "id": "article_4d1adaeace7a850fe92d",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Handling Numeric Attribute Noise in Tables with a Corruption Prior",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.40854",
-      "publishedAt": "2026-12-25T05:00:00.000Z",
-      "category": "Research"
-    },
-    {
-      "id": "article_4d402eb57a3e3981c223",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.41456",
-      "publishedAt": "2026-12-25T05:00:00.000Z",
-      "category": "Policy"
     }
   ]
 }

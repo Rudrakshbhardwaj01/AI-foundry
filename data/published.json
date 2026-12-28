@@ -1,10 +1,29 @@
 {
   "schemaVersion": 1,
-  "snapshotId": "snapshot_ca30ec212a366c242c57",
-  "publishedAt": "2026-12-28T07:42:50.254Z",
-  "lastSuccessfulRefreshAt": "2026-12-28T07:42:50.254Z",
+  "snapshotId": "snapshot_cac85de6a6764a0ccac2",
+  "publishedAt": "2026-12-28T18:31:32.088Z",
+  "lastSuccessfulRefreshAt": "2026-12-28T18:31:32.088Z",
   "articleCount": 300,
   "articles": [
+    {
+      "id": "article_cfc5a21effad906fc6e0",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "SomebodyGPT – Humans Replace AI",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://somebodygpt.com/",
+      "publishedAt": "2026-12-28T12:39:41.000Z",
+      "category": "Tools"
+    },
     {
       "id": "article_ee12b7cdac05d67100ef",
       "sourceId": "hacker-news",
@@ -5666,25 +5685,6 @@
       "url": "https://arxiv.org/abs/2612.41034",
       "publishedAt": "2026-12-25T05:00:00.000Z",
       "category": "Model Releases"
-    },
-    {
-      "id": "article_4c197597d9516254dc39",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Weather Emulators at the Frontier of Heat Extremes Predictability",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2607.28220",
-      "publishedAt": "2026-12-25T05:00:00.000Z",
-      "category": "Research"
     }
   ]
 }

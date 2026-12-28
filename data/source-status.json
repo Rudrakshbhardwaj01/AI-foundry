@@ -6,8 +6,8 @@
     "accessMethod": "rss",
     "itemCount": 1492,
     "attempts": 12,
-    "lastAttemptAt": "2026-12-28T07:42:36.507Z",
-    "lastSuccessfulFetchAt": "2026-12-28T07:42:36.507Z",
+    "lastAttemptAt": "2026-12-28T18:31:19.383Z",
+    "lastSuccessfulFetchAt": "2026-12-28T18:31:19.383Z",
     "error": null
   },
   "google-deepmind": {
@@ -17,8 +17,8 @@
     "accessMethod": "rss",
     "itemCount": 100,
     "attempts": 13,
-    "lastAttemptAt": "2026-12-28T07:42:39.034Z",
-    "lastSuccessfulFetchAt": "2026-12-28T07:42:39.034Z",
+    "lastAttemptAt": "2026-12-28T18:31:22.270Z",
+    "lastSuccessfulFetchAt": "2026-12-28T18:31:22.270Z",
     "error": null
   },
   "anthropic": {
@@ -44,7 +44,7 @@
     "accessMethod": "rss",
     "itemCount": 0,
     "attempts": 3,
-    "lastAttemptAt": "2026-12-28T07:42:44.532Z",
+    "lastAttemptAt": "2026-12-28T18:31:27.650Z",
     "lastSuccessfulFetchAt": "2026-12-25T20:46:33.436Z",
     "error": "Feed contains no RSS items or Atom entries"
   },
@@ -55,8 +55,8 @@
     "accessMethod": "rss",
     "itemCount": 100,
     "attempts": 13,
-    "lastAttemptAt": "2026-12-28T07:42:44.646Z",
-    "lastSuccessfulFetchAt": "2026-12-28T07:42:44.646Z",
+    "lastAttemptAt": "2026-12-28T18:31:27.761Z",
+    "lastSuccessfulFetchAt": "2026-12-28T18:31:27.761Z",
     "error": null
   },
   "mit-technology-review": {
@@ -74,8 +74,8 @@
     "accessMethod": "atom",
     "itemCount": 11,
     "attempts": 9,
-    "lastAttemptAt": "2026-12-28T07:42:45.909Z",
-    "lastSuccessfulFetchAt": "2026-12-28T07:42:45.909Z",
+    "lastAttemptAt": "2026-12-28T18:31:29.138Z",
+    "lastSuccessfulFetchAt": "2026-12-28T18:31:29.138Z",
     "error": null
   },
   "import-ai": {
@@ -85,7 +85,7 @@
     "accessMethod": "rss",
     "itemCount": 0,
     "attempts": 3,
-    "lastAttemptAt": "2026-12-28T07:42:47.574Z",
+    "lastAttemptAt": "2026-12-28T18:31:29.516Z",
     "lastSuccessfulFetchAt": "2026-12-27T16:28:11.370Z",
     "error": "Feed request failed after 3 attempts: HTTP 403"
   },
@@ -110,10 +110,10 @@
     "name": "Hacker News",
     "status": "success",
     "accessMethod": "hacker-news-api",
-    "itemCount": 4,
+    "itemCount": 2,
     "attempts": 31,
-    "lastAttemptAt": "2026-12-28T07:42:47.980Z",
-    "lastSuccessfulFetchAt": "2026-12-28T07:42:47.980Z",
+    "lastAttemptAt": "2026-12-28T18:31:30.013Z",
+    "lastSuccessfulFetchAt": "2026-12-28T18:31:30.013Z",
     "error": null
   },
   "the-batch": {
@@ -155,8 +155,8 @@
     "accessMethod": "github-releases",
     "itemCount": 3,
     "attempts": 2,
-    "lastAttemptAt": "2026-12-28T07:42:49.571Z",
-    "lastSuccessfulFetchAt": "2026-12-28T07:42:49.571Z",
+    "lastAttemptAt": "2026-12-28T18:31:31.192Z",
+    "lastSuccessfulFetchAt": "2026-12-28T18:31:31.192Z",
     "error": null
   },
   "semianalysis": {
