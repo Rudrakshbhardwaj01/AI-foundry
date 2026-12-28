@@ -1,10 +1,29 @@
 {
   "schemaVersion": 1,
-  "snapshotId": "snapshot_b9a2c17ab8d5f5d0c8bb",
-  "publishedAt": "2026-12-27T20:54:20.191Z",
-  "lastSuccessfulRefreshAt": "2026-12-27T20:54:20.191Z",
+  "snapshotId": "snapshot_6c5903e05b477b3b9f64",
+  "publishedAt": "2026-12-28T00:33:52.885Z",
+  "lastSuccessfulRefreshAt": "2026-12-28T00:33:52.885Z",
   "articleCount": 300,
   "articles": [
+    {
+      "id": "article_5658788f9479386d43ac",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "US AI Compute to More Than Quintuple by 2028",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
+      "publishedAt": "2026-12-27T21:24:28.000Z",
+      "category": "Infrastructure"
+    },
     {
       "id": "article_9fe35309a669931867b0",
       "sourceId": "hacker-news",
@@ -5668,25 +5687,6 @@
         "headline-only"
       ],
       "url": "https://arxiv.org/abs/2612.41456",
-      "publishedAt": "2026-12-25T05:00:00.000Z",
-      "category": "Policy"
-    },
-    {
-      "id": "article_4daa1e2bc770ec4efa54",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "The Impact of the MIT + NO CLAUDE License",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.40448",
       "publishedAt": "2026-12-25T05:00:00.000Z",
       "category": "Policy"
     }
