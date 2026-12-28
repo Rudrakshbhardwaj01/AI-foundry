@@ -1,10 +1,48 @@
 {
   "schemaVersion": 1,
-  "snapshotId": "snapshot_c6cc3956b42e34178077",
-  "publishedAt": "2026-12-27T16:28:13.901Z",
-  "lastSuccessfulRefreshAt": "2026-12-27T16:28:13.901Z",
+  "snapshotId": "snapshot_b9a2c17ab8d5f5d0c8bb",
+  "publishedAt": "2026-12-27T20:54:20.191Z",
+  "lastSuccessfulRefreshAt": "2026-12-27T20:54:20.191Z",
   "articleCount": 300,
   "articles": [
+    {
+      "id": "article_9fe35309a669931867b0",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "You Had No Taste Before AI",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://matthewsanabria.com/posts/you-had-no-taste-before-ai",
+      "publishedAt": "2026-12-27T19:57:12.000Z",
+      "category": "Tools"
+    },
+    {
+      "id": "article_75ab00d371d57b3cb234",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "AI debt insurance cost surges to record level",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "publishedAt": "2026-12-27T19:28:49.000Z",
+      "category": "Tools"
+    },
     {
       "id": "article_1d15ae5ab156562f4636",
       "sourceId": "google-deepmind",
@@ -5651,44 +5689,6 @@
       "url": "https://arxiv.org/abs/2612.40448",
       "publishedAt": "2026-12-25T05:00:00.000Z",
       "category": "Policy"
-    },
-    {
-      "id": "article_4e2a037148d988c3a4d3",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "StreamFork: Ultra-Fast Parallel Streaming Video Reasoning",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.41453",
-      "publishedAt": "2026-12-25T05:00:00.000Z",
-      "category": "Tools"
-    },
-    {
-      "id": "article_4e4bcb47c7704907093d",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "From Lexical Baselines to Agentic Retrieval-Augmented Generation: Structured Skill and Responsibility-Level Extraction with the SFIA Framework",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2609.35806",
-      "publishedAt": "2026-12-25T05:00:00.000Z",
-      "category": "Tools"
     }
   ]
 }

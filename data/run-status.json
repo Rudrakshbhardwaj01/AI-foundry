@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "runId": "run_2bfb37d927a7e629",
-  "startedAt": "2026-12-27T20:54:09.562Z",
-  "finishedAt": "2026-12-27T20:54:20.191Z",
+  "runId": "run_a30e6edb8bff41e6",
+  "startedAt": "2026-12-28T00:33:41.198Z",
+  "finishedAt": "2026-12-28T00:33:52.885Z",
   "status": "success",
   "attemptedSources": 8,
   "successfulSources": 6,
