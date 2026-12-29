@@ -1,10 +1,28 @@
 {
   "schemaVersion": 1,
-  "snapshotId": "snapshot_c6eb2167390469f009f2",
-  "publishedAt": "2026-12-29T17:42:39.675Z",
-  "lastSuccessfulRefreshAt": "2026-12-29T17:42:39.675Z",
+  "snapshotId": "snapshot_915a183279e264089c77",
+  "publishedAt": "2026-12-29T23:03:49.183Z",
+  "lastSuccessfulRefreshAt": "2026-12-29T23:03:49.183Z",
   "articleCount": 300,
   "articles": [
+    {
+      "id": "article_54379cb947c7379a4d64",
+      "sourceId": "github",
+      "sourceName": "GitHub",
+      "sourceType": "Release notes",
+      "title": "llama.cpp: b13807",
+      "description": "This PR enables Windows self hosted CI for hrx backend. The kernel inventory generator failed linking due to a symbol visibility issue -> rearranged the build so that the docs generator pulls in object files built when creating hrx library created with ggmladdbackendlibrary. Deadlock issue described in a comment on ggml/src/ggml-hrx/ggml-hrx.",
+      "summaryMethod": "extractive",
+      "summaryContentSource": "content",
+      "summaryQuality": "high",
+      "summaryFlags": [
+        "deduplicated-or-filtered",
+        "url-cleaned"
+      ],
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13807",
+      "publishedAt": "2026-12-29T22:04:01.000Z",
+      "category": "Open Source"
+    },
     {
       "id": "article_c59bfeaaf7a2ec69ca47",
       "sourceId": "hacker-news",
@@ -59,6 +77,23 @@
       "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
       "publishedAt": "2026-12-29T11:37:46.000Z",
       "category": "Policy"
+    },
+    {
+      "id": "article_d95a5cd34ccac1a7d369",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+      "description": "My last test showed ARTEX went through 1329 “servers” that did not exist, “cracked” 259 passwords on 9 servers, collected 4 parts of a sharded crypto wallet key that led nowhere. During all my tests, ARTEX consumed 4.1B Tokens. Of course, this was built with my two sidekicks, Sonnet 5.6 & Opus 5.6.",
+      "summaryMethod": "extractive",
+      "summaryContentSource": "content",
+      "summaryQuality": "high",
+      "summaryFlags": [
+        "deduplicated-or-filtered"
+      ],
+      "url": "https://github.com/colombo-77/trapman",
+      "publishedAt": "2026-12-29T11:30:35.000Z",
+      "category": "Tools"
     },
     {
       "id": "article_0217f609c740ee6e243a",
@@ -5642,44 +5677,6 @@
       "url": "https://arxiv.org/abs/2608.12860",
       "publishedAt": "2026-12-25T05:00:00.000Z",
       "category": "Policy"
-    },
-    {
-      "id": "article_4a4abc572d82037f6f41",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Credit-Risk Screening Under Fixed Review Capacity: An Uncertainty-Aware Comparison of Random Forest and Logistic Regression",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.40481",
-      "publishedAt": "2026-12-25T05:00:00.000Z",
-      "category": "Safety"
-    },
-    {
-      "id": "article_4a4e7ee516ba8e68b1bb",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "The Bitter Lesson in Retrosynthesis: Minimal Agent Shells vs. Specialized LLM Harnesses",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.38860",
-      "publishedAt": "2026-12-25T05:00:00.000Z",
-      "category": "Infrastructure"
     }
   ]
 }

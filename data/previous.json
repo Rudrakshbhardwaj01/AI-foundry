@@ -1,10 +1,65 @@
 {
   "schemaVersion": 1,
-  "snapshotId": "snapshot_84b9b9d54b19ee68681f",
-  "publishedAt": "2026-12-29T09:51:38.145Z",
-  "lastSuccessfulRefreshAt": "2026-12-29T09:51:38.145Z",
+  "snapshotId": "snapshot_c6eb2167390469f009f2",
+  "publishedAt": "2026-12-29T17:42:39.675Z",
+  "lastSuccessfulRefreshAt": "2026-12-29T17:42:39.675Z",
   "articleCount": 300,
   "articles": [
+    {
+      "id": "article_c59bfeaaf7a2ec69ca47",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
+      "publishedAt": "2026-12-29T16:35:56.000Z",
+      "category": "Tools"
+    },
+    {
+      "id": "article_370464e1c5317ef6727a",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+      "description": "Free to try in the website and we will be launching it with open weights in the coming days. ) The size includes the engine, dictionary and rules. Kanti models have no memory allocation, plain C99, 24 kHz output. We are working on new tiny models with different voices and different languages too and will be launching them over the coming days!",
+      "summaryMethod": "extractive",
+      "summaryContentSource": "content",
+      "summaryQuality": "high",
+      "summaryFlags": [
+        "deduplicated-or-filtered"
+      ],
+      "url": "https://kantiai.com/",
+      "publishedAt": "2026-12-29T14:34:56.000Z",
+      "category": "Infrastructure"
+    },
+    {
+      "id": "article_f2320de66d7cf169bae4",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+      "publishedAt": "2026-12-29T11:37:46.000Z",
+      "category": "Policy"
+    },
     {
       "id": "article_0217f609c740ee6e243a",
       "sourceId": "hacker-news",
@@ -5625,63 +5680,6 @@
       "url": "https://arxiv.org/abs/2612.38860",
       "publishedAt": "2026-12-25T05:00:00.000Z",
       "category": "Infrastructure"
-    },
-    {
-      "id": "article_4a689ed6c0a5155bdce8",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Same Loss, Same Noise, Opposite Schedules: Noise Structure and Optimizer Normalization Jointly Determine Whether Learning-Rate Cooldown Helps",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2607.12360",
-      "publishedAt": "2026-12-25T05:00:00.000Z",
-      "category": "Policy"
-    },
-    {
-      "id": "article_4aa2c17bba986cd81b22",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "ALBUM: Asset Localization By Unified Matching",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.39740",
-      "publishedAt": "2026-12-25T05:00:00.000Z",
-      "category": "Infrastructure"
-    },
-    {
-      "id": "article_4b2811723d4bcc76cba7",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Feeling Better Is Not Relating Better: Dynamic Working-Alliance Evaluation for Multi-Turn Emotional Support",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.36246",
-      "publishedAt": "2026-12-25T05:00:00.000Z",
-      "category": "Tools"
     }
   ]
 }
