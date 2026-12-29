@@ -1,10 +1,83 @@
 {
   "schemaVersion": 1,
-  "snapshotId": "snapshot_cac85de6a6764a0ccac2",
-  "publishedAt": "2026-12-28T18:31:32.088Z",
-  "lastSuccessfulRefreshAt": "2026-12-28T18:31:32.088Z",
+  "snapshotId": "snapshot_159763fb354a08014d3d",
+  "publishedAt": "2026-12-29T02:09:03.735Z",
+  "lastSuccessfulRefreshAt": "2026-12-29T02:09:03.735Z",
   "articleCount": 300,
   "articles": [
+    {
+      "id": "article_0217f609c740ee6e243a",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "Inference Cooperative",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://inference.coop/",
+      "publishedAt": "2026-12-29T00:18:46.000Z",
+      "category": "Infrastructure"
+    },
+    {
+      "id": "article_8595171bd425b358b79a",
+      "sourceId": "github",
+      "sourceName": "GitHub",
+      "sourceType": "Release notes",
+      "title": "llama.cpp: b13773",
+      "description": "200K vocabulary for each) on the RTX 5090: 125.0 -> 163.3 t/s. Compare floating-point values in the single-winner argsort shader. Exercise rows with distinct negative maxima in the ARGMAX backend tests. Use the row-wise ARGMAX shader when the first TOPK pass would exceed the device's X dispatch limit.",
+      "summaryMethod": "extractive",
+      "summaryContentSource": "content",
+      "summaryQuality": "high",
+      "summaryFlags": [
+        "deduplicated-or-filtered",
+        "url-cleaned"
+      ],
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13773",
+      "publishedAt": "2026-12-28T22:36:04.000Z",
+      "category": "Infrastructure"
+    },
+    {
+      "id": "article_a48f1fff2a7229e12bf5",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "Show HN: Stem Fission, a new music source separation model",
+      "description": "I’m Reuben, and I lead the team that made Stem Fission, a new music source separation model. Some of you might remember Demucs, a previous separation model published by Meta (although that was made by a different team). The field has advanced a lot since that was published, and we worked hard to see how far we could push the quality boundary now.",
+      "summaryMethod": "extractive",
+      "summaryContentSource": "content",
+      "summaryQuality": "high",
+      "summaryFlags": [
+        "deduplicated-or-filtered"
+      ],
+      "url": "https://github.com/facebookresearch/stem-fission",
+      "publishedAt": "2026-12-28T21:28:47.000Z",
+      "category": "Infrastructure"
+    },
+    {
+      "id": "article_9dfac83748c56bb516bf",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://github.com/Aligned-Institute/owasp-llm-procurement-checklist",
+      "publishedAt": "2026-12-28T20:15:36.000Z",
+      "category": "Tools"
+    },
     {
       "id": "article_cfc5a21effad906fc6e0",
       "sourceId": "hacker-news",
@@ -5609,82 +5682,6 @@
       "url": "https://arxiv.org/abs/2612.38372",
       "publishedAt": "2026-12-25T05:00:00.000Z",
       "category": "Infrastructure"
-    },
-    {
-      "id": "article_4b548d9c6a9cd2070db5",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "PhysFauna: World-Grounded 3D Quadruped Motion Across Species",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.39975",
-      "publishedAt": "2026-12-25T05:00:00.000Z",
-      "category": "Tools"
-    },
-    {
-      "id": "article_4b852d41eaac2fb58065",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Improve Large Language Model Systems with User Logs",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2602.06470",
-      "publishedAt": "2026-12-25T05:00:00.000Z",
-      "category": "Policy"
-    },
-    {
-      "id": "article_4b9023522162dcfec2da",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Auditing LLM-as-a-Judge Biases in Decision Models",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.41429",
-      "publishedAt": "2026-12-25T05:00:00.000Z",
-      "category": "Policy"
-    },
-    {
-      "id": "article_4c14ef4cfabb25cccaf4",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Is Explicit Phonetic Knowledge Worth It for Whisper? Cue Weighting and Knowledge Injection for the Korean Lenis-Aspirated-Fortis Contrast",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.41034",
-      "publishedAt": "2026-12-25T05:00:00.000Z",
-      "category": "Model Releases"
     }
   ]
 }
