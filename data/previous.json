@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "snapshotId": "snapshot_159763fb354a08014d3d",
-  "publishedAt": "2026-12-29T02:09:03.735Z",
-  "lastSuccessfulRefreshAt": "2026-12-29T02:09:03.735Z",
+  "snapshotId": "snapshot_84b9b9d54b19ee68681f",
+  "publishedAt": "2026-12-29T09:51:38.145Z",
+  "lastSuccessfulRefreshAt": "2026-12-29T09:51:38.145Z",
   "articleCount": 300,
   "articles": [
     {
@@ -149,6 +149,25 @@
       "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia",
       "publishedAt": "2026-12-28T00:19:36.000Z",
       "category": "Tools"
+    },
+    {
+      "id": "article_eaf06657fbe31f7a0363",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "Show HN: gpucc – An experimental fully GPU-based C compiler",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://github.com/kklemon/gpucc",
+      "publishedAt": "2026-12-27T22:56:12.000Z",
+      "category": "Infrastructure"
     },
     {
       "id": "article_5658788f9479386d43ac",
@@ -5663,25 +5682,6 @@
       "url": "https://arxiv.org/abs/2612.36246",
       "publishedAt": "2026-12-25T05:00:00.000Z",
       "category": "Tools"
-    },
-    {
-      "id": "article_4b523bfcd899823e8416",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Joint neural operator for efficient geothermal forecasting and inference under uncertainty",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.38372",
-      "publishedAt": "2026-12-25T05:00:00.000Z",
-      "category": "Infrastructure"
     }
   ]
 }
