@@ -1,10 +1,81 @@
 {
   "schemaVersion": 1,
-  "snapshotId": "snapshot_915a183279e264089c77",
-  "publishedAt": "2026-12-29T23:03:49.183Z",
-  "lastSuccessfulRefreshAt": "2026-12-29T23:03:49.183Z",
+  "snapshotId": "snapshot_7bd17d357b06ab060c41",
+  "publishedAt": "2026-12-30T03:38:02.305Z",
+  "lastSuccessfulRefreshAt": "2026-12-30T03:38:02.305Z",
   "articleCount": 300,
   "articles": [
+    {
+      "id": "article_e929b9039bfa04e18c61",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+      "publishedAt": "2026-12-30T02:47:06.000Z",
+      "category": "Tools"
+    },
+    {
+      "id": "article_5186a9b1706d93122826",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "Show HN: VG – A heterogeneous parallel language for CPUs and GPUs",
+      "description": "Hi HN, I'm developing a new programming language called VG, which I hope it allows user to comfortably writing both CPU and GPU codes. At very begining I was just tormented by CG homework, because I really don't like the way GL pass data between CPU and GPU. Writing CPU/GPU codes in one language is more like a \"Free gift\" now.",
+      "summaryMethod": "extractive",
+      "summaryContentSource": "content",
+      "summaryQuality": "high",
+      "summaryFlags": [
+        "deduplicated-or-filtered"
+      ],
+      "url": "https://github.com/Kaiyao-Ge/vg-api",
+      "publishedAt": "2026-12-30T02:00:08.000Z",
+      "category": "Infrastructure"
+    },
+    {
+      "id": "article_45b8fdf3dfa9d0eec6e9",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "sourceType": "Technical commentary",
+      "title": "Jarvis",
+      "description": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer, is the most Tony Stark Jarvis experience I've ever had.",
+      "summaryMethod": "extractive",
+      "summaryContentSource": "content",
+      "summaryQuality": "high",
+      "summaryFlags": [
+        "url-cleaned"
+      ],
+      "url": "https://simonwillison.net/2026/Dec/30/jarvis",
+      "publishedAt": "2026-12-30T01:28:11.000Z",
+      "category": "Tools"
+    },
+    {
+      "id": "article_a4c4248f8fd8aa1dbf8c",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "sourceType": "Technical commentary",
+      "title": "Quoting Amos Wenger",
+      "description": "Your mileage may vary: you’re entitled to your own deeply held convictions no matter your age. For me, it feels like I’ve graduated to a new level of agency. I never wanted to be a software engineer, or an artisanal coder. I wanted to be an inventor.",
+      "summaryMethod": "extractive",
+      "summaryContentSource": "content",
+      "summaryQuality": "high",
+      "summaryFlags": [
+        "deduplicated-or-filtered",
+        "url-cleaned"
+      ],
+      "url": "https://simonwillison.net/2026/Dec/30/amos-wenger",
+      "publishedAt": "2026-12-30T01:19:23.000Z",
+      "category": "Tools"
+    },
     {
       "id": "article_54379cb947c7379a4d64",
       "sourceId": "github",
@@ -5602,81 +5673,6 @@
       "url": "https://arxiv.org/abs/2610.39324",
       "publishedAt": "2026-12-25T05:00:00.000Z",
       "category": "Tools"
-    },
-    {
-      "id": "article_48c626a522db54680196",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "GeoTENET: When Plans Meet Evidence in Geospatial Agentic Reasoning",
-      "description": "We introduce GeoTENET, a plan-execute-review framework that makes this distinction explicit. CatalyzeX Code Finder for Papers (What is CatalyzeX? arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Have an idea for a project that will add value for arXiv's community?",
-      "summaryMethod": "extractive",
-      "summaryContentSource": "page:html:main",
-      "summaryQuality": "high",
-      "summaryFlags": [
-        "deduplicated-or-filtered",
-        "url-cleaned"
-      ],
-      "url": "https://arxiv.org/abs/2612.39907",
-      "publishedAt": "2026-12-25T05:00:00.000Z",
-      "category": "Tools"
-    },
-    {
-      "id": "article_498db930435c874c46d6",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "SICAF: Time-Varying Focus Bottleneck for Self-Supervised Event-Based Optical Flow with Spiking Neural Network",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2610.29158",
-      "publishedAt": "2026-12-25T05:00:00.000Z",
-      "category": "Tools"
-    },
-    {
-      "id": "article_49c50096d224e01b4d13",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Research Agents Feed Doubts, Not Beliefs: Auditing Belief Framing in Live-Web Search",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.40519",
-      "publishedAt": "2026-12-25T05:00:00.000Z",
-      "category": "Tools"
-    },
-    {
-      "id": "article_4a25512cf8f321929ce7",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "HumanoidVLN: A Physics-Grounded Simulator and Benchmark for Vision-Language Navigation Across Diverse Humanoid Embodiments",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2608.12860",
-      "publishedAt": "2026-12-25T05:00:00.000Z",
-      "category": "Policy"
     }
   ]
 }
