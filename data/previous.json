@@ -1,10 +1,66 @@
 {
   "schemaVersion": 1,
-  "snapshotId": "snapshot_f8eece19fc429eddee52",
-  "publishedAt": "2026-12-31T07:40:54.273Z",
-  "lastSuccessfulRefreshAt": "2026-12-31T07:40:54.273Z",
+  "snapshotId": "snapshot_646cb4c8e66152c883e0",
+  "publishedAt": "2026-12-31T15:57:51.781Z",
+  "lastSuccessfulRefreshAt": "2026-12-31T15:57:51.781Z",
   "articleCount": 300,
   "articles": [
+    {
+      "id": "article_09b28c863f3625a42bd7",
+      "sourceId": "github",
+      "sourceName": "GitHub",
+      "sourceType": "Release notes",
+      "title": "llama.cpp: v1.3.0",
+      "description": "Jinja: add default without fallback, loop. ggml v1.4.0: ggml v1.4.0 adds an initial HGGC backend and broadens CPU support across SpacemiT, PowerPC, ARM and x86, while improving graph optimization, in-place operations and softmax/GELU numerics. 71cc0a444 scripts: support standalone chattemplate. bc1e56f5f ci: drop debug builds from ci/run.",
+      "summaryMethod": "extractive",
+      "summaryContentSource": "content",
+      "summaryQuality": "high",
+      "summaryFlags": [
+        "deduplicated-or-filtered",
+        "url-cleaned"
+      ],
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0",
+      "publishedAt": "2026-12-31T14:33:09.000Z",
+      "category": "Open Source"
+    },
+    {
+      "id": "article_710136bf9d86547557e5",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "\"Good Enough\" Local Inference on Mac",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac",
+      "publishedAt": "2026-12-31T14:04:36.000Z",
+      "category": "Infrastructure"
+    },
+    {
+      "id": "article_c1531b8b3185912e33c4",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+      "publishedAt": "2026-12-31T09:16:33.000Z",
+      "category": "Tools"
+    },
     {
       "id": "article_005ebf397eb39bbb21ff",
       "sourceId": "arxiv",
@@ -498,6 +554,25 @@
       "url": "https://arxiv.org/abs/2605.11505",
       "publishedAt": "2026-12-31T05:00:00.000Z",
       "category": "Policy"
+    },
+    {
+      "id": "article_08476a5d295cac95160b",
+      "sourceId": "arxiv",
+      "sourceName": "arXiv",
+      "sourceType": "Research paper",
+      "title": "CharmHand: Camera-Space Hand Reconstruction via Anatomical Region Modeling",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://arxiv.org/abs/2612.46540",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "category": "Safety"
     },
     {
       "id": "article_0853bc44a90dfb392a54",
@@ -1807,6 +1882,25 @@
       "url": "https://arxiv.org/abs/2602.05975",
       "publishedAt": "2026-12-31T05:00:00.000Z",
       "category": "Open Source"
+    },
+    {
+      "id": "article_1dc3bdb4338e72e961db",
+      "sourceId": "arxiv",
+      "sourceName": "arXiv",
+      "sourceType": "Research paper",
+      "title": "TaskFrame: Connecting Task-Level Planning with Frame-Level Control for Game Agents",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://arxiv.org/abs/2610.40276",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "category": "Safety"
     },
     {
       "id": "article_1dcbd55b3a7a46f2866c",
@@ -4731,6 +4825,25 @@
       "category": "Safety"
     },
     {
+      "id": "article_48f223a6ff6e34edeb34",
+      "sourceId": "arxiv",
+      "sourceName": "arXiv",
+      "sourceType": "Research paper",
+      "title": "4D Reconstruction of Badminton Rallies from Monocular Video through Impact and Swing Dynamics",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://arxiv.org/abs/2612.47094",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "category": "Model Releases"
+    },
+    {
       "id": "article_495e2280df0ff78b4f0c",
       "sourceId": "arxiv",
       "sourceName": "arXiv",
@@ -5583,120 +5696,6 @@
       "url": "https://arxiv.org/abs/2612.31885",
       "publishedAt": "2026-12-31T05:00:00.000Z",
       "category": "Policy"
-    },
-    {
-      "id": "article_525d7f2877c4416a7ea2",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "GaIR-Agent: Gaussian Inverse Rendering via Closed-Loop Reasoning and Physical Refinement",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.48566",
-      "publishedAt": "2026-12-31T05:00:00.000Z",
-      "category": "Tools"
-    },
-    {
-      "id": "article_527913f6a3bd281d7648",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "VisuoSelf: Embodied Self-Recognition via Visuomotor Contingencies",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.48206",
-      "publishedAt": "2026-12-31T05:00:00.000Z",
-      "category": "Open Source"
-    },
-    {
-      "id": "article_52e0bcb62d80c7bbd97e",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Parameter Recovery of Parallel-Residual Transformers under Finite Precision: Attack on Pythia-14M",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.13092",
-      "publishedAt": "2026-12-31T05:00:00.000Z",
-      "category": "Safety"
-    },
-    {
-      "id": "article_5354801e854c335e947c",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Predictable Prefix Expansion under Non-Monotonic Loss for Selective Prediction in Large Language Models",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2611.21384",
-      "publishedAt": "2026-12-31T05:00:00.000Z",
-      "category": "Safety"
-    },
-    {
-      "id": "article_53c6e9ca6fdcc3aad478",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Causal Mask in One Neuron",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.47381",
-      "publishedAt": "2026-12-31T05:00:00.000Z",
-      "category": "Model Releases"
-    },
-    {
-      "id": "article_53cef8cb4edf83930be3",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Correcting Split Selection in Online Decision Trees via Anytime-Valid Inference",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2605.31239",
-      "publishedAt": "2026-12-31T05:00:00.000Z",
-      "category": "Infrastructure"
     }
   ]
 }
