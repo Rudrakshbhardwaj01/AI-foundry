@@ -1,10 +1,29 @@
 {
   "schemaVersion": 1,
-  "snapshotId": "snapshot_502240bdc8797979cd1e",
-  "publishedAt": "2026-12-30T19:00:55.551Z",
-  "lastSuccessfulRefreshAt": "2026-12-30T19:00:55.551Z",
+  "snapshotId": "snapshot_70fc3b87221056e3c68e",
+  "publishedAt": "2026-12-31T00:33:59.719Z",
+  "lastSuccessfulRefreshAt": "2026-12-31T00:33:59.719Z",
   "articleCount": 300,
   "articles": [
+    {
+      "id": "article_23e5fc092603e48d47bf",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "The Most Important Question of the Post-AI Era",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote",
+      "publishedAt": "2026-12-30T23:16:43.000Z",
+      "category": "Tools"
+    },
     {
       "id": "article_384ff20a02c71410f2e9",
       "sourceId": "hacker-news",
@@ -23,6 +42,26 @@
       "url": "https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30",
       "publishedAt": "2026-12-30T18:09:34.000Z",
       "category": "Tools"
+    },
+    {
+      "id": "article_b3b7d4bbbf6a2eee025d",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "SpaceX used Anthropic AI to train Grok",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "deduplicated-or-filtered",
+        "url-cleaned"
+      ],
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "publishedAt": "2026-12-30T18:09:34.000Z",
+      "category": "Industry"
     },
     {
       "id": "article_814f502e0037730b0979",
@@ -5663,44 +5702,6 @@
       "url": "https://arxiv.org/abs/2612.45881",
       "publishedAt": "2026-12-30T05:00:00.000Z",
       "category": "Infrastructure"
-    },
-    {
-      "id": "article_4f46356a12633b1810ff",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Get Hint-Augmented GRPO Done Right Through Activation Steering",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2611.23124",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "category": "Infrastructure"
-    },
-    {
-      "id": "article_4f7054f1ea9fa448ac63",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "A Paired Evaluation of Time-Series Foundation Models Under Subject and Class Shift",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.46883",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "category": "Open Source"
     }
   ]
 }
