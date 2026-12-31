@@ -1,10 +1,47 @@
 {
   "schemaVersion": 1,
-  "snapshotId": "snapshot_605b74bc9de65184c82a",
-  "publishedAt": "2026-12-30T11:32:38.899Z",
-  "lastSuccessfulRefreshAt": "2026-12-30T11:32:38.899Z",
+  "snapshotId": "snapshot_502240bdc8797979cd1e",
+  "publishedAt": "2026-12-30T19:00:55.551Z",
+  "lastSuccessfulRefreshAt": "2026-12-30T19:00:55.551Z",
   "articleCount": 300,
   "articles": [
+    {
+      "id": "article_384ff20a02c71410f2e9",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "SpaceX covertly used Anthropic AI to train Grok, New York Times reports",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30",
+      "publishedAt": "2026-12-30T18:09:34.000Z",
+      "category": "Tools"
+    },
+    {
+      "id": "article_814f502e0037730b0979",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "sourceType": "Technical commentary",
+      "title": "Quoting Helen Toner",
+      "description": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company.",
+      "summaryMethod": "extractive",
+      "summaryContentSource": "content",
+      "summaryQuality": "high",
+      "summaryFlags": [
+        "deduplicated-or-filtered",
+        "url-cleaned"
+      ],
+      "url": "https://simonwillison.net/2026/Dec/30/helen-toner",
+      "publishedAt": "2026-12-30T12:44:22.000Z",
+      "category": "Model Releases"
+    },
     {
       "id": "article_fdbd7c45b261b7057630",
       "sourceId": "github",
@@ -5664,44 +5701,6 @@
       "url": "https://arxiv.org/abs/2612.46883",
       "publishedAt": "2026-12-30T05:00:00.000Z",
       "category": "Open Source"
-    },
-    {
-      "id": "article_4faa7aa0ca7c383dd2cb",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Guideline-Grounded Neuro-Symbolic Inference for Explainable Endometrial Cancer Staging",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.45919",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "category": "Infrastructure"
-    },
-    {
-      "id": "article_4fc8ad51e2c615c2e565",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Multi-step Critic Learning with Density Ratio Based Off-Policy Correction and OOD Action Handling for Offline RL",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.46539",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "category": "Policy"
     }
   ]
 }
