@@ -1,10 +1,86 @@
 {
   "schemaVersion": 1,
-  "snapshotId": "snapshot_41e866ec5baa07ad7cec",
-  "publishedAt": "2027-01-01T10:01:18.485Z",
-  "lastSuccessfulRefreshAt": "2027-01-01T10:01:18.485Z",
+  "snapshotId": "snapshot_7a9a672e93c51bbb1732",
+  "publishedAt": "2027-01-01T18:24:00.897Z",
+  "lastSuccessfulRefreshAt": "2027-01-01T18:24:00.897Z",
   "articleCount": 300,
   "articles": [
+    {
+      "id": "article_a10dfa9dfe8f10a57e4e",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "Crusader Kings III and AI Use",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809",
+      "publishedAt": "2027-01-01T16:24:32.000Z",
+      "category": "Tools"
+    },
+    {
+      "id": "article_6dd6c9233fc5cd49d2c6",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "The frustrations of Show HN in the AI age",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://timjansen.id/p/feed/post/21",
+      "publishedAt": "2027-01-01T15:42:20.000Z",
+      "category": "Tools"
+    },
+    {
+      "id": "article_df2e1e339ee82ec39930",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "DINO.mp4: A tiny vision model compiled to H.264",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://github.com/dimentary/dino-mp4",
+      "publishedAt": "2027-01-01T15:29:57.000Z",
+      "category": "Model Releases"
+    },
+    {
+      "id": "article_8ab1f7ed03de2789ec51",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion",
+      "publishedAt": "2027-01-01T15:04:49.000Z",
+      "category": "Tools"
+    },
     {
       "id": "article_8e66053f627e045c1820",
       "sourceId": "hacker-news",
@@ -2051,6 +2127,25 @@
         "headline-only"
       ],
       "url": "https://arxiv.org/abs/2612.50230",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "category": "Tools"
+    },
+    {
+      "id": "article_1c294735ebcf543bec50",
+      "sourceId": "arxiv",
+      "sourceName": "arXiv",
+      "sourceType": "Research paper",
+      "title": "TimeSiam: A Pre-Training Framework for Siamese Time-Series Modeling",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://arxiv.org/abs/2402.02475",
       "publishedAt": "2027-01-01T05:00:00.000Z",
       "category": "Tools"
     },
@@ -4844,6 +4939,25 @@
       "category": "Infrastructure"
     },
     {
+      "id": "article_42d4b1902d8ae15449c5",
+      "sourceId": "arxiv",
+      "sourceName": "arXiv",
+      "sourceType": "Research paper",
+      "title": "Loocas: a skillful small looped neural network for global weather forecasting",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://arxiv.org/abs/2612.49145",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "category": "Model Releases"
+    },
+    {
       "id": "article_43062c5d90e3d35dab94",
       "sourceId": "arxiv",
       "sourceName": "arXiv",
@@ -5581,120 +5695,6 @@
         "headline-only"
       ],
       "url": "https://arxiv.org/abs/2609.03673",
-      "publishedAt": "2027-01-01T05:00:00.000Z",
-      "category": "Model Releases"
-    },
-    {
-      "id": "article_4d69378420fa667fea3b",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "SeMoCo: Semantic Motion Tokens with Body-Structured Flow Matching",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2608.24334",
-      "publishedAt": "2027-01-01T05:00:00.000Z",
-      "category": "Safety"
-    },
-    {
-      "id": "article_4d72f100883bc6623ca4",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "SCOPE: Answer-Space-Guided Information Acquisition for LLM Agents",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.50002",
-      "publishedAt": "2027-01-01T05:00:00.000Z",
-      "category": "Tools"
-    },
-    {
-      "id": "article_4dcb8813acf40e7bc904",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "State Mamba: Spatiotemporal EEG State-Space Model with Dynamic Brain Alignment for Cross-Subject Representation",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.50570",
-      "publishedAt": "2027-01-01T05:00:00.000Z",
-      "category": "Safety"
-    },
-    {
-      "id": "article_4e2bf98d9cedcf29ebfb",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Multi-Turn Hierarchical Policies with Consensus Distillation for Dense Video Captioning",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.50856",
-      "publishedAt": "2027-01-01T05:00:00.000Z",
-      "category": "Research"
-    },
-    {
-      "id": "article_4e5e64c67d13732c1985",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "AgenticRag-R1: Agentic Reinforcement Learning with Stack Memory for Multi-Step Reasoning, Retrieval and Memorizing",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2608.29622",
-      "publishedAt": "2027-01-01T05:00:00.000Z",
-      "category": "Tools"
-    },
-    {
-      "id": "article_4ea7c6d1ced44c7cc57b",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Stochastic Model Predictive Control with Bilinear Gaussian Process-Koopman Models",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.49444",
       "publishedAt": "2027-01-01T05:00:00.000Z",
       "category": "Model Releases"
     }
