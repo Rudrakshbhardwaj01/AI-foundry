@@ -1,10 +1,48 @@
 {
   "schemaVersion": 1,
-  "snapshotId": "snapshot_646cb4c8e66152c883e0",
-  "publishedAt": "2026-12-31T15:57:51.781Z",
-  "lastSuccessfulRefreshAt": "2026-12-31T15:57:51.781Z",
+  "snapshotId": "snapshot_06af2aed4f3aff4ef34f",
+  "publishedAt": "2026-12-31T21:45:36.698Z",
+  "lastSuccessfulRefreshAt": "2026-12-31T21:45:36.698Z",
   "articleCount": 300,
   "articles": [
+    {
+      "id": "article_fe635a01ad7e3cb37361",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+      "publishedAt": "2026-12-31T19:27:22.000Z",
+      "category": "Tools"
+    },
+    {
+      "id": "article_1e5c0dc737c93e135193",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://river.ai/river-1-base",
+      "publishedAt": "2026-12-31T18:35:42.000Z",
+      "category": "Open Source"
+    },
     {
       "id": "article_09b28c863f3625a42bd7",
       "sourceId": "github",
@@ -5658,44 +5696,6 @@
       "url": "https://arxiv.org/abs/2612.48501",
       "publishedAt": "2026-12-31T05:00:00.000Z",
       "category": "Infrastructure"
-    },
-    {
-      "id": "article_524d693d04d4395d2507",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "SignMimic: Robust High-Quality Sign Language Motion Generation via Human-Shape-Oblivious Pose Transfer Guidance",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2609.14122",
-      "publishedAt": "2026-12-31T05:00:00.000Z",
-      "category": "Model Releases"
-    },
-    {
-      "id": "article_52551e2dd4e7debff5c1",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "DFAR: Demonstration-Free Agentic Reinforcement Learning with Curriculum Reward for Visually-Rich Document Question Answering",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.31885",
-      "publishedAt": "2026-12-31T05:00:00.000Z",
-      "category": "Policy"
     }
   ]
 }
