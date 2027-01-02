@@ -1,10 +1,29 @@
 {
   "schemaVersion": 1,
-  "snapshotId": "snapshot_7a9a672e93c51bbb1732",
-  "publishedAt": "2027-01-01T18:24:00.897Z",
-  "lastSuccessfulRefreshAt": "2027-01-01T18:24:00.897Z",
+  "snapshotId": "snapshot_b922ee6a4d8c164f978b",
+  "publishedAt": "2027-01-01T23:57:04.735Z",
+  "lastSuccessfulRefreshAt": "2027-01-01T23:57:04.735Z",
   "articleCount": 300,
   "articles": [
+    {
+      "id": "article_5d37992d9033a9418343",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://arxiv.org/abs/2612.49265",
+      "publishedAt": "2027-01-01T20:54:03.000Z",
+      "category": "Tools"
+    },
     {
       "id": "article_a10dfa9dfe8f10a57e4e",
       "sourceId": "hacker-news",
@@ -79,6 +98,23 @@
       ],
       "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion",
       "publishedAt": "2027-01-01T15:04:49.000Z",
+      "category": "Tools"
+    },
+    {
+      "id": "article_211d54e58043d8d4738c",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+      "description": "A visualiser for all the cool things that CPUs do, and a large selection of different types of CPUs to experiment with. The culmination of my \"retirement plan\" except I was able to do it before I retired.",
+      "summaryMethod": "extractive",
+      "summaryContentSource": "content",
+      "summaryQuality": "high",
+      "summaryFlags": [
+        "deduplicated-or-filtered"
+      ],
+      "url": "https://ooopsie.dev/",
+      "publishedAt": "2027-01-01T13:29:19.000Z",
       "category": "Tools"
     },
     {
@@ -5659,44 +5695,6 @@
       "url": "https://arxiv.org/abs/2611.02941",
       "publishedAt": "2027-01-01T05:00:00.000Z",
       "category": "Safety"
-    },
-    {
-      "id": "article_4d24bdfd5ecc26094077",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "When Does Prediction Help Planning? A Survey of World Models for Language Agents",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.51004",
-      "publishedAt": "2027-01-01T05:00:00.000Z",
-      "category": "Model Releases"
-    },
-    {
-      "id": "article_4d66838c64034c8e8262",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Do Video Generators Track the World Across Segments? A Benchmark and Method for World-State Reasoning in Video Continuation",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2609.03673",
-      "publishedAt": "2027-01-01T05:00:00.000Z",
-      "category": "Model Releases"
     }
   ]
 }
