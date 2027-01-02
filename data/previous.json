@@ -1,10 +1,28 @@
 {
   "schemaVersion": 1,
-  "snapshotId": "snapshot_b922ee6a4d8c164f978b",
-  "publishedAt": "2027-01-01T23:57:04.735Z",
-  "lastSuccessfulRefreshAt": "2027-01-01T23:57:04.735Z",
+  "snapshotId": "snapshot_8594420bfcf89c735124",
+  "publishedAt": "2027-01-02T05:14:47.258Z",
+  "lastSuccessfulRefreshAt": "2027-01-02T05:14:47.258Z",
   "articleCount": 300,
   "articles": [
+    {
+      "id": "article_eacab507fdd8e5a1f074",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "sourceType": "Technical commentary",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "description": "The next big upgrade came in June 2026, with the introduction of Claude Fable (and Mythos) 5. Sebastian Raschka shows a trend that puts them 3-6 months behind the frontier closed models. My current favorite for local work is the 58.8GB Qwen 4 35B-A3B, released at the start of December.",
+      "summaryMethod": "extractive",
+      "summaryContentSource": "content",
+      "summaryQuality": "high",
+      "summaryFlags": [
+        "deduplicated-or-filtered",
+        "url-cleaned"
+      ],
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+      "publishedAt": "2027-01-01T23:58:18.000Z",
+      "category": "Open Source"
+    },
     {
       "id": "article_5d37992d9033a9418343",
       "sourceId": "hacker-news",
@@ -5676,25 +5694,6 @@
       "url": "https://arxiv.org/abs/2612.49334",
       "publishedAt": "2027-01-01T05:00:00.000Z",
       "category": "Policy"
-    },
-    {
-      "id": "article_4cf1fd2a060dd19ed6cd",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "RouteREPA: Routed Representation Alignment for Just Image Transformers",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2611.02941",
-      "publishedAt": "2027-01-01T05:00:00.000Z",
-      "category": "Safety"
     }
   ]
 }

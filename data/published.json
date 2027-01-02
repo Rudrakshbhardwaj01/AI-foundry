@@ -1,10 +1,47 @@
 {
   "schemaVersion": 1,
-  "snapshotId": "snapshot_8594420bfcf89c735124",
-  "publishedAt": "2027-01-02T05:14:47.258Z",
-  "lastSuccessfulRefreshAt": "2027-01-02T05:14:47.258Z",
+  "snapshotId": "snapshot_cbf0d287b8db699f8c00",
+  "publishedAt": "2027-01-02T12:32:00.420Z",
+  "lastSuccessfulRefreshAt": "2027-01-02T12:32:00.420Z",
   "articleCount": 300,
   "articles": [
+    {
+      "id": "article_8d418e606826c283e3cb",
+      "sourceId": "github",
+      "sourceName": "GitHub",
+      "sourceType": "Release notes",
+      "title": "llama.cpp: b13908",
+      "description": "With codegen, the epilogue planner pulls in the epilogue of each anchor, including the RMSNORM that consumes partial sums from an ADD chain. In an earlier measurement over 16 models, there were also 4% fewer barriers, and graphoptimize took 18% less time. GLM-4.7-Flash is 4.5% slower, because the two single-row norms of its attention block now share a wave.",
+      "summaryMethod": "extractive",
+      "summaryContentSource": "content",
+      "summaryQuality": "high",
+      "summaryFlags": [
+        "deduplicated-or-filtered",
+        "url-cleaned"
+      ],
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13908",
+      "publishedAt": "2027-01-02T12:25:26.000Z",
+      "category": "Infrastructure"
+    },
+    {
+      "id": "article_d5ed598705baa64d605c",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "sourceType": "Community discovery signal",
+      "title": "Teaching Novice Computing and Programming in the Agentic AI Era",
+      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
+      "summaryMethod": "fallback",
+      "summaryContentSource": "fallback",
+      "summaryQuality": "insufficient",
+      "summaryFlags": [
+        "below-target",
+        "fallback",
+        "headline-only"
+      ],
+      "url": "https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era",
+      "publishedAt": "2027-01-02T11:48:35.000Z",
+      "category": "Tools"
+    },
     {
       "id": "article_eacab507fdd8e5a1f074",
       "sourceId": "simon-willison",
@@ -5654,44 +5691,6 @@
         "headline-only"
       ],
       "url": "https://arxiv.org/abs/2612.50769",
-      "publishedAt": "2027-01-01T05:00:00.000Z",
-      "category": "Policy"
-    },
-    {
-      "id": "article_4ccb4696bbd02179804a",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Revisiting spherical SIFT",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.50864",
-      "publishedAt": "2027-01-01T05:00:00.000Z",
-      "category": "Research"
-    },
-    {
-      "id": "article_4cd26ee3d9305b7d69ee",
-      "sourceId": "arxiv",
-      "sourceName": "arXiv",
-      "sourceType": "Research paper",
-      "title": "Every App Is a Gym? Reward Design for Real-World LLM Applications",
-      "description": "The publisher has not provided enough accessible text for a reliable summary. Open the original source for details.",
-      "summaryMethod": "fallback",
-      "summaryContentSource": "fallback",
-      "summaryQuality": "insufficient",
-      "summaryFlags": [
-        "below-target",
-        "fallback",
-        "headline-only"
-      ],
-      "url": "https://arxiv.org/abs/2612.49334",
       "publishedAt": "2027-01-01T05:00:00.000Z",
       "category": "Policy"
     }
